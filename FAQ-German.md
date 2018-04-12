@@ -1,3 +1,8 @@
+
+ 1) [Allgemeines](https://github.com/strohne/Facepager/wiki/FAQ-German/_edit#allgemeines)
+ 2) [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-German/_edit#facebook)
+3) [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-German/_edit#twitter)
+
 ## Allgemeines
 
 **Q: Auf welchen Betriebssystemen kann Facepager laufen?**
@@ -36,8 +41,11 @@ A: Entweder hat sich die jeweilige API der genutzten Seite verändert oder du ve
 
 A: Diese Fehlermeldungen sind gängige HTTP Status Codes der genutzten Provider und keine spezifischen Facepager-Fehler. Diese sind nicht nur in der Status View sichtbar, sondern auch ausführlicher in der Data View zu sehen. Klicke dafür auf die entsprechende Node und du erhältst eine Erklärung über den Fehlercode hinaus. Falls diese nicht komplett lesbar ist, kopiere die Zeile einfach in ein gängiges Text-Programm.
 Neben den allgemeinen Codes (siehe z. B. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) helfen dabei auch die Dokumentationen der Provider die Fehlermeldungen zu verstehen:
+
 Facebook: https://developers.facebook.com/docs/
+
 Twitter: https://developer.twitter.com/en/docs
+
 YouTube: https://developers.google.com/youtube/v3/
 
 **Q: Warum ist das Löschen so langsam?**
@@ -81,6 +89,7 @@ https://github.com/today-is-a-good-day/emojis
 **Q: Wieso funktioniert das Extrahieren von Daten bei Twitter anders als bei Facebook, trotz gleicher Parameter?**
 
 A: Das liegt an den Unterschieden der API von Twitter im Vergleich zu Facebook. Diese lässt nicht die zwingend die gleichen Abfragen zu. Beachte außerdem, dass es neben der kostenlosen API auch kostenpflichtige APIs mit mehr Möglichkeiten gibt. Siehe dazu: https://developer.twitter.com/en/docs
+
 
 
 
