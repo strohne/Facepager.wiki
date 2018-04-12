@@ -1,6 +1,6 @@
-1. [General] 
-2. Facebool
-3. Twitter
+1. [General](https://github.com/strohne/Facepager/wiki/FAQ-English#general)
+2. [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-English#facebook)
+3. [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-English#twitter)
 
 ## General
 
