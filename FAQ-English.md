@@ -6,7 +6,7 @@
 
 **Q: What kind of operating systems does Facepager support?**
 
-A: You can use Facepager with Mac and Windows devices out of the box. Linux-Users please habe a look at the instructions for running from code: https://github.com/strohne/Facepager/tree/master/src
+A: You can use Facepager with Mac and Windows devices out of the box. Linux-Users please have a look at the instructions for running from code: https://github.com/strohne/Facepager/tree/master/src
 
 **Q: Is it necessary to be registered at Facebook or other platforms to use Facepager?**
 
