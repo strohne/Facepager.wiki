@@ -81,7 +81,7 @@ A: Leider nein, da es die API nicht zulässt.
 **Q: Beim Extrahieren von Kommentaren werden Emoticons nicht richtig angezeigt. Woran liegt das?**
 
 A: Da nicht alle Webseiten und Geräte dieselben Zeichencodes für Emoticons verwenden, werden diese beim Extrahieren eventuell nicht richtig dargestellt. Folgende Links können dabei helfen, die Darstellung der Emoticons zu verstehen:
-https://stackoverflow.com/questions/41541138/translation-and-mapping-of-emoticons-encoded-as-utf-8-code-in-text
+https://stackoverflow.com/questions/41541138/translation-and-mapping-of-emoticons-encoded-as-utf-8-code-in-text und 
 https://github.com/today-is-a-good-day/emojis
 
 ## Twitter:
