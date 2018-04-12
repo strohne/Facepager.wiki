@@ -9,6 +9,6 @@ YouTube
 [FAQ German](https://github.com/strohne/Facepager/wiki/FAQ-German)
 [FAQ English](https://github.com/strohne/Facepager/wiki/FAQ-English)
 ### [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
-### Github - bug report
+### GitHub - bug report
 
 # [Facepager Wiki](https://github.com/strohne/Facepager/wiki/Facepager)
