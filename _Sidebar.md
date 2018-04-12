@@ -6,4 +6,4 @@
 ### [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 ### [GitHub - bug report](https://github.com/strohne/Facepager/issues)
 
-# [Facepager Wiki](https://github.com/strohne/Facepager/wiki/Facepager)
+# [Wiki](https://github.com/strohne/Facepager/wiki/Facepager)
