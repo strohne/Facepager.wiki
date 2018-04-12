@@ -1,4 +1,4 @@
-##Welcome to the Facepager wiki!
+## Welcome to the Facepager wiki!
 
 We are really happy that you want to work with this program and want to learn more about automated data collection with Facepager. This [wiki](https://github.com/strohne/Facepager/wiki/Facepager) will help you to understand the program: how it works and what you can do with it.
 
