@@ -1,7 +1,7 @@
 
- 1) [Allgemeines](https://github.com/strohne/Facepager/wiki/FAQ-German/allgemeines)
- 2) [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-German/facebook)
-3) [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-German/twitter)
+ 1) [Allgemeines](https://github.com/strohne/Facepager/wiki/FAQ-German#allgemeines)
+ 2) [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-German#facebook)
+3) [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-German#twitter)
 
 ## Allgemeines
 
