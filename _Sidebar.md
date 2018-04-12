@@ -1,4 +1,4 @@
-## [Home](https://github.com/strohne/Facepager/wiki)
+# [Home](https://github.com/strohne/Facepager/wiki)
 ### Getting Started
 Facebook
 
@@ -10,4 +10,4 @@ YouTube
 ### [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 ### Github - bug report
 
-## 2 [Facepager Wiki](https://github.com/strohne/Facepager/wiki/Facepager)
+# [Facepager Wiki](https://github.com/strohne/Facepager/wiki/Facepager)
