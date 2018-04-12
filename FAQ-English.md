@@ -77,7 +77,7 @@ A: Yes. Look here: https://developers.facebook.com/.../v2.11/object/reactions. P
 
 A: Unfortunately not, because the API does not allowed this.
 
-**Q: When I extract comments the emoticons does not look like as they should look like. Why is that? **
+**Q: When I extract comments the emoticons does not look like as they should look like. Why is that?**
 
 A: Not every website and device are using the same codes for emoticons, that is why your fetch result can look different than the original post or comment. Look here to understand these differences in the graphic representation: https://stackoverflow.com/questions/41541138/translation-and-mapping-of-emoticons-encoded-as-utf-8-code-in-text and
 https://github.com/today-is-a-good-day/emojis 
