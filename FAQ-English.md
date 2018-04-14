@@ -1,3 +1,7 @@
+Don't be afraid to have questions. Everyone has them. Here you find the frequently asked questions. 
+For the German version: [click here](https://github.com/strohne/Facepager/wiki/FAQ-German) and in case you still have more: Check out our [Facebook User Group](https://www.facebook.com/groups/facepagerusers). 
+
+
 1. [General](https://github.com/strohne/Facepager/wiki/FAQ-English#general)
 2. [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-English#facebook)
 3. [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-English#twitter)
