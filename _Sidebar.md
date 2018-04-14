@@ -1,9 +1,7 @@
 # [Home](https://github.com/strohne/Facepager/wiki)
 ### [Gettin Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
-### [FAQ](https://github.com/strohne/Facepager/wiki/FAQ)
-[German](https://github.com/strohne/Facepager/wiki/FAQ-German)
-[English](https://github.com/strohne/Facepager/wiki/FAQ-English)
+### [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English)
 ### [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 ### [GitHub - bug report](https://github.com/strohne/Facepager/issues)
 
-# [Wiki](https://github.com/strohne/Facepager/wiki/Facepager)
+# [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
