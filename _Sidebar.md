@@ -1,5 +1,5 @@
 # [Home](https://github.com/strohne/Facepager/wiki)
-### [Gettin Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
+### [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
 ### [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English)
 ### [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 ### [GitHub - bug report](https://github.com/strohne/Facepager/issues)
