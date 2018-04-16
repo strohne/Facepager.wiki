@@ -122,10 +122,13 @@ In case of doubt: Delete the whole database in your windows explorer or edit the
 
 **Q: Are there also other tools about Facepager than this FAQ?**
 
-A: Yes, of course. Just click through all the articles of this [wiki] (https://github.com/strohne/Facepager/wiki/Facepager) to learn more about the program.
-In the [Facebook User Group] (https://www.facebook.com/groups/facepagerusers/) you find also a [compilation] (https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/) of different manuals that have been written in the past years.
+A: Yes, of course. Just click through all the articles of this [wiki](https://github.com/strohne/Facepager/wiki/Facepager) to learn more about the program.
+
+In the [Facebook User Group](https://www.facebook.com/groups/facepagerusers/) you find also a [compilation](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/) of different manuals that have been written in the past years.
 Furthermore, this group is the first contact point for every question.
-If you find a bug in Facepager itself, please report it in the [GitHub Issuses] (https://github.com/strohne/Facepager/issues).
+
+If you find a bug in Facepager itself, please report it in the [GitHub Issuses](https://github.com/strohne/Facepager/issues).
+
 Most important are the documentations of the APIs.
 Take a look here, to know which data queries are possible and which not.
 APIs are changing regularly, that’s why you take a look in these documentations in case something doesn’t work anymore:
