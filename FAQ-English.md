@@ -29,7 +29,7 @@ In the query setup, this token will be encoded, whereas it will be visible in th
 If you ask for help, you should black it in screenshots or in the messages from the status view to prevent data misuse.
 If you work on public devices, you should delete your access token before closing Facepager or just set a tick at `clear settings when closing`, because this token is available until you will delete it yourself.
 
-**Q: For what are the fields `Client id` and `Scope`?**
+**Q: For what are the fields `Client Id` and `Scope`?**
 
 A: There are to different ways to get an access to Facebook, Twitter and YouTube via Facepager in the OAuth-process. 
 Firstly, you can log in yourself with Facepager on this different websites and you will get an access token. 
@@ -40,7 +40,7 @@ If your application get the access permission, you will also get a `Client Id` a
 In this case, Facepager will be an intermediary program between your own application and the API.
 Depending on the API, the `Client Id` is termed differently:
 
-Facebook: `Client id`
+Facebook: `Client Id`
 
 YouTube: `Client Id` and `Client Secret`
 
