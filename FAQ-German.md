@@ -106,9 +106,12 @@ A: Der Fokus von Facepager liegt auf der Erhebung und nicht auf dem Löschen von
 
 **Q: Gibt es noch andere Hilfsmittel für Facepager als diese FAQ?**
 
-A: Ja! Klick dich einfach ein wenig durch die Artikel dieses [Wikis] (https://github.com/strohne/Facepager/wiki/Facepager) , um mehr über das Programm zu lernen.
+A: Ja! Klick dich einfach ein wenig durch die Artikel dieses [Wikis](https://github.com/strohne/Facepager/wiki/Facepager) , um mehr über das Programm zu lernen.
+
 In der [Facebookgruppe](https://www.facebook.com/groups/facepagerusers/) findest du eine [Zusammenstellung](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/) verschiedener Anleitungen , welche im Laufe der Zeit entstanden sind. Außerdem ist die Gruppe der erste Anlaufpunkt für Fragen in jeglicher Hinsicht.
-Sollten hingegen Fehler auftauchen, welche darauf hinweisen, dass das Programm irgendwelche Bugs besitzt, melde diese bitte bei den [GitHub Issuses] (https://github.com/strohne/Facepager/issues).
+
+Sollten hingegen Fehler auftauchen, welche darauf hinweisen, dass das Programm irgendwelche Bugs besitzt, melde diese bitte bei den [GitHub Issuses](https://github.com/strohne/Facepager/issues).
+
 Am wichtigsten sind aber die Dokumentationen der APIs. Dort ist ersichtlich, welche Datenabfragen möglich sind.
 Außerdem ändern sich APIs immer wieder. Wenn etwas nicht funktioniert, solltest Du auf jeden Fall dort nachsehen. Siehe dazu:
  
