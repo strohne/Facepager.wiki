@@ -7,6 +7,6 @@ All in all, Facepager is not a “one-click-to-get-the-result-program”. The AP
 
 
 
-### **This site is still in progress.**
+### **Busy bees are working. This site is still in progress.**
 
 We will publish articles little by little. Please come back regularly to see the updates.
