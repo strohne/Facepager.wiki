@@ -20,6 +20,14 @@ A: Yes, it is necessary. You log in to Facebook or other platforms via Facepager
 
 A: When you log in to Facebook or the other platforms viaFacepager , you will get an access token. It is a newly generated password that you will get from the provider of the specific API. In the query setup, this token will be encoded, whereas it will be visible in the status view. If you ask for help, you should black it in screenshots or in the messages from the status view to prevent data misuse. If you work on public devices, you should delete your access token before closing Facepager or just set a tick at “clear settings when closing”, because this token is available until you will delete it yourself.
 
+**Q: For what are the fields Client id and Scope?**
+
+A: There are to different ways to get an access to Facebook, Twitter and YouTube via Facepager in the OAuth-process. Firstly, you can log in yourself with Facepager on this different websites and you will get an access token. Secondly, it is also possible to create an own application, to register it at the different websites and handing it for a review in. This is necessary, because the provider has to know, that this application has the permission to fetching data. (At begin of Facepager, the programm went through the same procedure.) If your application get the access permission, you will also get a Client id and can use it in the query setup. In this case, Facepager will be an intermediary program between your own application and the API. Depending on the API, the client id is termed differently:
+Facebook: Client id
+YouTube: Client Id and Client Secret
+Twitter: Consumer Key and Consumer Secret
+This second way of the OAuth-process is necessary, if you need special authorizations to fetch the requested data. The same works for the Scope field. Use this field to determine which additional permissions Facepager should get.
+
 **Q: Is it possible to automate the extraction of data temporal?**
 
 A: Right next to the fetch-button, you will find the timer function.
