@@ -5,4 +5,4 @@
 ### [GitHub - bug report](https://github.com/strohne/Facepager/issues)
 
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
-### Layout and Basic Concepts
+### [Layout and Basic Concepts](https://github.com/strohne/Facepager/wiki/Layout-and-Basic-Concepts)
