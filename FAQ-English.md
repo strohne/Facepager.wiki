@@ -59,6 +59,7 @@ A: You only can download data about users on Facebook, Twitter or YouTube which 
 Facepager will not overcome privacy settings of users.
 
 **Q: How high are the rate limits at Facebook, Twitter and YouTube?**
+
 A: There are rate limits to control the traffic from of a provider and to prevent an overloading of the data web.
 These are different between the APIs. Please look in the documentations of the providers:
 
