@@ -8,11 +8,11 @@
 6. [Status View](https://github.com/strohne/Facepager/wiki/Layout#status-view)
 
 ## Menu Bar
-The menu bar shows you some of the most important commands to start and close a project in Facepager.
-Even if the commands mostly explain itself, we want mention them, especially when you’re a Facepager-beginner:
+The menu bar shows you some of the most important commands in Facepager. Use the commands `New Database` and `Open Database` to start a new project or to open an existing one. 
 
-The commands `Open Database` and `New Database`. To add IDs, no matter with which API you’re working, use `Add Nodes` (look also in the [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started)). In case you want delete some or all of your nodes, it’s necessary to mark them before you use the command `Delete Nodes`. To simplify your Facepager experience, irrelevant you’re a beginner or a pro, you should use the [`Presets`](https://github.com/strohne/Facepager/wiki/Presets).
-At the end of your fetching-data-process use the command `Export Data´ to create a csv-file and to work further with your results.
+No matter which API you’re working with, you need to add starting points by using `Add Nodes` (see the [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started)). In case you want to delete some or all of your nodes, it’s necessary to select them before you use the command `Delete Nodes`. To simplify your Facepager experience, irrelevant you being a beginner or a pro, you should use the [`Presets`](https://github.com/strohne/Facepager/wiki/Presets).
+
+At the end of your data fetching process use the command `Export Data` to create a csv-file and to work further with your results.
 
 ## Nodes View
 This view includes the objects of your data collection: Facebook posts, statuses or Twitter tweets and any other objects that an API is able to return. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
@@ -21,12 +21,12 @@ Objects may contain other objects (they may be nested). For example, a Facebook 
 
 These objects have different attributes, which are displayed in the columns of the nodes view and may differ between different types or classes of objects. The first five columns do not change, because they are crucial throughout the whole data collection process. Other columns are shown as defined in the Column Setup. Multiple objects in the view can be selected at once by pressing down SHIFT or CONTROL while selecting the objects with the mouse. This makes bulk deletions easier and also enables a request against the API for multiple objects at once. 
 
-Nodes and their Object IDs are central concepts for the Facepager: Every request is issued against a specific node. If multiple nodes are selected (via SHIFT), one request for each node is issued. Usually every single of these requests depends on the Object ID of the specific node.
+Nodes and their Object IDs are central concepts for Facepager: Every request is issued against a specific node. If multiple nodes are selected (via SHIFT), one request for each node is issued. Usually every single of these requests depends on the Object ID of the specific node.
 
 ## Data View
 This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
 
-In case of error messages, you’ll get a more detailed message here, what went wrong. Just click on the relevant node and you will get more information than just the error code. If the explanation is not completely readable, just copy this line to a common text program. Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will also help you to understand the error reports:
+In case of error messages, you’ll get details about what went wrong in here. Click on the relevant node and you will get more information than just the error code. If the explanation is not completely readable, copy the line to a common text editor. Besides interpreting the general error codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
 
 Facebook: https://developers.facebook.com/docs/
 
@@ -47,7 +47,7 @@ At the moment you can use these modules: [Facebook](https://github.com/strohne/F
 ## Status View
 This window is for logging and debugging purposes. Messages issued here may inform you about the details of the data collection process or any errors while fetching data. Inspect these messages to get a deeper understanding of how URLs are assembled based on the Query Setup.
 
-Most errors are common HTTP status codes and not specific Facepager errors. You can see them in the status view. In this window will just get a code and sometimes with a short message. For a more detailed message look in the [data view](https://github.com/strohne/Facepager/wiki/Layout#data-view). Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will also help you to understand the error reports:
+Most errors are common HTTP status codes and not specific Facepager errors. You can see them in the status view. In this window will just get a code and sometimes with a short message. For a more detailed message look at the [data view](https://github.com/strohne/Facepager/wiki/Layout#data-view). Besides understanding the general codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
 
 Facebook: https://developers.facebook.com/docs/
 
