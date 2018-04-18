@@ -26,6 +26,16 @@ Nodes and their Object IDs are central concepts for the Facepager: Every request
 ## Data View
 This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
 
+In case of error messages, you’ll get a more detailed message here, what went wrong. Just click on the relevant node and you will get more information than just the error code. If the explanation is not completely readable, just copy this line to a common text program. Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will also help you to understand the error reports:
+
+Facebook: https://developers.facebook.com/docs/
+
+Twitter: https://developer.twitter.com/en/docs
+
+YouTube: https://developers.google.com/youtube/v3/
+
+
+
 ## Column Setup
 One can control which data is shown in the Nodes View with the column setup. Furthermore, only these columns will be exported. Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if you do not want to display the message of a Facebook post, simply delete "message" from the setup and click "Apply". Vice versa, add a key in the raw data to add a column. Instead of manually writing down keys, you may select a row in the Data View and click “Add Column”. Clicking “Add All Columns” will analyze all data of the selected nodes and add as many columns as possible. See below for more information about formulating keys.
 
@@ -36,3 +46,12 @@ At the moment you can use these modules: [Facebook](https://github.com/strohne/F
 
 ## Status View
 This window is for logging and debugging purposes. Messages issued here may inform you about the details of the data collection process or any errors while fetching data. Inspect these messages to get a deeper understanding of how URLs are assembled based on the Query Setup.
+
+Most errors are common HTTP status codes and not specific Facepager errors. You can see them in the status view. In this window will just get a code and sometimes with a short message. For a more detailed message look in the [data view](https://github.com/strohne/Facepager/wiki/Layout#data-view). Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will also help you to understand the error reports:
+
+Facebook: https://developers.facebook.com/docs/
+
+Twitter: https://developer.twitter.com/en/docs
+
+YouTube: https://developers.google.com/youtube/v3/
+
