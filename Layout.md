@@ -1,0 +1,33 @@
+![Layout](https://github.com/strohne/Facepager/blob/master/docs/pictures/layout_full.png)
+
+1. Menu Bar
+2. Nodes View
+3. Data View
+4. Column Setup
+5. Query Setup
+6. Status View
+
+## Menu Bar
+
+**This part is still in progress.**
+
+## Nodes View
+This view includes the objects of your data collection: Facebook posts, statuses or Twitter tweets and any other objects that an API is able to return. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
+
+Objects may contain other objects (they may be nested). For example, a Facebook post may have comments related to that post. When you request the comments for a post and a result is returned, these comments are automatically inserted under the post as single rows. You'll notice - depending on your operating system - an arrow or plus sign besides the objects. Clicking it, will unfold the object showing related "child"-objects. Of course, objects may have multiple levels or relationships.
+
+These objects have different attributes, which are displayed in the columns of the nodes view and may differ between different types or classes of objects. The first five columns do not change, because they are crucial throughout the whole data collection process. Other columns are shown as defined in the Column Setup. Multiple objects in the view can be selected at once by pressing down SHIFT or CONTROL while selecting the objects with the mouse. This makes bulk deletions easier and also enables a request against the API for multiple objects at once. 
+
+Nodes and their Object IDs are central concepts for the Facepager: Every request is issued against a specific node. If multiple nodes are selected (via SHIFT), one request for each node is issued. Usually every single of these requests depends on the Object ID of the specific node.
+
+## Data View
+This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
+
+## Column Setup
+One can control which data is shown in the Nodes View with the column setup. Furthermore, only these columns will be exported. Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if you do not want to display the message of a Facebook post, simply delete "message" from the setup and click "Apply". Vice versa, add a key in the raw data to add a column. Instead of manually writing down keys, you may select a row in the Data View and click “Add Column”. Clicking “Add All Columns” will analyze all data of the selected nodes and add as many columns as possible. See below for more information about formulating keys.
+
+## Query Setup
+The starting point for fetching data from an API. To the left side you find modules for different APIs. The settings to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
+
+##Status View
+This window is for logging and debugging purposes. Messages issued here may inform you about the details of the data collection process or any errors while fetching data. Inspect these messages to get a deeper understanding of how URLs are assembled based on the Query Setup.
