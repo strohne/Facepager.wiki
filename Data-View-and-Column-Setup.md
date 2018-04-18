@@ -1,5 +1,0 @@
-### Data View
-This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
-
-### Column Setup
-One can control which data is shown in the Nodes View with the column setup. Furthermore, only these columns will be exported. Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if you do not want to display the message of a Facebook post, simply delete "message" from the setup and click "Apply". Vice versa, add a key in the raw data to add a column. Instead of manually writing down keys, you may select a row in the Data View and click “Add Column”. Clicking “Add All Columns” will analyze all data of the selected nodes and add as many columns as possible. See below for more information about formulating keys.
