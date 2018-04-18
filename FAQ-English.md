@@ -1,6 +1,6 @@
-Don't be afraid to have questions. Everyone has them. Here you find the frequently asked questions. 
-For the German version: [click here](https://github.com/strohne/Facepager/wiki/FAQ-German) and in case you still have more:
-Check out our [Facebook User Group](https://www.facebook.com/groups/facepagerusers). 
+Don't be afraid to have questions. Everyone has them. Here you find the frequently asked questions. There is [German version](https://github.com/strohne/Facepager/wiki/FAQ-German) as well. In case you have more questions: Check out our [Facebook User Group](https://www.facebook.com/groups/facepagerusers). 
+
+
 
 
 1. [General](https://github.com/strohne/Facepager/wiki/FAQ-English#general)
@@ -29,16 +29,12 @@ In the query setup, this token will be encoded, whereas it will be visible in th
 If you ask for help, you should black it in screenshots or in the messages from the status view to prevent data misuse.
 If you work on public devices, you should delete your access token before closing Facepager or just set a tick at `clear settings when closing`, because this token is available until you will delete it yourself.
 
-**Q: For what are the fields `Client Id` and `Scope`?**
+**Q: What is the field `Client Id` for?**
 
-A: There are to different ways to get an access to Facebook, Twitter and YouTube via Facepager in the OAuth-process. 
-Firstly, you can log in yourself with Facepager on this different websites and you will get an access token. 
-Secondly, it is also possible to create an own application, to register it at the different websites and handing it for a review in.
-This is necessary, because the provider has to know, that this application has the permission to fetching data. 
-(At begin of Facepager, the programm went through the same procedure.)
-If your application get the access permission, you will also get a `Client Id` and can use it in the query setup.
-In this case, Facepager will be an intermediary program between your own application and the API.
-Depending on the API, the `Client Id` is termed differently:
+A: There are two different ways to get access to Facebook, Twitter and YouTube via Facepager. 
+Firstly, you can log in with Facepager as it comes and you will get an access token which is connected to our registration of Facepager at Facebook, Twitter or YouTube. Secondly, it is also possible to register your own application, which gives you more control. For example, you can hand it in for review to get access to restricted areas of an API. 
+
+In both cases, Facepager will be an intermediary program between a registered application and the API. The registration (either way) is necessary, because the provider wants to know, that Facepager has the permission to access data. If you register your own application you will get some identifiers like a `Client Id` which you can then enter into the field in the query setup. Depending on the API, different types of identifiers are used:
 
 Facebook: `Client Id`
 
@@ -46,8 +42,8 @@ YouTube: `Client Id` and `Client Secret`
 
 Twitter: `Consumer Key` and `Consumer Secret`
 
-This second way of the OAuth-process is necessary, if you need special authorizations to fetch the requested data.
-The same works for the `Scope` field. Use this field to determine which additional permissions Facepager should get.
+**Q: What can you do with the `Scope` field?**
+The scope field determines which type of permissions are requested at login. Sometimes you need specific permissions, e.g. to access privacy protected data. See the details in the documentation of the specific API.
 
 **Q: Is it possible to automate the extraction of data temporal?**
 
@@ -60,8 +56,7 @@ Facepager will not overcome privacy settings of users.
 
 **Q: How high are the rate limits at Facebook, Twitter and YouTube?**
 
-A: There are rate limits to control the traffic from of a provider and to prevent an overloading of the data web.
-These are different between the APIs. Please look in the documentations of the providers:
+A: There are rate limits controlling the amount of data traffic in a time slot. The limits are different from API to API. Please see the documentations of the providers:
 
 Facebook: https://developers.facebook.com/docs/graph-api/advanced/rate-limiting
 
@@ -83,16 +78,12 @@ Please note, that most platform providers limit the amount of queries in a speci
 
 **Q: Which export-settings should I use?**
 
-A: If you export your database, you have already different possibilities to create the csv-file as you want.
-E. g., you can choose with which symbol you want separate your columns or if you want export selected nodes or all of them.
-There is always a tick at the `Use a BOM` field in the basic settings.
-BOM means “Byte Order Mark” and is an identity mark for the used character encoding in UTF-format.
-In this specific format, data lengths are visualized with two bytes. There are different ways in which order they will be shown.
-To mark such of one cases a BOM will be used. Not in every csv-file will be a BOM.
+A: If you export your database, you have different possibilities to create the csv-file. You can choose with which symbol you want to separate your columns. You choose whether you want to export only selected nodes or all of them.
+If you have problems with special characters, play with the `Use a BOM` field. BOM means “Byte Order Mark” and is a marker for the character encoding in UTF-format. In this specific format, special characters are stored with two bytes. Since the order of the two bytes is arbitrary a BOM is used to mark the order. A BOM is not always neccessary.
 
-You can also select to export your database in `wide-format`.
-If you choose this, the single nodes level will be shown next to each other instead among each other.
-There is also a different way to work with your database without exporting: just open your SQLite-database with another program like SQLite-Browser or R and work there with all the data.
+You can also choose to export your database in `wide-format`. If you choose this, the single node levels will be attached next to each other instead of below each other.
+
+If you want full control, instead of exporting you can open your SQLite-database with a database program like SQLite-Browser or R.
 
 **Q: Settings, parameters or presets I usually use do not work anymore. Why?**
 
@@ -120,9 +111,9 @@ YouTube: https://developers.google.com/youtube/v3/
 A: Well, the focus is on getting data, not on deleting it. ;)
 In case of doubt: Delete the whole database in your windows explorer or edit the created SQLite-database with a different program (e.g. SQLiteBrowser).
 
-**Q: Are there also other tools about Facepager than this FAQ?**
+**Q: Are there other resources about Facepager than this FAQ?**
 
-A: Yes, of course. Just click through all the articles of this [wiki](https://github.com/strohne/Facepager/wiki/Facepager) to learn more about the program.
+A: Yes, of course. Click through the articles of the [wiki](https://github.com/strohne/Facepager/wiki/Facepager) to learn more about the program.
 
 In the [Facebook User Group](https://www.facebook.com/groups/facepagerusers/) you find also a [compilation](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/) of different manuals that have been written in the past years.
 Furthermore, this group is the first contact point for every question.
@@ -130,8 +121,8 @@ Furthermore, this group is the first contact point for every question.
 If you find a bug in Facepager itself, please report it in the [GitHub Issuses](https://github.com/strohne/Facepager/issues).
 
 Most important are the documentations of the APIs.
-Take a look here, to know which data queries are possible and which not.
-APIs are changing regularly, that’s why you take a look in these documentations in case something doesn’t work anymore:
+Take a look there, to know which queries are possible and which are not.
+APIs are changing regularly, that’s why you should take a look at these documentations in case something doesn’t work anymore:
 
 Facebook: https://developers.facebook.com/docs/
 
@@ -166,9 +157,7 @@ Facepager itself doesn't allow you to set the “maximum pages” parameter to i
 
 **Q: Can I also fetch the reactions to a Facebook post or comment?**
 
-A: Yes. Look here: https://developers.facebook.com/.../v2.11/object/reactions.
-Please note, that you have to adapt the resource field in `<Object Id>/reactions`.
-If you want a overview about all reactions, you have to add a `summary` parameter which you set to `total count`.
+A: Yes, see the preset or the documentation: https://developers.facebook.com/.../v2.11/object/reactions.
 
 **Q: Can I get the date of the likes or reactions?**
 
