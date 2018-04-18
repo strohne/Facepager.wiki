@@ -27,7 +27,9 @@ This view shows all data of the selected object or row in the Nodes View. You ca
 One can control which data is shown in the Nodes View with the column setup. Furthermore, only these columns will be exported. Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if you do not want to display the message of a Facebook post, simply delete "message" from the setup and click "Apply". Vice versa, add a key in the raw data to add a column. Instead of manually writing down keys, you may select a row in the Data View and click “Add Column”. Clicking “Add All Columns” will analyze all data of the selected nodes and add as many columns as possible. See below for more information about formulating keys.
 
 ## Query Setup
-The starting point for fetching data from an API. To the left side you find modules for different APIs. The settings to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
+The starting point for fetching data from an API. To the left side you find modules for different APIs.
+At the moment you can use these modules: [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup:-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup:-YouTube), [Twitter, Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup:-Twitter-and-Twitter-Streaming) and [Generic and Files](https://github.com/strohne/Facepager/wiki/Query-Setup:-Generic-and-Files) as well. The [settings](https://github.com/strohne/Facepager/wiki/Query-Setup:-General-Settings,-Placeholders-and-Keys) to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
+
 
 ## Status View
 This window is for logging and debugging purposes. Messages issued here may inform you about the details of the data collection process or any errors while fetching data. Inspect these messages to get a deeper understanding of how URLs are assembled based on the Query Setup.
