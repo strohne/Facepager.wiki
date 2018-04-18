@@ -8,8 +8,11 @@
 6. [Status View](https://github.com/strohne/Facepager/wiki/Layout#status-view)
 
 ## Menu Bar
+The menu bar shows you some of the most important commands to start and close a project in Facepager.
+Even if the commands mostly explain itself, we want mention them, especially when you’re a Facepager-beginner:
 
-**This part is still in progress.**
+The commands `Open Database` and `New Database`. To add IDs, no matter with which API you’re working, use `Add Nodes` (look also in the [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started)). In case you want delete some or all of your nodes, it’s necessary to mark them before you use the command `Delete Nodes`. To simplify your Facepager experience, irrelevant you’re a beginner or a pro, you should use the [`Presets`](https://github.com/strohne/Facepager/wiki/Presets).
+At the end of your fetching-data-process use the command `Export Data´ to create a csv-file and to work further with your results.
 
 ## Nodes View
 This view includes the objects of your data collection: Facebook posts, statuses or Twitter tweets and any other objects that an API is able to return. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
