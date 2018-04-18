@@ -1,4 +1,4 @@
-In the menu bar you’re finding the presets. They will help you to simplify your Facepager experience. Presets marked with an asterisk are stored inside the application directory and are included by default. Your own presets are automatically stored in your user directory (e.g. C:\Users\username\Facepager\Presets) and may be copied, distributed and shared with other users. If you download Facepager there are already some basic presets saved. Every preset have a short descriptions and overview about it functionality.
+In the menu bar you’re finding the presets. They will help you to simplify your Facepager experience. Presets marked with an asterisk are stored inside the application directory and are included by default. Your own presets are automatically stored in your user directory (e.g. `C:\Users\username\Facepager\Presets`) and may be copied, distributed and shared with other users. If you download Facepager there are already some basic presets saved. Every preset have a short descriptions and overview about it functionality.
 
 ![Presets](https://github.com/strohne/Facepager/blob/master/docs/pictures/presets.png)
 
