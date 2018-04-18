@@ -1,11 +1,11 @@
 ![Layout](https://github.com/strohne/Facepager/blob/master/docs/pictures/layout_full.png)
 
-1. Menu Bar
-2. Nodes View
-3. Data View
-4. Column Setup
-5. Query Setup
-6. Status View
+1. [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar)
+2. [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view)
+3. [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view)
+4. [Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)
+5. [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup)
+6. [Status View](https://github.com/strohne/Facepager/wiki/Layout#status-view)
 
 ## Menu Bar
 
@@ -29,5 +29,5 @@ One can control which data is shown in the Nodes View with the column setup. Fur
 ## Query Setup
 The starting point for fetching data from an API. To the left side you find modules for different APIs. The settings to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
 
-##Status View
+## Status View
 This window is for logging and debugging purposes. Messages issued here may inform you about the details of the data collection process or any errors while fetching data. Inspect these messages to get a deeper understanding of how URLs are assembled based on the Query Setup.
