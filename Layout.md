@@ -1,6 +1,6 @@
 ![Layout](https://github.com/strohne/Facepager/blob/master/docs/pictures/layout_full.png)
 
-1. [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar)
+1. [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) 
 2. [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view)
 3. [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view)
 4. [Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)
