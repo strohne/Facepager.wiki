@@ -8,8 +8,7 @@ To edit presets, either load an existing one, make changes just in the descripti
 
 **We encourage you to share your presets with us – do so by mailing the .json-file to the authors of the Facepager and provide a short description of your preset!**
 
-## The buttons in the preset window have the following meanings:
-
+## Meaning of the buttons in the preset window
 #### `Apply`		
 Load the selected preset.
 
