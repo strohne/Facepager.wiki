@@ -7,4 +7,4 @@
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
 - [Basic Concept](https://github.com/strohne/Facepager/wiki/Basic-Concept)
 - [Layout](https://github.com/strohne/Facepager/wiki/Layout)
-  - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
+- [Presets](https://github.com/strohne/Facepager/wiki/Presets)
