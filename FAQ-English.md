@@ -43,6 +43,7 @@ YouTube: `Client Id` and `Client Secret`
 Twitter: `Consumer Key` and `Consumer Secret`
 
 **Q: What can you do with the `Scope` field?**
+
 The scope field determines which type of permissions are requested at login. Sometimes you need specific permissions, e.g. to access privacy protected data. See the details in the documentation of the specific API.
 
 **Q: Is it possible to automate the extraction of data temporal?**
