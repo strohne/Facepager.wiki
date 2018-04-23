@@ -41,7 +41,7 @@ One can control which data is shown in the Nodes View with the column setup. Fur
 
 ## Query Setup
 The starting point for fetching data from an API. To the left side you find modules for different APIs.
-At the moment you can use these modules: [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup:-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup:-YouTube), [Twitter, Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup:-Twitter-and-Twitter-Streaming) and [Generic and Files](https://github.com/strohne/Facepager/wiki/Query-Setup:-Generic-and-Files) as well. The [settings](https://github.com/strohne/Facepager/wiki/Query-Setup:-General-Settings,-Placeholders-and-Keys) to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
+At the moment you can use these modules: [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube), [Twitter, Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and [Generic and Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic-and-Files) as well. The [settings](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys) to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
 
 
 ## Status View
