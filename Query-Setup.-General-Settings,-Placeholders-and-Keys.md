@@ -1,4 +1,4 @@
-This article explain the [general settings](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys#General-settings) of the query setup and how to use [placeholders and keys](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys#About-Placeholders-and-Keys) in the parameters.
+This article explain the [general settings](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys#general-settings) of the query setup and how to use [placeholders and keys](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys#about-placeholders-and-keys) in the parameters.
 
 ### General Settings
 The settings on the right side of the Query Setup apply to all the different modules for fetching data.
