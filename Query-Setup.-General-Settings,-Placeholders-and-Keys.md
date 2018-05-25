@@ -1,4 +1,4 @@
-This article explain the general settings of the query setup and how to use placeholders and keys in the parameters.
+This article explain the [general settings](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys) of the query setup and how to use [placeholders and keys](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys) in the parameters.
 
 ### Gerneral Settings
 The settings on the right side of the Query Setup apply to all the different modules for fetching data.
@@ -12,10 +12,10 @@ The settings on the right side of the Query Setup apply to all the different mod
 |Log all request	|This tick is normally set. All your requests will show up in the Status View right next to it. If you don’t want this, just delete this tick here.|
 |Clear settings when closing	|Set a tick here, if you want do clear all your settings when you close Facepager. Especially do this, when you’re working at a public computer. Please consider, that otherwise your access token will be still available when somebody open the program again.|
 
+### About Placeholders and Keys
 
 
-
-***This site is still in progress.***
+**This site is still in progress.**
 
 We will publish articles little by little. Please come back regularly to see the updates.
 
