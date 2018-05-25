@@ -3,7 +3,7 @@ This article explain the general settings of the query setup and how to use plac
 ### Gerneral Settings
 The settings on the right side of the Query Setup apply to all the different modules for fetching data.
 
-|Field|Explaination|
+|Field|Explanation|
 |---|---|
 |Node level	|This setting works like a filter. If you select a parent node and increase node level by one, data is fetched for all child nodes. When selecting multiple nodes, always check the level.|
 |Object types	|Every node has an object type. For example, manually added nodes are called seeds and downloaded nodes are called data. Here you control the types of nodes considered when fetching data. Node types are separated by comma.|
