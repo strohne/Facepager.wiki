@@ -9,19 +9,10 @@ To edit presets, load an existing one, make changes in the description and/or ov
 **We encourage you to share your presets with us – do so by mailing the .json-file to the authors of Facepager and provide a short description of your preset!**
 
 ## Meaning of the buttons in the preset window
-#### `Apply`		
-Load the selected preset.
-
-#### `New preset`	
-Creates a new preset and stores the current column setup and query settings. Adjust these settings before creating the new preset.
-![New_Presets](https://github.com/strohne/Facepager/blob/master/docs/pictures/new_presets.png)
-
-#### `Edit preset `	
-Edit the currently selected preset. You can change the name and description or the settings as well. If you want to edit the settings, adjust the column setup and query settings before editing the preset. Then click on `Edit preset` and set a tick on `Overwrite parameters with current settings`. Presets marked with an asterisk are default presets and cannot be edited.
-![Edit_Presets](https://github.com/strohne/Facepager/blob/master/docs/pictures/edit_presets.png)
-
-#### `Delete preset`	
-Deletes the current selected preset from the list. Presets marked with an asterisk are default presets and cannot be deleted.
-
-#### `Cancel`	
-Close the preset window.
+|Buttons|Function|
+|---|---|
+|`Apply`|Load the selected preset.|
+|`New preset`|Creates a new preset and stores the current column setup and query settings. Adjust these settings before creating the new preset.![New_Presets](https://github.com/strohne/Facepager/blob/master/docs/pictures/new_presets.png)|
+|`Edit preset `|Edit the currently selected preset. You can change the name and description or the settings as well. If you want to edit the settings, adjust the column setup and query settings before editing the preset. Then click on `Edit preset` and set a tick on `Overwrite parameters with current settings`. Presets marked with an asterisk are default presets and cannot be edited. ![Edit_Presets](https://github.com/strohne/Facepager/blob/master/docs/pictures/edit_presets.png)|
+|`Delete preset`|Deletes the current selected preset from the list. Presets marked with an asterisk are default presets and cannot be deleted.|
+| `Cancel`|Close the preset window.|
