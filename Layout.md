@@ -1,4 +1,4 @@
-![Layout](https://github.com/strohne/Facepager/blob/master/docs/pictures/layout_full.png)
+![Layout](https://github.com/strohne/Facepager/blob/master/docs/images/layout_full.png)
 
 1. [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) 
 2. [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view)
@@ -19,14 +19,25 @@ This view includes the objects of your data collection: Facebook posts, statuses
 
 Objects may contain other objects (they may be nested). For example, a Facebook post may have comments related to that post. When you request the comments for a post and a result is returned, these comments are automatically inserted under the post as single rows. You'll notice - depending on your operating system - an arrow or plus sign besides the objects. Clicking it, will unfold the object showing related "child"-objects. Of course, objects may have multiple levels or relationships.
 
-These objects have different attributes, which are displayed in the columns of the nodes view and may differ between different types or classes of objects. The first five columns do not change, because they are crucial throughout the whole data collection process. Other columns are shown as defined in the Column Setup. Multiple objects in the view can be selected at once by pressing down SHIFT or CONTROL while selecting the objects with the mouse. This makes bulk deletions easier and also enables a request against the API for multiple objects at once. 
+These objects have different attributes, which are displayed in the columns of the nodes view and may differ between different types or classes of objects.
+Here is a short explanation of the different object types of the nodes:
+
+| Object Type| meaning|
+|---|---|
+| seed 	|	Your added `Object IDs` are available.|
+| data 	|	If you try to fetch data of your chosen `Object ID`, the child nodes will get this object type. But always check the query status to look if your fetch process was successful.|
+| empty		| Your chosen `Object ID` is available, but doesn’t contain the data you’re try to fetchting.|
+|offcut		| Facepager fetch the data of your `Object IDs` how you will set the parameters. E.g. you just will fetch ten results, Facepager stops after ten nodes and will put the not addressed, remaining data into an additional childnode of the type “offcut”.|
+|unpacked	||
+
+The first five columns do not change, because they are crucial throughout the whole data collection process. Other columns are shown as defined in the Column Setup. Multiple objects in the view can be selected at once by pressing down SHIFT or CONTROL while selecting the objects with the mouse. This makes bulk deletions easier and also enables a request against the API for multiple objects at once. 
 
 Nodes and their Object IDs are central concepts for Facepager: Every request is issued against a specific node. If multiple nodes are selected (via SHIFT), one request for each node is issued. Usually every single of these requests depends on the Object ID of the specific node.
 
 ## Data View
-This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
+This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. In cases of lists (symbolled with [ ]), just click on the button `Unpack List`. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
 
-In case of error messages, you’ll get details about what went wrong in here. Click on the relevant node and you will get more information than just the error code. If the explanation is not completely readable, copy the line to a common text editor. Besides interpreting the general error codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
+In case of error messages, you’ll get a more detailed message here, what went wrong. Just click on the relevant node and you will get more information than just the error code. If the explanation is not completely readable, just copy this line to a common text program with STRG+C. In this case you can also use the button `Copy JSON to Clipboard` and paste into a common text program.  Besides interpreting the general error codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
 
 Facebook: https://developers.facebook.com/docs/
 
