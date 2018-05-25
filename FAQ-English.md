@@ -18,12 +18,12 @@ Linux-Users please have a look at the instructions for running from code: https:
 
 A: Yes, it is necessary. You log in to Facebook or other platforms via Facepager. Facepager itself doesn’t get any information about you.
 When you log in via Facepager, you will get an access token. This token gives you access to the API of the provider.
-This procedure is called Open Authorization. This works until you delete the access token from the input field in Facepager.
+This procedure is called [Open Authorization](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token). This works until you delete the access token from the input field in Facepager.
 If you set a tick at `Clear settings when closing` the token will automatically be deleted when you close Facepager.
 
 **Q: What is an access token?**
 
-A: When you log in to Facebook or the other platforms via Facepager , you will get an access token.
+A: When you log in to Facebook or the other platforms via Facepager , you will get an [access token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
 It is a newly generated password that you will get from the provider of the specific API.
 In the query setup, this token will be encoded, whereas it will be visible in the status view.
 If you ask for help, you should black it in screenshots or in the messages from the status view to prevent data misuse.
@@ -32,7 +32,7 @@ If you work on public devices, you should delete your access token before closin
 **Q: What is the field `Client Id` for?**
 
 A: There are two different ways to get access to Facebook, Twitter and YouTube via Facepager. 
-Firstly, you can log in with Facepager as it comes and you will get an access token which is connected to our registration of Facepager at Facebook, Twitter or YouTube. Secondly, it is also possible to register your own application, which gives you more control. For example, you can hand it in for review to get access to restricted areas of an API. 
+Firstly, you can log in with Facepager as it comes and you will get an [access token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token) which is connected to our registration of Facepager at Facebook, Twitter or YouTube. Secondly, it is also possible to register your own application, which gives you more control. For example, you can hand it in for review to get access to restricted areas of an API. 
 
 In both cases, Facepager will be an intermediary program between a registered application and the API. The registration (either way) is necessary, because the provider wants to know, that Facepager has the permission to access data. If you register your own application you will get some identifiers like a `Client Id` which you can then enter into the field in the query setup. Depending on the API, different types of identifiers are used:
 
