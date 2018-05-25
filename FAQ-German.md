@@ -19,17 +19,14 @@ Dieses Verfahren nennt sich Open Authorization. Greifst du hingegen auf andere S
 
 **Q: Was ist ein Access Token?**
 
-A: Ein Access Token ist der Anmeldeschlüssel (ein generiertes Passwort), den du vom Betreiber einer API erhältst, also zum Beispiel wenn du dich über Facepager bei Facebook, Twitter oder YouTube einloggst. Im Query Setup wird dein Access Token verschlüsselt dargestellt, in der Status View hingegen ist es sichtbar. Um einen Missbrauch deines Access Token zu verhindern, solltest du es unbedingt in deinen Screenshots oder Status-View-Meldungen schwärzen, wenn du um Hilfe bittest (per Mail oder in der Facebookgruppe). Wenn du an frei zugänglichen Computern arbeitest, solltest du dein Access Token vor dem Schließen des Programms löschen oder ein Häkchen bei `Clear settings when closing` setzen. Denn der Zugang über das Access Token bleibt solange bestehen, bis du es selbst löschst.
+A: Ein [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token) ist der Anmeldeschlüssel (ein generiertes Passwort), den du vom Betreiber einer API erhältst, also zum Beispiel wenn du dich über Facepager bei Facebook, Twitter oder YouTube einloggst. Im Query Setup wird dein Access Token verschlüsselt dargestellt, in der Status View hingegen ist es sichtbar. Um einen Missbrauch deines Access Token zu verhindern, solltest du es unbedingt in deinen Screenshots oder Status-View-Meldungen schwärzen, wenn du um Hilfe bittest (per Mail oder in der Facebookgruppe). Wenn du an frei zugänglichen Computern arbeitest, solltest du dein Access Token vor dem Schließen des Programms löschen oder ein Häkchen bei `Clear settings when closing` setzen. Denn der Zugang über das Access Token bleibt solange bestehen, bis du es selbst löschst.
 
-**Q: Wozu ist das Feld `Client Id` und `Scope` da?**
+**Q: Wozu ist das Feld `Client Id` da?**
 
-A: Es gibt zwei verschiedene Wege, um im Rahmen des OAuth-Verfahren s über Facepager Zugang zu den Plattformen Facebook, Twitter und YouTube zu bekommen.
-Zum einen kann man sich mit Facepager bei den Plattformen einloggen und erhält einen Access Token.
-Zum anderen ist es aber auch möglich seine eigene Anwendung bei diesen Plattformen zu registrieren und zur Review einzureichen.
-Dies ist nötig, damit der Anbieter weiß, dass der Zugriff auf die API über die jeweilige Anwendung erfolgt und auch erlaubt ist.
-(Das Gleiche wurde auch mit Facepager zu Beginn durchgeführt.)
-Erhält die eigene Anwendung die Zugriffsberechtigung, erhält man anschließend eine `Client Id` und kann diese im Query Setup von Facepager eintragen.
-Facepager wäre in dem Falle ein Mittlerprogramm der eigenen Anwendung und der API. Je nach API unterscheiden sich die Bezeichnungen der `Client Id`:
+A: Es gibt zwei verschiedene Wege, über Facepager Zugang zu den Plattformen Facebook, Twitter und YouTube zu bekommen. Zum einen kann man sich mit Facepager bei den Plattformen einloggen und erhält einen [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
+Zum anderen ist es aber auch möglich seine eigene Anwendung bei diesen Plattformen zu registrieren, die dir mehr Kontrolle gibt. Du kannst die Anwendung beispielsweise zur Überprüfung/Review einreichen, um Zugriff auf eingeschränkte Bereiche einer API zu erhalten.
+In beiden Fällen ist Facepager ein zwischengeschaltetes Programm zwischen einer registrierten Anwendung und der API. Die Registrierung (in beiden Fällen) ist notwendig, da der Provider wissen möchte, dass Facepager die Zugriffsberechtigung für die angefragten Daten hat. Wenn du deine eigene Anwendung registrierst, erhältst du einige Kennungen wie eine Client-ID, die du dann in das Abfrage-Setup eingeben kannst. Abhängig von der API werden verschiedene Arten von Bezeichnungen verwendet:
+
 
 Facebook: `Client Id`
 
@@ -37,8 +34,9 @@ YouTube: `Client Id`, `Client Secret`
 
 Twitter: `Consumer Key` und `Consumer Secret`
 
-Diese zweite Form des OAuth-Verfahrens ist insbesondere dann nötig, wenn man spezielle Berechtigungen benötigt, um überhaupt an die gewünschten Daten heranzukommen.
-Genauso kann man mit dem `Scope` Feld festlegen, welche Berechtigungen Facepager im Namen des Nutzers erhalten soll.
+**Q: Was kann ich mit dem `Scope field` machen?**
+
+A: Das `Scope field` legt fest, welcher Berechtigungstyp bei der Anmeldung angefordert wird. Manchmal benötigst du bestimmte Berechtigungen, z. B. um auf geschützte Daten zuzugreifen. Weitere Informationen findest du in der Dokumentation der jeweiligen API.
 
 **Q: Ist es möglich, das Extrahieren der Daten zeitlich zu automatisieren?**
 
@@ -175,3 +173,5 @@ Beachte außerdem, dass es neben der kostenlosen API auch kostenpflichtige APIs 
 
 
 
+
+***
