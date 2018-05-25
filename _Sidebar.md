@@ -8,7 +8,7 @@
 - [Basic Concept](https://github.com/strohne/Facepager/wiki/Basic-Concept)
 - [OpenAuthorization and Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token)
 - [Layout](https://github.com/strohne/Facepager/wiki/Layout)
-- [General Settings, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/Query-Setup.-General-Settings,-Placeholders-and-Keys)
+- [About General Settings, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/About-General-Settings,-Placeholders-and-Keys)
 - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
 
 # APIs and what you have to keep in mind
