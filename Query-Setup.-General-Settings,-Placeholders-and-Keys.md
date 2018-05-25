@@ -15,7 +15,7 @@ The settings on the right side of the Query Setup apply to all the different mod
 
 
 
-This site is still in progress.
+***This site is still in progress.***
 
 We will publish articles little by little. Please come back regularly to see the updates.
 
