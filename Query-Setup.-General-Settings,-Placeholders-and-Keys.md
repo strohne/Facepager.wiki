@@ -20,10 +20,37 @@ You may use these placeholders in the URL path field (or the resource field resp
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
 3.	Furthermore, placeholders used in the URL path may be defined in the parameters. The name of the placeholder is given on the left side, the value it should be replaced with on the right side. For example, if the URL path is set to `<page>/feed` you should define the placeholder `<page>`, so that it is replaced with the Object ID. See the example below.
 
+Imagine you just added a new node "BobMarley" and you want to fetch the last 10 posts before the current date from the corresponding Facebook page. There are different equivalent ways to achieve this. One option would be to just type the URL with all needed parameters into the Resource field:
+
+![placeholder_1](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_1.png)
+
+_**Please remind**: These screenshots are taken on 25th of May in 2018. If you try this out to understand the function of Facepager, adapt this given steps your current date. The APIs are changing constantly. Also the parameters since and until working not all the time perfectly. They’re used here to demonstrate the meaning of placeholders._
+
+While this works, it will always give you posts from the BobMarley page, even if you add other nodes to the Nodes View. The very same URL would be assembled with the following options, because the placeholder `<Object ID>` is replaced with the Object ID of the node under consideration:
+
+![placeholder_2](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_2.png)
+
+**`<Object ID>` is replaced by BobMarley**
+
+In contrast to this way, the suggestions in the dropdown list of the resource field do contain completely different placeholders like `<page>` or `<user>`. So if you select `<page>/feed` as resource, you have to choose a value, which replaces the placeholder `<page>`. Usually this will be `<Object ID>`:
+
+![placeholder_3](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_3.png)
+
+**`<Object ID>` is replaced by BobMarley. `<page>` is replaced by `<Object ID>`. So `<page>` is replaced by BobMarley.**
+
+The URL path generated to fetch the data for the three example settings is always "BobMarley/feed?until=2018-05-25&limit=10".
+
 ### Keys
 
-**This site is still in progress.**
+Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the Nodes View. The data underlying the Data View is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. “user.name”. To quickly get a specific key you can select it in the Data View and click “Add Column”. This will add the corresponding key to the Custom Table Columns field right below the Data View.
+For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example “comments.data.0.message” will only address the first comment, while “comments.data.*.message” will give you the messages of all comments, separated by semicolons:
 
-We will publish articles little by little. Please come back regularly to see the updates.
+How the fetched result will show up:
+![keys_1](https://github.com/strohne/Facepager/blob/master/docs/images/keys_1.png)
+
+Use the keys function for a more sorted view:
+
+![keys_2](https://github.com/strohne/Facepager/blob/master/docs/images/keys_2.png)
+Remember, that only columns defined in the Column Setup are exported by Facepager. So keys relate to columns in the resulting Excel sheet, while values are the row-values in a single column.
 
 
