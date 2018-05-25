@@ -24,8 +24,8 @@ Here is a short explanation of the different object types of the nodes:
 
 | Object Type| meaning|
 |---|---|
-| seed 	|	Your added `Object IDs` are available.|
-| data 	|	If you try to fetch data of your chosen `Object ID`, the child nodes will get this object type. But always check the query status to look if your fetch process was successful.|
+| seed 	|	Your manually added `Object IDs` are called seeds.| 
+| data 	|	If you try to fetch data of your chosen `Object ID`, the child nodes which are downloaded are called data. Always check the query status to look if your fetch process was successful.|
 | empty		| Your chosen `Object ID` is available, but doesn’t contain the data you’re try to fetchting.|
 |offcut		| Facepager fetch the data of your `Object IDs` how you will set the parameters. E.g. you just will fetch ten results, Facepager stops after ten nodes and will put the not addressed, remaining data into an additional childnode of the type “offcut”.|
 |unpacked	||
