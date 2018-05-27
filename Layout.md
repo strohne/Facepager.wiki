@@ -26,8 +26,7 @@ Here is a short explanation of the different object types of the nodes:
 |---|---|
 | seed 	|	Your manually added nodes are called "seeds" (the starting `Object IDs`).| 
 | data 	|	When fetching data, the newly created child nodes are labeled data. Always check the query status to look whether the fetching process was successful.|
-|offcut		| After Facepager downloaded data, the result coming from the API is sliced into single data nodes. E.g. every comment of a post results in a single data node. If after slicing there is any data left, the remaining data is put into an 
-additional childnode of type "offcut". If your data comes on multiple pages, an offcut node is created for every page.|
+|offcut		| After Facepager downloaded data, the result coming from the API is sliced into single data nodes. E.g. every comment of a post results in a single data node. If after slicing there is any data left, the remaining data is put into an additional childnode of type "offcut". If your data comes on multiple pages, an offcut node is created for every page.|
 | empty		| Requesting data for the chosen node did not return any errors, but the result was empty.|
 |unpacked	|If you use the `Unpack List` command, the resulting child nodes are labeled "unpacked"|
 
