@@ -35,9 +35,9 @@ The first five columns do not change, because they are crucial throughout the wh
 Nodes and their Object IDs are central concepts for Facepager: Every request is issued against a specific node. If multiple nodes are selected (via SHIFT), one request for each node is issued. Usually every single of these requests depends on the Object ID of the specific node.
 
 ## Data View
-This view shows all data of the selected object or row in the Nodes View. You can unfold nested data. In cases of lists (symbolled with [ ]), just click on the button `Unpack List`. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree.
+This view shows all data of the selected object or row in the Nodes View. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree. You can unfold nested data. If the data contains a list (marked with square brackets [ ]), you can slice it by clicking the button `Unpack List`. This puts every item into a single row in the Nodes View.
 
-In case of error messages, you’ll get a more detailed message here, what went wrong. Just click on the relevant node and you will get more information than just the error code. If the explanation is not completely readable, just copy this line to a common text program with STRG+C. In this case you can also use the button `Copy JSON to Clipboard` and paste into a common text program.  Besides interpreting the general error codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
+In case of error messages, you’ll get more detailed information about what went wrong in the data view. Click on the relevant node in the Nodes View and if neccessary unfold the items in the Data View. If the explanation is not completely readable, copy the line to a common text program with STRG+C or Command+C. You can also use the button `Copy JSON to Clipboard`. The documentations of the specific API provider should help you with understanding the error reports.
 
 Facebook: https://developers.facebook.com/docs/
 
@@ -48,17 +48,17 @@ YouTube: https://developers.google.com/youtube/v3/
 
 
 ## Column Setup
-One can control which data is shown in the Nodes View with the column setup. Furthermore, only these columns will be exported. Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if you do not want to display the message of a Facebook post, simply delete "message" from the setup and click "Apply". Vice versa, add a key in the raw data to add a column. Instead of manually writing down keys, you may select a row in the Data View and click “Add Column”. Clicking “Add All Columns” will analyze all data of the selected nodes and add as many columns as possible. See below for more information about formulating keys.
+One can control which data is shown in the Nodes View with the column setup. Furthermore, only these columns will be exported. Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if there is an item with the key "message" in the Data View, insert "message" into this field and click "Apply". Vice versa, if you do not want to display the "message" data, simply delete "message" from the setup and click "Apply". Instead of manually writing down keys, you may select a row in the Data View and click “Add Column”. Clicking “Add All Columns” will analyze all data of the selected nodes and add as many columns as possible. See the page [Placeholders and Keys](https://github.com/strohne/Facepager/wiki/About-General-Settings,-Placeholders-and-Keys) for more information about using keys.
 
 ## Query Setup
 The starting point for fetching data from an API. To the left side you find modules for different APIs.
-At the moment you can use these modules: [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube), [Twitter, Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and [Generic and Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic-and-Files) as well. The [settings](https://github.com/strohne/Facepager/wiki/About-General-Settings,-Placeholders-and-Keys) to the right side give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
+At the moment you can use these modules: [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube), [Twitter, Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and [Generic and Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic-and-Files) as well. The [settings](https://github.com/strohne/Facepager/wiki/About-General-Settings,-Placeholders-and-Keys) to the right give you control about which nodes in the Nodes View are considered and how fast or slow fetching data will proceed.
 
 
 ## Status View
 This window is for logging and debugging purposes. Messages issued here may inform you about the details of the data collection process or any errors while fetching data. Inspect these messages to get a deeper understanding of how URLs are assembled based on the Query Setup.
 
-Most errors are common HTTP status codes and not specific Facepager errors. You can see them in the status view. In this window will just get a code and sometimes with a short message. For a more detailed message look at the [data view](https://github.com/strohne/Facepager/wiki/Layout#data-view). Besides understanding the general codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
+Most errors are common HTTP status codes and not specific Facepager errors. You can see them in the status view. In this window will just get a code and sometimes a short message. For a more detailed message look at the [data view](https://github.com/strohne/Facepager/wiki/Layout#data-view). Besides understanding the general codes (see https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will help you to understand the error reports:
 
 Facebook: https://developers.facebook.com/docs/
 
