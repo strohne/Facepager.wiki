@@ -2,7 +2,7 @@ In the menu bar you will find a button to open a list of presets. These presets 
 
 Presets marked with an asterisk are included by default. They are downloaded from GitHub automatically and stored inside the application directory everytime you start Facepager. Your own presets are stored in your user directory as shown in the status bar of the preset window (e.g. `C:\Users\username\Facepager\Presets`). They may be copied, distributed and shared with other users. Click the status bar to open the directory. 
 
-![Presets](https://github.com/strohne/Facepager/blob/master/docs/pictures/presets.png)
+[[/images/presets.png|Preset window]]
 
 Use presets to store and load your settings for certain API calls. These presets store your custom table column setup, the selected query module and its settings. No data or private access tokens are stored!
 
