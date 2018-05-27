@@ -6,9 +6,9 @@
 
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
 - [Basic Concept](https://github.com/strohne/Facepager/wiki/Basic-Concept)
-- [OpenAuthorization and Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token)
-- [Layout](https://github.com/strohne/Facepager/wiki/Layout)
+- [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
 - [About General Settings, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/About-General-Settings,-Placeholders-and-Keys)
+- [OpenAuthorization and Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token)
 - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
 
 # APIs and what you have to keep in mind
