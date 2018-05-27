@@ -8,14 +8,14 @@
 6. [Status View](https://github.com/strohne/Facepager/wiki/Layout#status-view)
 
 ## Menu Bar
-The menu bar shows you some of the most important commands in Facepager. Use the commands `New Database` and `Open Database` to start a new project or to open an existing one. 
+The menu bar shows some of the most important commands in Facepager. Use the commands `New Database` and `Open Database` to start a new project or to open an existing one. 
 
-No matter which API you’re working with, you need to add starting points by using `Add Nodes` (see the [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started)). In case you want to delete some or all of your nodes, it’s necessary to select them before you use the command `Delete Nodes`. To simplify your Facepager experience, irrelevant you being a beginner or a pro, you should use the [`Presets`](https://github.com/strohne/Facepager/wiki/Presets).
+No matter which API you’re working with, you need to add starting points by using `Add Nodes` (see the [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started)). In case you want to delete some or all of your nodes, it’s necessary to select them before you use the command `Delete Nodes`. To simplify your Facepager experience, regardless of whether you are a beginner or a pro, you should use the [`Presets`](https://github.com/strohne/Facepager/wiki/Presets).
 
-At the end of your data fetching process use the command `Export Data` to create a csv-file and to work further with your results.
+At the end of your data fetching process use the command `Export Data` to create a CSV file. CSV files can be read by all common statistic programs or programs like Excel.
 
 ## Nodes View
-This view includes the objects of your data collection: Facebook posts, statuses or Twitter tweets and any other objects that an API is able to return. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
+The nodes view includes the objects of your data collection: Facebook posts, statuses or Twitter tweets and any other objects that an API is able to return. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
 
 Objects may contain other objects (they may be nested). For example, a Facebook post may have comments related to that post. When you request the comments for a post and a result is returned, these comments are automatically inserted under the post as single rows. You'll notice - depending on your operating system - an arrow or plus sign besides the objects. Clicking it, will unfold the object showing related "child"-objects. Of course, objects may have multiple levels or relationships.
 
@@ -24,11 +24,12 @@ Here is a short explanation of the different object types of the nodes:
 
 | Object Type| meaning|
 |---|---|
-| seed 	|	Your manually added `Object IDs` are called seeds.| 
-| data 	|	If you try to fetch data of your chosen `Object ID`, the child nodes which are downloaded are called data. Always check the query status to look if your fetch process was successful.|
-| empty		| Your chosen `Object ID` is available, but doesn’t contain the data you’re try to fetchting.|
-|offcut		| Facepager fetch the data of your `Object IDs` how you will set the parameters. E.g. you just will fetch ten results, Facepager stops after ten nodes and will put the not addressed, remaining data into an additional childnode of the type “offcut”.|
-|unpacked	||
+| seed 	|	Your manually added nodes are called "seeds" (the starting `Object IDs`).| 
+| data 	|	When fetching data, the newly created child nodes are labeled data. Always check the query status to look whether the fetching process was successful.|
+|offcut		| After Facepager downloaded data, the result coming from the API is sliced into single data nodes. E.g. every comment of a post results in a single data node. If after slicing there is any data left, the remaining data is put into an 
+additional childnode of type "offcut". If your data comes on multiple pages, an offcut node is created for every page.|
+| empty		| Requesting data for the chosen node did not return any errors, but the result was empty.|
+|unpacked	|If you use the `Unpack List` command, the resulting child nodes are labeled "unpacked"|
 
 The first five columns do not change, because they are crucial throughout the whole data collection process. Other columns are shown as defined in the Column Setup. Multiple objects in the view can be selected at once by pressing down SHIFT or CONTROL while selecting the objects with the mouse. This makes bulk deletions easier and also enables a request against the API for multiple objects at once. 
 
