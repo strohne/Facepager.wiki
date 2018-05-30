@@ -1,5 +1,5 @@
 ### General Settings
-The settings on the right side of the Query Setup apply to all the different modules for fetching data.
+The settings on the right side of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) apply to all the different modules for fetching data.
 
 |Field|Explanation|
 |---|---|
