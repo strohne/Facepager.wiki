@@ -5,7 +5,7 @@
 - [GitHub - bug report](https://github.com/strohne/Facepager/issues)
 
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
-- [The Basic Concept: Working with Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The Basic-Concept. Working with Placeholders and Keys)
+- [The Basic Concept: Working with Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys)
 - [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
 - [OpenAuthorization and Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token)
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)
