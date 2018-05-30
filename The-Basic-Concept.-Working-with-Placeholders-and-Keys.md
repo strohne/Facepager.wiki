@@ -11,7 +11,7 @@ To simplify your work experience with Facepager, learn also the concept of [Plac
 
 ### Placeholders
 
-One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, work with Placeholders instead. These are very useful for this, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the query setup, every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
+One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, work with Placeholders instead. These are very useful for this, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [query setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
 You may use these placeholders in the URL path field (or the resource field respectively) as well as in the parameter values. There are three types of placeholders:
 1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for.
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
@@ -39,7 +39,7 @@ The URL path generated to fetch the data for the three example settings is alway
 
 ### Keys
 
-Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the Nodes View. The data underlying the Data View is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. “user.name”. To quickly get a specific key you can select it in the Data View and click “Add Column”. This will add the corresponding key to the Custom Table Columns field right below the Data View.
+Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. “user.name”. To quickly get a specific key you can select it in the Data View and click “Add Column”. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
 For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example “comments.data.0.message” will only address the first comment, while “comments.data.*.message” will give you the messages of all comments, separated by semicolons:
 
 How the fetched result will show up:
