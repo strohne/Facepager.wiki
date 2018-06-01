@@ -1,0 +1,10 @@
+1.	Click `New Database` in the [Menu bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) to create a blank database.
+2.	In the Facebook tab of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) click on `Login to Facebook` and login to get a valid access token. Notice: the access token is like a password to Facebook. Since it may be printed in the status log and saved in the application settings don't give anyone untrusted access to your computer or to the status log.
+3.	Add Facebook IDs by clicking `Add Nodes` in the menu bar. Enter the last part of a Facebook page, e.g. enter "Uni.Greifswald.de" for the page "https://www.facebook.com/Uni.Greifswald.de/". Alternatively, you can enter "me" as reference to yourself.
+4.	Type `https://graph.facebook.com/v2.12/` into the Base path field of the Query Setup.
+5.	Type `<Object ID>` into the Resource field.
+6.	Delete any parameters. Then add just one parameter: the term `fields` goes into the left side, the term `name,category,fan_count,birthday` goes into the right side. See https://developers.facebook.com/docs/graph-api/reference/page/ for other fields if you like.
+7.	Select one or more nodes in the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view) and click "Fetch data". Look at the status log (make sure "Log all requests" was enabled) to see how the URL is assembled from your settings.
+8.	Click `Expand nodes` in the menu bar and select one of the new child nodes. The raw data is shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right.
+9.	Change the column setup according to your needs by adding keys found in the raw data into the "Custom Table Columns" area. You can use `Add Column` after you clicked on the specific key or just use `Add All Columns`. Don't forget to click `Apply Column Setup` in the [Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup) to add them in the Nodes View.
+10.	For further information, click the `help` button and try the default presets.
