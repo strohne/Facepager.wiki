@@ -34,7 +34,7 @@ In contrast to this way, the suggestions in the dropdown list of the resource fi
 
 **`<Object ID>` is replaced by BobMarley. `<page>` is replaced by `<Object ID>`. So `<page>` is replaced by BobMarley.**
 
-The URL path generated to fetch the data for the three example settings is always "BobMarley/feed?until=2018-05-25&limit=10".
+The URL path generated to fetch the data for the three example settings is always "https://graph.facebook.com/v1.12/BobMarley/feed?until=2018-05-25&limit=10".
 
 ### Keys
 
