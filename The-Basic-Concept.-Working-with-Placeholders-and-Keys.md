@@ -1,8 +1,7 @@
 The main work Facepager is doing for you consists of three steps for every node (see the process model below).
-Firstly, it assembles URLs from node data and the query setup. Secondly, data is requested from the web by using these URLs.
-You can see the URLs in the status log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for export or as new starting points for fetching data.
+Firstly, it assembles URLs from node data and the query setup. Secondly, data is requested from the web by using these URLs. You can see the URLs in the status log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for export or as new starting points for fetching data.
 
-To simplify your work experience with Facepager, learn also the concept of [Placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) and [Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#keys)! These shortcuts will help you to set your parameters easily and will support your understanding of the basic concept.
+To get an basic understanding of Facepager you should learn about [Placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) and [Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#keys)! These concepts are crucial for setting up  the parameters.
 
 
 ![Processmodel](https://github.com/strohne/Facepager/blob/master/docs/images/process_model.png)
@@ -11,7 +10,7 @@ To simplify your work experience with Facepager, learn also the concept of [Plac
 
 ### Placeholders
 
-One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, work with Placeholders instead. These are very useful for this, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [query setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
+One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, Placeholders are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [query setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
 You may use these placeholders in the URL path field (or the resource field respectively) as well as in the parameter values. There are three types of placeholders:
 1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for.
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
