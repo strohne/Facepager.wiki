@@ -1,8 +1,7 @@
-Every beginning can be frustrating and hard, but we want that you have joy at your work with Facepager. Use our Getting Started with [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube) and [Twitter](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter) to learn the first basic steps of Facepager. Even if they’re similar, please note, that you’re working with different APIs. So check regularly the documentaries for changes:
+You are excited about what you can do with Facepager? Click the links to get started with...
 
-Facebook: https://developers.facebook.com/docs/
+- [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook)
+- [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube)
+- [Twitter](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter)
 
-YouTube: https://developer.twitter.com/en/docs
-
-Twitter: https://developers.google.com/youtube/v3/
-
+You will learn the very first basic steps of working with Facepager. The instructions may look similiar. But notice that you’re working with different APIs.
