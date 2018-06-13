@@ -1,5 +1,5 @@
 1.	**Create a database**: Click `New Database` in the [Menu bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) to create a blank database.
-2.	**Login to YouTube**: In the YouTube tab of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup)click on `Login to Google` and login to get a valid access token. Notice: the access token is like a password to Google. Since it may be printed in the status log and saved in the application settings don't give anyone untrusted access to your computer or to the status log.
+2.	**Login to YouTube**: In the YouTube tab of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) click on `Login to Google` and login to get a valid access token. Notice: the access token is like a password to Google. Since it may be printed in the status log and saved in the application settings don't give anyone untrusted access to your computer or to the status log.
 3.	**Add nodes**: Add a YouTube username by clicking `Add Nodes` in the menu bar. You find the user name in the last part of the URL, e.g. enter "UniGreifswald" for the user "https://www.youtube.com/user/UniGreifswald". 
 4.	**Setup query**: Type `https://www.googleapis.com/youtube/v3` into the Base path field of the Query Setup. Type `channels` into the Resource field. Delete any parameters. Then add two parameters: 1. the term `forUsername` goes into the left side, the term `<Object ID> goes into the right side. 2. the term `part` goes into the left side, the term `snippet,statistics,contentDetails` goes into the right side. See https://developers.google.com/youtube/v3/docs/channels for other possibilities if you like.
 5.	**Fetch data**: select one or more nodes in the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view) and click "Fetch data". Look at the status log (make sure "Log all requests" was enabled) to see how the URL is assembled from your settings.
@@ -9,7 +9,7 @@
 
 
 **What is next?**
-- Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys)
-- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get comments of a post and posts of of a Facebook page.
-- For further information click the `Help` button
+- Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys).
+- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get the results of a YouTube video search.
+- For further information click the `Help` button.
 
