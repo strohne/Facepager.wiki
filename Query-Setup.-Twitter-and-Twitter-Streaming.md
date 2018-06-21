@@ -15,6 +15,5 @@ Access to historical data is very limited in the free search API. At the time of
 
 To get older data you can request tweets of specific users instead of searching, see https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html. To limit the request to a certain time period use the parameter `max_id` or `since_id`:
 
-**max_id:** Twitter normally gives you the most recent tweets. To access older tweets you need to know, that IDs for tweets are counted up in the order of the time posted. With the max_id parameter you can then restrict the results to contain only tweets posted before a given ID (plus the tweet with the given ID).
-
-**since_id:** In analogy to max_id you may restrict the result by specifying a since_id. Notice that there are limits to the number of tweets accessible by the API. You can’t always go back in time as far as you want.
+- **max_id:** Twitter normally gives you the most recent tweets. To access older tweets you need to know, that IDs for tweets are counted up in the order of the time posted. With the max_id parameter you can then restrict the results to contain only tweets posted before a given ID (plus the tweet with the given ID).
+- **since_id:** In analogy to max_id you may restrict the result by specifying a since_id. Notice that there are limits to the number of tweets accessible by the API. You can’t always go back in time as far as you want.
