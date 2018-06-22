@@ -15,5 +15,5 @@
 - [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook)
 - [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube)
 - [Twitter and Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming)
-- [Generic and Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic-and-Files)
-
+- [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic)
+- [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files)
