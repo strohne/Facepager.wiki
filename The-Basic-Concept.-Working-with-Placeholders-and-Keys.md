@@ -1,5 +1,5 @@
 The main work Facepager is doing for you consists of three steps for every node (see the process model below).
-Firstly, it assembles URLs from node data and the query setup. Secondly, data is requested from the web by using these URLs. You can see the URLs in the status log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for export or as new starting points for fetching data.
+Firstly, it assembles URLs from node data and the query setup. Secondly, data is requested from the web by using these URLs. You can see the URLs in the status log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for [export](https://github.com/strohne/Facepager/wiki/Export-Data) or as new starting points for fetching data.
 
 To get an basic understanding of Facepager you should learn about [Placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) and [Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#keys)! These concepts are crucial for setting up  the parameters.
 
