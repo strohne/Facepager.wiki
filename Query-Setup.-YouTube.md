@@ -5,6 +5,8 @@ The starting points for working with the YouTube API usually are channels, playl
 -	Every channel contains playlists like “Foreign Language Oscar Winners” (https://www.youtube.com/playlist?list=PLJ8RjvesnvDMgHc17AJU0Pgw3vnLKQnpM).
 -	Videos can be contained within playlists. Every video has an ID. Mostly it’s the last part of URL, for example from: “ "La Strada" Wins Foreign Language Film: 1957 Oscars” with the URL "https://www.youtube.com/watch?v=nvExda62GxI" is the ID **"nvExda62GxI"**. If you search for a video via a playlist this ID is mostly contain in the middle of URL: https://www.youtube.com/watch?v=nvExda62GxI&list=PLJ8RjvesnvDMgHc17AJU0Pgw3vnLKQnpM. It’s the same ID, but positioned in different parts of the URL.
 
+In comparison to e. g. Facebook your new `Object ID` nodes don't have to be just the last part of the page URL. You can also work with search terms. Add them as nodes. Just write the search terms like you would type them on the YouTube website.
+
 
 |Query settings|Explanation|
 |---|---|
