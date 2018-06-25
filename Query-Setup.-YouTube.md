@@ -2,7 +2,7 @@ For detailed information on specific options have a look at the reference of the
 
 The starting points for working with the YouTube API usually are channels, playlists or videos:
 -	A channel is e. g. “Oscars” for "https://www.youtube.com/user/Oscars". If you want to query data about a user, you can get it by requesting channel data with the parameter `forUsername`, see the preset `Channel Details` <br><br>
-![Query Setup YouTube](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_YouTube.png)
+![Query Setup YouTube](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_YouTube.png)<br>_**Please remind**: This screenshot was taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
 -	Every channel contains playlists like “Foreign Language Oscar Winners” (https://www.youtube.com/playlist?list=PLJ8RjvesnvDMgHc17AJU0Pgw3vnLKQnpM).
 -	Videos can be contained within playlists. Every video has an ID. Mostly it’s the last part of URL, for example from: “ "La Strada" Wins Foreign Language Film: 1957 Oscars” with the URL "https://www.youtube.com/watch?v=nvExda62GxI" is the ID **"nvExda62GxI"**.<br>If you search for a video via a playlist this ID is mostly contain in the middle of URL: https://www.youtube.com/watch?v=nvExda62GxI&list=PLJ8RjvesnvDMgHc17AJU0Pgw3vnLKQnpM. It’s the same ID, but positioned in different parts of the URL.
 
