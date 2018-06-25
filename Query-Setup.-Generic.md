@@ -2,6 +2,8 @@ With the Generic module you can fetch data from a lot of different APIs. For thi
 
 The URL of your request is assembled by concatenating the base path, resource and parameters. It is up to you which part of the URL you put into the base path or the resource. You even can put the full URL into the base path and omit resource and parameter setting.
 
+![Query Setup Generic](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Generic.png)
+
 |Query settings|Explanation|
 |---|---|
 |Base path|Enter the first part of the URL to the API into this field. The specific URLs have to be looked up in the documentation of the API provider. |
