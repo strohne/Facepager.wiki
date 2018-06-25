@@ -11,7 +11,7 @@
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)
 - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
 
-# APIs and what you have to keep in mind
+# [APIs and what you have to keep in mind](https://github.com/strohne/Facepager/wiki/APIs-and-what-you-have-to-keep-in-mind)
 - [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook)
 - [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube)
 - [Twitter and Twitter Streaming](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming)
