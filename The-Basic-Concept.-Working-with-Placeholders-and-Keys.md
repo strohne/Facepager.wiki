@@ -20,7 +20,7 @@ Imagine you just added a new node "BobMarley" and you want to fetch the last 10 
 
 ![placeholder_1](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_1.png)
 
-_**Please remind**: These screenshots are taken on 25th of May in 2018. If you try this out youself, adapt the date.  The parameters "since" and "until" do not always work reliable. They’re used here to demonstrate the meaning of placeholders. Furthermore, the APIs are changing constantly, so this approach may be outdated by the time you read this text._
+_**Please remind**: These screenshots were taken on 25th of May in 2018. If you try this out yourself, adapt the date.  The parameters "since" and "until" do not always work reliable. They’re used here to demonstrate the meaning of placeholders. Furthermore, the APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 While this works, it will always give you posts from the BobMarley page, even if you add other nodes to the Nodes View. The very same URL would be assembled with the following options, because the placeholder `<Object ID>` is replaced with the Object ID of the node under consideration:
 
