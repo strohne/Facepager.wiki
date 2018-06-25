@@ -166,7 +166,7 @@ https://github.com/today-is-a-good-day/emojis
 A: Das liegt an den Unterschieden der API von Twitter im Vergleich zu Facebook. Diese lässt nicht die zwingend die gleichen Abfragen zu.
 Beachte außerdem, dass es neben der kostenlosen API auch kostenpflichtige APIs mit mehr Möglichkeiten gibt. Siehe dazu: https://developer.twitter.com/en/docs
 
-**Q: Ist es möglich, Tweets mit Facepager abzufragen, welche älter als sieben Tage sind? **
+**Q: Ist es möglich, Tweets mit Facepager abzufragen, welche älter als sieben Tage sind?**
 
 A: Ältere Tweets zu erhalten gelingt nur über Umwege oder gegen Geld. Es gibt hierbei verschiedene Möglichkeiten.
 1. Du kannst es mit der kostenlosen Version der Premium Search API versuchen. Dazu müsstest du eine eigene App auf Twitter registrieren und kannst dann den Consumer Key und Secret in Facepager eintragen. Siehe dafür folgende Seite: https://developer.twitter.com/en/docs/tweets/search/overview/premium
