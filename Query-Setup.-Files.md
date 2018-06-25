@@ -4,7 +4,11 @@ With the Files module you can download files and store them on your hard drive. 
 
 You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the base path-field of the Files module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
 
-Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about placeholders and keys for more information.
+![Files_URL](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Files_URL.png)
+
+Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) for more information.
+
+![Files_Placeholders](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Files_Placeholders.png)
 
 The URL of your request (the file to download) is assembled by concatenating the base path, resource and parameters. It is up to you which part of the URL you put into the base path or the resource. You even can put the full URL into the base path and omit resource and parameter setting.
 
