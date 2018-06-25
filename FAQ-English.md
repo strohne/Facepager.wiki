@@ -79,7 +79,7 @@ Please note, that most platform providers limit the amount of queries in a speci
 
 **Q: Which export-settings should I use?**
 
-A: If you export your database, you have different possibilities to create the csv-file. You can choose with which symbol you want to separate your columns. You choose whether you want to export only selected nodes or all of them.
+A: If you [export](https://github.com/strohne/Facepager/wiki/Export-Data) your database, you have different possibilities to create the csv-file. You can choose with which symbol you want to separate your columns. You choose whether you want to export only selected nodes or all of them.
 If you have problems with special characters, play with the `Use a BOM` field. BOM means “Byte Order Mark” and is a marker for the character encoding in UTF-format. In this specific format, special characters are stored with two bytes. Since the order of the two bytes is arbitrary a BOM is used to mark the order. A BOM is not always neccessary.
 
 You can also choose to export your database in `wide-format`. If you choose this, the single node levels will be attached next to each other instead of below each other.
