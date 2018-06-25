@@ -179,4 +179,13 @@ A: Twitter and Facebook have completely different APIs.
 Not everything that is possible with the Facebook API is also possible with the one from Twitter - and vice versa.
 Please note the different types of APIs. Some queries are for free, for other you have to pay. Look here: https://developer.twitter.com/en/docs
 
+**Q: Is it possible to fetch tweets which are older than seven days?**
+
+A: To fetch older tweets you have to go detours or have to pay. Therefor you have different possibilities: 
+1. You can try it with the free version of the Premium search API. You have to registries your own App on Twitter to get a Consumer Key and Consumer Secret, which you can enter in Facepager. Look here: https://developer.twitter.com/en/docs/tweets/search/overview/premium
+2. Instead of fetching the search API you could also try to fetch the timelines from users. Please note, that you also have a limit here, You just can fetch the last 3200 tweets of an user. Look here: https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html
+3. Research on the website of Twitter or with a webscraper for the tweet IDs. Facepager can help you to fetch the content of them afterwards. Look here: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
+4. You use the paid version of the APIs of Twitter or services like GNIP. Facepager is here still the tool to fetch all the data.
+
+
 
