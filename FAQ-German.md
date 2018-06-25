@@ -69,7 +69,7 @@ A: Ja, das ist möglich, indem die `Parallel Threads` und die `Requests per minu
 
 **Q: Welche Export-Einstellungen soll ich wählen?**
 
-A: Beim Exportieren der Daten hast du einige Möglichkeiten, die entstehende CSV-Datei bereits vorher nach deinen Vorstellungen zu gestalten.
+A: Beim [Exportieren](https://github.com/strohne/Facepager/wiki/Export-Data) der Daten hast du einige Möglichkeiten, die entstehende CSV-Datei bereits vorher nach deinen Vorstellungen zu gestalten.
 So kannst du hier bspw. festlegen, mit welchem Symbol die einzelnen Spalten voneinander getrennt dargestellt werden sollen.
 Oder ob du nur ausgewählte Nodes exportieren möchtest oder alle vorhandenen.
 Das Feld `Use a BOM` ist in den Grundeinstellungen immer angekreuzt: BOM bedeutet „Byte Order Mark“ und ist ein Erkennungszeichen für die verwendete Zeichenkodierung im UTF-Format.
