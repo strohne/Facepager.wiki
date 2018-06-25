@@ -9,6 +9,8 @@ On Facebook every object has at least one ID. This identifier is shown in the co
 
 With the Facebook Graph API you can get data about the referred objects themselves, as well as data about related objects. The relations between different objects are called edges. Different types of objects have different edges. For example, a page has posts, albums, likes, events and some other edges. Whether you fetch data about the object or about related objects depends on the resource setting explained below.
 
+![Query Setup Facebook](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Facebook.png)
+
 |Query settings|Explanation|
 |---|---|
 |Base path|The base path is always filled with the actual version of the Graph API in the Query Setup. But the Graph API changes from time to time. So check the documentation regularly which version is the latest released. Because in case you use older base paths your fetch-results won’t be complete or the fields you use are not available any more and your fetch process will be end with an error. In case of a modification of the base path, just change it in the Query Setup, e. g. from `https://graph.facebook.com/v2.12/` to `https://graph.facebook.com/v3.0/`.|	
