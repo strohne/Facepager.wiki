@@ -2,7 +2,7 @@ With the Files module you can download files and store them on your hard drive. 
 
 ![cover.source](https://github.com/strohne/Facepager/blob/master/docs/facepager_coversource.png)
 
-You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the URL path-field of the Files module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
+You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the base path-field of the Files module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
 
 Another option would be to use a placeholder in the URL path. In this example the placeholder would be `<cover.source>`. Please read the section about placeholders and keys for more information.
 
