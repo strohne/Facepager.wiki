@@ -38,13 +38,16 @@ The URL path generated to fetch the data for the three example settings is alway
 
 ### Keys
 
-Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. “user.name”. To quickly get a specific key you can select it in the Data View and click “Add Column”. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
-For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example “comments.data.0.message” will only address the first comment, while “comments.data.*.message” will give you the messages of all comments, separated by semicolons:
+Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. “comments.data”. To quickly get a specific key you can select it in the Data View and click “Add Column”. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
 
-How the fetched result will show up:
+How the fetched result will show up if you use `Add All Columns`. The key "comments.data" will show all possible data at once in one column:
 ![keys_1](https://github.com/strohne/Facepager/blob/master/docs/images/keys_1.png)
 
-Use the keys function for a more sorted view:
+For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example “comments.data.0.message” will only address the first comment, while “comments.data.*.message” will give you the messages of all comments, separated by semicolons.
 
+The keys function will get you a more sorted view:
 ![keys_2](https://github.com/strohne/Facepager/blob/master/docs/images/keys_2.png)
+
+If you're intrested in other information of comments.data just change the las part, e. g. in "comments.data.*.created_time".
+
 Remember, that only columns defined in the Column Setup are exported by Facepager. So keys relate to columns in the resulting Excel sheet, while values are the row-values in a single column.
