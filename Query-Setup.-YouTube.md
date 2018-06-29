@@ -16,3 +16,5 @@ In comparison to e. g. Facebook your new `Object ID` nodes don't have to be just
 |Parameters|Some parameters are mandatory, depending on the selected resource. For example, you have to provide the parameter q when searching videos. Simply add search terms as nodes and set the parameter to `<Object ID>`. <br><br> One of the most common parameters is the `part` parameter. With this parameter you say which data fields you want to get back. See the documentation of the specific resource, e.g. regarding channels see https://developers.google.com/youtube/v3/docs/channels/list#parameters.|
 
 Be aware that the amount of requests is limited. The more data you request the faster you run into the rate limit, see https://developers.google.com/youtube/v3/getting-started#quota
+
+Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English).
