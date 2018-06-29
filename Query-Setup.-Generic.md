@@ -14,3 +14,5 @@ The URL of your request is assembled by concatenating the base path, resource an
 |Key for ObjectID|With this setting you choose the value which (after extraction) should denote the Object ID of the node.|
 
 Some interesting APIs may be found on www.programmableweb.com.
+
+Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English).
