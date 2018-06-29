@@ -10,7 +10,7 @@ On Facebook every object has at least one ID. This identifier is shown in the co
 With the Facebook Graph API you can get data about the referred objects themselves, as well as data about related objects. The relations between different objects are called edges. Different types of objects have different edges. For example, a page has posts, albums, likes, events and some other edges. Whether you fetch data about the object or about related objects depends on the resource setting explained below.
 Keep in mind, that Facebook works with hierarchical structures. That's why it can be necessary to fetch different data before you can fetch the one you want.<br>E. g. the most basic structure is<br>1. page,<br>2. posts,<br>3. comments<br>4. and then replies.<br>If you want to fetch comments, you need the data about the posts of the page.
 
-[[/images/query_setup_facebook.png|Query Setup Facebook]]
+[[/images/query_facebook.png|Query Setup Facebook]]
 <br>_**Please remind**: This screenshot was taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 |Query settings|Explanation|
