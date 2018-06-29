@@ -2,7 +2,7 @@
 - [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
 - [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English)
 - [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
-- [GitHub - bug report](https://github.com/strohne/Facepager/issues)
+- [More help](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
 
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
 - [The Basic Concept: Working with Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys)
