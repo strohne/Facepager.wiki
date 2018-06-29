@@ -27,12 +27,7 @@ A: Es gibt zwei verschiedene Wege, über Facepager Zugang zu den Plattformen Fac
 Zum anderen ist es aber auch möglich seine eigene Anwendung bei diesen Plattformen zu registrieren, die dir mehr Kontrolle gibt. Du kannst die Anwendung beispielsweise zur Überprüfung/Review einreichen, um Zugriff auf eingeschränkte Bereiche einer API zu erhalten.
 In beiden Fällen ist Facepager ein zwischengeschaltetes Programm zwischen einer registrierten Anwendung und der API. Die Registrierung (in beiden Fällen) ist notwendig, da der Provider wissen möchte, dass Facepager die Zugriffsberechtigung für die angefragten Daten hat. Wenn du deine eigene Anwendung registrierst, erhältst du einige Kennungen wie eine "Client-ID", die du dann in das Abfrage-Setup eingeben kannst. Abhängig von der API werden verschiedene Arten von Bezeichnungen verwendet:
 
-
-Facebook: Client Id
-
-YouTube: Client Id, Client Secret
-
-Twitter: Consumer Key und Consumer Secret
+Facebook: Client Id<br>YouTube: Client Id, Client Secret<br>Twitter: Consumer Key und Consumer Secret
 
 **Q: Was kann ich mit dem "Scope field" machen?**
 
@@ -50,11 +45,8 @@ Facepager gibt dir keine erweiterten Berechtigungen, welche die Privatsphäre-Ei
 **Q: Welche Ratenbegrenzungen gelten bei Facebook, Twitter und YouTube?**
 A: Es gibt Ratenbegrenzungen, um den Traffic vom Datenextrahieren besser zu kontrollieren und eine Überlastung des Datennetzes zu verhindern.
 Diese unterscheiden sich aber zwischen den APIs. Daher siehe hier in die Dokumentation:
-Facebook: https://developers.facebook.com/docs/graph-api/advanced/rate-limiting
 
-Twitter: https://developer.twitter.com/en/docs/basics/rate-limiting und https://developer.twitter.com/en/docs/basics/rate-limits
-
-YouTube: https://developers.google.com/youtube/v3/getting-started
+Facebook: https://developers.facebook.com/docs/graph-api/advanced/rate-limiting<br>Twitter: https://developer.twitter.com/en/docs/basics/rate-limiting und https://developer.twitter.com/en/docs/basics/rate-limits<br>YouTube: https://developers.google.com/youtube/v3/getting-started
 
 **Q: Ist es möglich eine Abfrage seitenweise (paginated query) durchzuführen?**
 
@@ -92,11 +84,7 @@ Klicke dafür auf den entsprechenden Node. Hier siehst Du die Erklärung, die de
 Falls diese nicht komplett lesbar ist, kopiere die Zeile einfach in ein gängiges Text-Programm.
 Neben den allgemeinen Codes (siehe z. B. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) helfen auch die Dokumentationen der Provider, um Fehlermeldungen zu verstehen:
 
-Facebook: https://developers.facebook.com/docs/
-
-Twitter: https://developer.twitter.com/en/docs
-
-YouTube: https://developers.google.com/youtube/v3/
+Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.twitter.com/en/docs<br>YouTube: https://developers.google.com/youtube/v3/
 
 **Q: Warum ist das Löschen so langsam?**
 
@@ -113,11 +101,7 @@ Sollten hingegen Fehler auftauchen, welche darauf hinweisen, dass das Programm i
 Am wichtigsten sind aber die Dokumentationen der APIs. Dort ist ersichtlich, welche Datenabfragen möglich sind.
 Außerdem ändern sich APIs immer wieder. Wenn etwas nicht funktioniert, solltest Du auf jeden Fall dort nachsehen. Siehe dazu:
  
-Facebook: https://developers.facebook.com/docs/
-
-Twitter: https://developer.twitter.com/en/docs
-
-YouTube: https://developers.google.com/youtube/v3/
+Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.twitter.com/en/docs<br>YouTube: https://developers.google.com/youtube/v3/
 
 
 ## Facebook
@@ -173,12 +157,3 @@ A: Ältere Tweets zu erhalten gelingt nur über Umwege oder gegen Geld. Es gibt 
 2. Du kannst außerdem versuchen statt der Search API die Timelines von Nutzern abzurufen. Allerdings ist das auch begrenzt und zwar auf die letzten 3200 Tweets eines Nutzers. Siehe https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html
 3. Du recherchierst z.B. über die Webseite von Twitter oder über einen Webscraper die Tweet IDs und rufst dann mit Facepager die Inhalte der Tweets ab. Siehe https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
 4. Du benutzt die kostenpflichtigen APIs von Twitter bzw. Dienste wie GNIP. Facepager kann dir dann dabei helfen, die Daten herunterzuladen. 
-
-
-
-
-
-
-
-
-***
