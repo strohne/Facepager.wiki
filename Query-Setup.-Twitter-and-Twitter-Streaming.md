@@ -19,3 +19,5 @@ Access to historical data is very limited in the free search API. At the time of
 - **since_id:** In analogy to max_id you may restrict the result by specifying a since_id. Notice that there are limits to the number of tweets accessible by the API. You can’t always go back in time as far as you want.
 
 Alternatively, you can try out the Premium APIs, see https://developer.twitter.com/en/docs/tweets/search/overview. You then have to register an own App on Twitter and enter the Consumer Key and Consumer secret into the corresponding fields of Facepager.
+
+Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English).
