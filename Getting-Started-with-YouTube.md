@@ -11,5 +11,5 @@
 **What is next?**
 - Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys).
 - Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get the results of a YouTube video search.
-- For further information click the `Help` button.
+- For further information just click through this wiki.
 
