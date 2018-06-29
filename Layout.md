@@ -1,4 +1,4 @@
-![Layout](https://github.com/strohne/Facepager/blob/master/docs/images/layout_full.png)
+[[/images/layout_full.png|Layout Full]]
 
 1. [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) 
 2. [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view)
