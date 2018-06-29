@@ -17,34 +17,34 @@ Linux-Users please have a look at the instructions for running from code: https:
 **Q: Is it necessary to be registered at Facebook or other platforms to use Facepager?**
 
 A: Yes, it is necessary. You log in to Facebook or other platforms via Facepager. Facepager itself doesn’t get any information about you.
-When you log in via Facepager, you will get an access token. This token gives you access to the API of the provider.
-This procedure is called [Open Authorization](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token). This works until you delete the access token from the input field in Facepager.
+When you log in via Facepager, you will get an Access Token. This token gives you access to the API of the provider.
+This procedure is called [Open Authorization](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token). This works until you delete the Access Token from the input field in Facepager.
 If you set a tick at `Clear settings when closing` the token will automatically be deleted when you close Facepager.
 
-**Q: What is an access token?**
+**Q: What is an Access Token?**
 
-A: When you log in to Facebook or the other platforms via Facepager , you will get an [access token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
+A: When you log in to Facebook or the other platforms via Facepager , you will get an [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
 It is a newly generated password that you will get from the provider of the specific API.
-In the query setup, this token will be encoded, whereas it will be visible in the status view.
-If you ask for help, you should black it in screenshots or in the messages from the status view to prevent data misuse.
-If you work on public devices, you should delete your access token before closing Facepager or just set a tick at `clear settings when closing`, because this token is available until you will delete it yourself.
+In the Query Setup, this token will be encoded, whereas it will be visible in the Status View.
+If you ask for help, you should black it in screenshots or in the messages from the Status View to prevent data misuse.
+If you work on public devices, you should delete your Access Token before closing Facepager or just set a tick at `Clear settings when closing`, because this token is available until you will delete it yourself.
 
-**Q: What is the field `Client Id` for?**
+**Q: What is the field "Client Id" for?**
 
 A: There are two different ways to get access to Facebook, Twitter and YouTube via Facepager. 
-Firstly, you can log in with Facepager as it comes and you will get an [access token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token) which is connected to our registration of Facepager at Facebook, Twitter or YouTube. Secondly, it is also possible to register your own application, which gives you more control. For example, you can hand it in for review to get access to restricted areas of an API. 
+Firstly, you can log in with Facepager as it comes and you will get an [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token) which is connected to our registration of Facepager at Facebook, Twitter or YouTube. Secondly, it is also possible to register your own application, which gives you more control. For example, you can hand it in for review to get access to restricted areas of an API. 
 
-In both cases, Facepager will be an intermediary program between a registered application and the API. The registration (either way) is necessary, because the provider wants to know, that Facepager has the permission to access data. If you register your own application you will get some identifiers like a `Client Id` which you can then enter into the field in the query setup. Depending on the API, different types of identifiers are used:
+In both cases, Facepager will be an intermediary program between a registered application and the API. The registration (either way) is necessary, because the provider wants to know, that Facepager has the permission to access data. If you register your own application you will get some identifiers like a "Client Id" which you can then enter into the field in the Query Setup. Depending on the API, different types of identifiers are used:
 
-Facebook: `Client Id`
+Facebook: Client Id
 
-YouTube: `Client Id` and `Client Secret`
+YouTube: Client Id and Client Secret
 
-Twitter: `Consumer Key` and `Consumer Secret`
+Twitter: Consumer Key and Consumer Secret
 
-**Q: What can you do with the `Scope` field?**
+**Q: What can you do with the Scope field?**
 
-The scope field determines which type of permissions are requested at login. Sometimes you need specific permissions, e.g. to access privacy protected data. See the details in the documentation of the specific API.
+The Scope field determines which type of permissions are requested at login. Sometimes you need specific permissions, e. g. to access privacy protected data. See the details in the documentation of the specific API.
 
 **Q: Is it possible to automate the extraction of data temporal?**
 
@@ -67,14 +67,14 @@ YouTube: https://developers.google.com/youtube/v3/getting-started
 
 **Q: Is it possible to run a paginated query?**
 
-A: Yes, it is. For this you use the combination of the `limit` parameter and the number of `maximum pages`.
+A: Yes, it is. For this you use the combination of the `limit` parameter and the number of `Maximum pages`.
 However, it depends on the specific API, how high you can set the `limit` parameter.
 For example, if you extract posts from a  Facebook page, you will have a limit of 100.
 Please regularly look at the documentation of the API. There you find information about which queries are allowed and possible.
 
 **Q: Is it possible to accelerate the download progress in case of a big amount of data?**
 
-A: Yes, it is. Increase the number of `parallel threads` and the `requests per minute` in the query setup.
+A: Yes, it is. Increase the number of `Parallel Threads` and the `Requests per minute` in the Query Setup.
 Please note, that most platform providers limit the amount of queries in a specific time window. 
 
 **Q: Which export-settings should I use?**
@@ -96,7 +96,7 @@ Look out for the newest program version: https://github.com/strohne/Facepager/re
 **Q: I receive error reports. How I can find out, what they mean?**
 
 A: Most errors are common HTTP status codes and not specific Facepager errors.
-You can see them in the status view and in the data view as well. The data view explains more detailed, what went wrong.
+You can see them in the Status View and in the Data View as well. The Data View explains more detailed, what went wrong.
 Just click on the relevant node and you will get more information than just the error code.
 If the explanation is not completely readable, just copy this line to a common text program.
 Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will also help you to understand the error reports:
@@ -154,7 +154,7 @@ Look also here: https://developers.facebook.com/docs/graph-api/reference
 
 A: It depends how much there is. The API does not allow the extraction of very old posts or comments.
 And it will take a lot of time to fetch huge amounts of data because of rate limits by Facebook.
-Facepager itself doesn't allow you to set the “maximum pages” parameter to infinity. This normally isn't necessary or useful.
+Facepager itself doesn't allow you to set the `Maximum pages` parameter to infinity. This normally isn't necessary or useful.
 
 **Q: Can I also fetch the reactions to a Facebook post or comment?**
 
@@ -173,7 +173,7 @@ https://github.com/today-is-a-good-day/emojis
 
 ## Twitter
 
-**Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same parameters?**
+**Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same Parameters?**
 
 A: Twitter and Facebook have completely different APIs.
 Not everything that is possible with the Facebook API is also possible with the one from Twitter - and vice versa.
