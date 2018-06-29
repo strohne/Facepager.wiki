@@ -10,5 +10,5 @@
 **What is next?**
 - Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys).
 - Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get tweets by hashtag or a list of followers of a Twitter feed.
-- For further information click the `Help` button.
+- For further information just click through this wiki.
 
