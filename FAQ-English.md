@@ -1,8 +1,5 @@
 Don't be afraid to have questions. Everyone has them. Here you find the frequently asked questions. There is [German version](https://github.com/strohne/Facepager/wiki/FAQ-German) as well. In case you have more questions: Check out our [Facebook User Group](https://www.facebook.com/groups/facepagerusers). 
 
-
-
-
 1. [General](https://github.com/strohne/Facepager/wiki/FAQ-English#general)
 2. [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-English#facebook)
 3. [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-English#twitter)
@@ -36,11 +33,7 @@ Firstly, you can log in with Facepager as it comes and you will get an [Access T
 
 In both cases, Facepager will be an intermediary program between a registered application and the API. The registration (either way) is necessary, because the provider wants to know, that Facepager has the permission to access data. If you register your own application you will get some identifiers like a "Client Id" which you can then enter into the field in the Query Setup. Depending on the API, different types of identifiers are used:
 
-Facebook: Client Id
-
-YouTube: Client Id and Client Secret
-
-Twitter: Consumer Key and Consumer Secret
+Facebook: Client Id<br>YouTube: Client Id and Client Secret<br>Twitter: Consumer Key and Consumer Secret
 
 **Q: What can you do with the Scope field?**
 
@@ -59,11 +52,7 @@ Facepager will not overcome privacy settings of users.
 
 A: There are rate limits controlling the amount of data traffic in a time slot. The limits are different from API to API. Please see the documentations of the providers:
 
-Facebook: https://developers.facebook.com/docs/graph-api/advanced/rate-limiting
-
-Twitter: https://developer.twitter.com/en/docs/basics/rate-limiting and https://developer.twitter.com/en/docs/basics/rate-limits
-
-YouTube: https://developers.google.com/youtube/v3/getting-started
+Facebook: https://developers.facebook.com/docs/graph-api/advanced/rate-limiting<br>Twitter: https://developer.twitter.com/en/docs/basics/rate-limiting and https://developer.twitter.com/en/docs/basics/rate-limits<br>YouTube: https://developers.google.com/youtube/v3/getting-started
 
 **Q: Is it possible to run a paginated query?**
 
@@ -101,11 +90,7 @@ Just click on the relevant node and you will get more information than just the 
 If the explanation is not completely readable, just copy this line to a common text program.
 Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) the documentations of the providers will also help you to understand the error reports:
 
-Facebook: https://developers.facebook.com/docs/
-
-Twitter: https://developer.twitter.com/en/docs
-
-YouTube: https://developers.google.com/youtube/v3/
+Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.twitter.com/en/docs<br>YouTube: https://developers.google.com/youtube/v3/
 
 **Q: Why does it take so long to delete all the nodes?**
 
@@ -125,13 +110,7 @@ Most important are the documentations of the APIs.
 Take a look there, to know which queries are possible and which are not.
 APIs are changing regularly, that’s why you should take a look at these documentations in case something doesn’t work anymore:
 
-Facebook: https://developers.facebook.com/docs/
-
-Twitter: https://developer.twitter.com/en/docs
-
-YouTube: https://developers.google.com/youtube/v3/
-
-
+Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.twitter.com/en/docs<br>YouTube: https://developers.google.com/youtube/v3/
 
 ## Facebook
 
