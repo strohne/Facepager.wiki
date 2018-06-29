@@ -15,4 +15,4 @@ The URL of your request is assembled by concatenating the base path, resource an
 
 Some interesting APIs may be found on www.programmableweb.com.
 
-Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English).
+**Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English).**
