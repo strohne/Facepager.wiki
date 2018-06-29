@@ -21,22 +21,22 @@ Dieses Verfahren nennt sich Open Authorization. Greifst du hingegen auf andere S
 
 A: Ein [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token) ist der Anmeldeschlüssel (ein generiertes Passwort), den du vom Betreiber einer API erhältst, also zum Beispiel wenn du dich über Facepager bei Facebook, Twitter oder YouTube einloggst. Im Query Setup wird dein Access Token verschlüsselt dargestellt, in der Status View hingegen ist es sichtbar. Um einen Missbrauch deines Access Token zu verhindern, solltest du es unbedingt in deinen Screenshots oder Status-View-Meldungen schwärzen, wenn du um Hilfe bittest (per Mail oder in der Facebookgruppe). Wenn du an frei zugänglichen Computern arbeitest, solltest du dein Access Token vor dem Schließen des Programms löschen oder ein Häkchen bei `Clear settings when closing` setzen. Denn der Zugang über das Access Token bleibt solange bestehen, bis du es selbst löschst.
 
-**Q: Wozu ist das Feld `Client Id` da?**
+**Q: Wozu ist das Feld "Client Id" da?**
 
 A: Es gibt zwei verschiedene Wege, über Facepager Zugang zu den Plattformen Facebook, Twitter und YouTube zu bekommen. Zum einen kann man sich mit Facepager bei den Plattformen einloggen und erhält einen [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
 Zum anderen ist es aber auch möglich seine eigene Anwendung bei diesen Plattformen zu registrieren, die dir mehr Kontrolle gibt. Du kannst die Anwendung beispielsweise zur Überprüfung/Review einreichen, um Zugriff auf eingeschränkte Bereiche einer API zu erhalten.
-In beiden Fällen ist Facepager ein zwischengeschaltetes Programm zwischen einer registrierten Anwendung und der API. Die Registrierung (in beiden Fällen) ist notwendig, da der Provider wissen möchte, dass Facepager die Zugriffsberechtigung für die angefragten Daten hat. Wenn du deine eigene Anwendung registrierst, erhältst du einige Kennungen wie eine Client-ID, die du dann in das Abfrage-Setup eingeben kannst. Abhängig von der API werden verschiedene Arten von Bezeichnungen verwendet:
+In beiden Fällen ist Facepager ein zwischengeschaltetes Programm zwischen einer registrierten Anwendung und der API. Die Registrierung (in beiden Fällen) ist notwendig, da der Provider wissen möchte, dass Facepager die Zugriffsberechtigung für die angefragten Daten hat. Wenn du deine eigene Anwendung registrierst, erhältst du einige Kennungen wie eine "Client-ID", die du dann in das Abfrage-Setup eingeben kannst. Abhängig von der API werden verschiedene Arten von Bezeichnungen verwendet:
 
 
-Facebook: `Client Id`
+Facebook: Client Id
 
-YouTube: `Client Id`, `Client Secret`
+YouTube: Client Id, Client Secret
 
-Twitter: `Consumer Key` und `Consumer Secret`
+Twitter: Consumer Key und Consumer Secret
 
-**Q: Was kann ich mit dem `Scope field` machen?**
+**Q: Was kann ich mit dem "Scope field" machen?**
 
-A: Das `Scope field` legt fest, welcher Berechtigungstyp bei der Anmeldung angefordert wird. Manchmal benötigst du bestimmte Berechtigungen, z. B. um auf geschützte Daten zuzugreifen. Weitere Informationen findest du in der Dokumentation der jeweiligen API.
+A: Das "Scope field" legt fest, welcher Berechtigungstyp bei der Anmeldung angefordert wird. Manchmal benötigst du bestimmte Berechtigungen, z. B. um auf geschützte Daten zuzugreifen. Weitere Informationen findest du in der Dokumentation der jeweiligen API.
 
 **Q: Ist es möglich, das Extrahieren der Daten zeitlich zu automatisieren?**
 
@@ -58,7 +58,7 @@ YouTube: https://developers.google.com/youtube/v3/getting-started
 
 **Q: Ist es möglich eine Abfrage seitenweise (paginated query) durchzuführen?**
 
-A: Ja, ist es. Verändere dafür die Höhe des `Limit` Parameter und erhöhe außerdem die Anzahl der `maximum pages`.
+A: Ja, ist es. Verändere dafür die Höhe des `Limit` Parameter und erhöhe außerdem die Anzahl der `Maximum pages`.
 Allerdings ist es hier wieder von der genutzten API abhängig, wie hoch du den `Limit` Parameter pro Seite setzen kannst.
 Z. B. beim Extrahieren von Posts einer Facebook-Seite ist das derzeitige Limit bei 100.
 Schaue daher immer auch in die Dokumentation der genutzten API, um nachzulesen, was möglich ist.
@@ -145,7 +145,7 @@ Es gibt außerdem in Facepager keine Möglichkeit, die maximale Seitenzahl auf u
 
 **Q: Kann man neben den Likes auch die Reaktionen auf einen Facebook-Posts oder Kommentar extrahieren?**
 
-A: Ja. Siehe hierfür: https://developers.facebook.com/.../v2.11/object/reactions. Wichtig ist dabei, dass das `Resource` Feld entsprechend angepasst wird: `<Object Id>/reactions`.
+A: Ja. Siehe hierfür: https://developers.facebook.com/.../v2.11/object/reactions. Wichtig ist dabei, dass das Resource Feld entsprechend angepasst wird: `<Object Id>/reactions`.
 Wenn eine Übersicht der gesamten Anzahl der jeweiligen Reaktionen erwünscht ist, musst du einen `summary` Parameter hinzufügen und auf `total_count` setzen.
 
 **Q: Kann man das Datum der Likes oder der Reaktionen extrahieren?**
