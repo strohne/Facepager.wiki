@@ -4,7 +4,7 @@ In addition to the normal search API there is a “Twitter Streaming” tab, whi
 
 Starting nodes for fetching data from Twitter usually are search terms, user ids or user names. For example, if you want to get the most recent tweets of someone, you would add his or her username as a node. Once you fetched some tweets, take a look at the detail data. Every tweet has a unique numerical id, which subsequently may serve as starting point or otherwise be used in the parameters.
 
-![Query Setup Twitter](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Twitter.png)<br>_**Please remind**: This screenshot was taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
+[[/images/query_twitter.png|Query Twitter]]<br>_**Please remind**: This screenshot was taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 |Query settings|Explanation|
 |---|---|
