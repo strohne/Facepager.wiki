@@ -1,7 +1,7 @@
 The main work Facepager is doing for you consists of three steps for every node (see the process model below).
-Firstly, it assembles URLs from node data and the query setup. Secondly, data is requested from the web by using these URLs. You can see the URLs in the status log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for [export](https://github.com/strohne/Facepager/wiki/Export-Data) or as new starting points for fetching data.
+Firstly, it assembles URLs from node data and the Query Setup. Secondly, data is requested from the web by using these URLs. You can see the URLs in the Status Log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for [export](https://github.com/strohne/Facepager/wiki/Export-Data) or as new starting points for fetching data.
 
-To get an basic understanding of Facepager you should learn about [Placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) and [Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#keys)! These concepts are crucial for setting up  the parameters.
+To get an basic understanding of Facepager you should learn about "[placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders)" and "[keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#keys)"! These concepts are crucial for setting up the parameters.
 
 
 ![Processmodel](https://github.com/strohne/Facepager/blob/master/docs/images/process_model.png)
@@ -10,17 +10,17 @@ To get an basic understanding of Facepager you should learn about [Placeholders]
 
 ### Placeholders
 
-One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, Placeholders are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [query setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
-You may use these placeholders in the URL path field (or the resource field respectively) as well as in the parameter values. There are three types of placeholders:
+One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, "placeholders" are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
+You may use these placeholders in the Base path field (or the Resource field respectively) as well as in the parameter values. There are three types of placeholders:
 1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for.
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
-3.	Furthermore, placeholders used in the URL path may be defined in the parameters. The name of the placeholder is given on the left side, the value it should be replaced with on the right side. For example, if the URL path is set to `<page>/feed` you should define the placeholder `<page>`, so that it is replaced with the Object ID. See the example below.
+3.	Furthermore, placeholders used in the Base path may be defined in the parameters. The name of the placeholder is given on the left side, the value it should be replaced with on the right side. For example, if the Base path is set to `<page>/feed` you should define the placeholder `<page>`, so that it is replaced with the Object ID. See the example below.
 
 Imagine you just added a new node "BobMarley" and you want to fetch the last 10 posts before the current date from the corresponding Facebook page. There are different equivalent ways to achieve this. One option would be to just type the URL with all needed parameters into the Resource field:
 
 ![placeholder_1](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_1.png)
 
-_**Please remind**: These screenshots were taken on 25th of May in 2018. If you try this out yourself, adapt the date.  The parameters "since" and "until" do not always work reliable. They’re used here to demonstrate the meaning of placeholders. Furthermore, the APIs are changing constantly, so this approach may be outdated by the time you read this text._
+_**Please remind**: These screenshots were taken on 25th of May in 2018. If you try this out yourself, adapt the date.  The parameters `since` and `until` do not always work reliable. They’re used here to demonstrate the meaning of placeholders. Furthermore, the APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 While this works, it will always give you posts from the BobMarley page, even if you add other nodes to the Nodes View. The very same URL would be assembled with the following options, because the placeholder `<Object ID>` is replaced with the Object ID of the node under consideration:
 
@@ -34,20 +34,20 @@ In contrast to this way, the suggestions in the dropdown list of the resource fi
 
 **`<Object ID>` is replaced by BobMarley. `<page>` is replaced by `<Object ID>`. So `<page>` is replaced by BobMarley.**
 
-The URL path generated to fetch the data for the three example settings is always "https://graph.facebook.com/v1.12/BobMarley/feed?until=2018-05-25&limit=10".
+The Base path generated to fetch the data for the three example settings is always "https://graph.facebook.com/v1.12/BobMarley/feed?until=2018-05-25&limit=10".
 
 ### Keys
 
-Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. “comments.data”. To quickly get a specific key you can select it in the Data View and click “Add Column”. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
+Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. To quickly get a specific key you can select it in the Data View and click `Add Column`. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
 
-How the fetched result will show up if you use `Add All Columns`. The key "comments.data" will show all possible data at once in one column:
+How the fetched result will show up if you use `Add All Columns`. The key `comments.data` will show all possible data at once in one column:
 ![keys_1](https://github.com/strohne/Facepager/blob/master/docs/images/keys_1.png)
 
-For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example “comments.data.0.message” will only address the first comment, while “comments.data.*.message” will give you the messages of all comments, separated by semicolons.
+For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example `comments.data.0.message` will only address the first comment, while `comments.data.*.message` will give you the messages of all comments, separated by semicolons.
 
 The keys function will get you a more sorted view:
 ![keys_2](https://github.com/strohne/Facepager/blob/master/docs/images/keys_2.png)
 
-If you're intrested in other information of comments.data just change the las part, e. g. in "comments.data.*.created_time".
+If you're intrested in other information of comments.data just change the las part, e. g. in `comments.data.*.created_time`.
 
 Remember, that only columns defined in the Column Setup are exported by Facepager. So keys relate to columns in the resulting Excel sheet, while values are the row-values in a single column.
