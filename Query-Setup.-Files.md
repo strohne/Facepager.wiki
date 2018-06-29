@@ -1,14 +1,14 @@
 With the Files module you can download files and store them on your hard drive. This could be webpages, pictures from Facebook or any other web resource. For example, look at the data fetched for the Facebook page of Bob Marley. The data was fetched with the Facebook-module:
 
-![cover.source](https://github.com/strohne/Facepager/blob/master/docs/images/facepager_coversource.png)<br>_**Please remind**: These screenshots were taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
+[[/images/facepager_coversource.png|Files cover.source]]<br>_**Please remind**: These screenshots were taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the Base path-field of the Files module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
 
-![Files_URL](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Files_URL.png)
+[[/images/query_files_url.png|Query Setup Files URL]]
 
 Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) for more information.
 
-![Files_Placeholders](https://github.com/strohne/Facepager/blob/master/docs/images/Query_Setup_Files_Placeholders.png)
+[[/images/query_files_placeholders.png|Query Setup Files Placeholders]]
 
 The URL of your request (the file to download) is assembled by concatenating the Base path, Resource and Parameters. It is up to you which part of the URL you put into the base path or the resource. You even can put the full URL into the base path and omit resource and parameter setting.
 
