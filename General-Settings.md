@@ -1,6 +1,6 @@
 The settings on the right side of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) apply to all the different modules for fetching data.
 
-![General Settings](https://github.com/strohne/Facepager/blob/master/docs/images/General_Settings.png)
+[[/images/General_Settings.png|General Settings]]
 
 
 |Field|Explanation|
