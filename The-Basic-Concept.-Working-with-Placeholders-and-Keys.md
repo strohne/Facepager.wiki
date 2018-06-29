@@ -4,7 +4,7 @@ Firstly, it assembles URLs from node data and the Query Setup. Secondly, data is
 To get an basic understanding of Facepager you should learn about "[placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders)" and "[keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#keys)"! These concepts are crucial for setting up the parameters.
 
 
-![Processmodel](https://github.com/strohne/Facepager/blob/master/docs/images/process_model.png)
+[[/images/process_model.png|Processmodel]]
 
 
 
@@ -18,19 +18,19 @@ You may use these placeholders in the Base path field (or the Resource field res
 
 Imagine you just added a new node "BobMarley" and you want to fetch the last 10 posts before the current date from the corresponding Facebook page. There are different equivalent ways to achieve this. One option would be to just type the URL with all needed parameters into the Resource field:
 
-![placeholder_1](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_1.png)
+[[/images/placeholder_1.png|Placeholder 1]]
 
 _**Please remind**: These screenshots were taken on 25th of May in 2018. If you try this out yourself, adapt the date.  The parameters `since` and `until` do not always work reliable. They’re used here to demonstrate the meaning of placeholders. Furthermore, the APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 While this works, it will always give you posts from the BobMarley page, even if you add other nodes to the Nodes View. The very same URL would be assembled with the following options, because the placeholder `<Object ID>` is replaced with the Object ID of the node under consideration:
 
-![placeholder_2](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_2.png)
+[[/images/placeholder_2.png|Placeholder 2]]
 
 **`<Object ID>` is replaced by BobMarley**
 
 In contrast to this way, the suggestions in the dropdown list of the resource field do contain completely different placeholders like `<page>` or `<user>`. So if you select `<page>/feed` as resource, you have to choose a value, which replaces the placeholder `<page>`. Usually this will be `<Object ID>`:
 
-![placeholder_3](https://github.com/strohne/Facepager/blob/master/docs/images/placeholder_3.png)
+[[/images/placeholder_3.png|Placeholder 3]]
 
 **`<Object ID>` is replaced by BobMarley. `<page>` is replaced by `<Object ID>`. So `<page>` is replaced by BobMarley.**
 
@@ -41,12 +41,12 @@ The Base path generated to fetch the data for the three example settings is alwa
 Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. To quickly get a specific key you can select it in the Data View and click `Add Column`. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
 
 How the fetched result will show up if you use `Add All Columns`. The key `comments.data` will show all possible data at once in one column:
-![keys_1](https://github.com/strohne/Facepager/blob/master/docs/images/keys_1.png)
+[[/images/keys_1.png|Keys 1]]
 
 For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example `comments.data.0.message` will only address the first comment, while `comments.data.*.message` will give you the messages of all comments, separated by semicolons.
 
 The keys function will get you a more sorted view:
-![keys_2](https://github.com/strohne/Facepager/blob/master/docs/images/keys_2.png)
+[[/images/keys_2.png|Keys 2]]
 
 If you're intrested in other information of comments.data just change the las part, e. g. in `comments.data.*.created_time`.
 
