@@ -1,6 +1,6 @@
 With the Files module you can download files and store them on your hard drive. This could be webpages, pictures from Facebook or any other web resource. For example, look at the data fetched for the Facebook page of Bob Marley. The data was fetched with the Facebook-module:
 
-![cover.source](https://github.com/strohne/Facepager/blob/master/docs/facepager_coversource.png)<br>_**Please remind**: These screenshots were taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
+![cover.source](https://github.com/strohne/Facepager/blob/master/docs/images/facepager_coversource.png)<br>_**Please remind**: These screenshots were taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
 You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the base path-field of the Files module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
 
