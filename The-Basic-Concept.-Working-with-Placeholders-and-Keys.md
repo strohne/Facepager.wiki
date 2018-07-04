@@ -8,7 +8,7 @@ To get an basic understanding of Facepager you should learn about [placeholders]
 
 
 
-### Placeholders
+## Placeholders
 
 One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, placeholders are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
 You may use these placeholders in the Base path field (or the Resource field respectively) as well as in the parameter values. There are three types of placeholders:
@@ -36,7 +36,7 @@ In contrast to this way, the suggestions in the dropdown list of the resource fi
 
 The Base path generated to fetch the data for the three example settings is always "https://graph.facebook.com/v1.12/BobMarley/feed?until=2018-05-25&limit=10".
 
-### Keys
+## Keys
 
 Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). 
 The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. To get the value on the right side you use the key to the left. Data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. 
