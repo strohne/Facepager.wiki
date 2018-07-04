@@ -2,9 +2,12 @@ For detailed information on specific options of the Twitter API have a look at t
 
 In addition to the normal search API there is a “Twitter Streaming” tab, which allows you to fetch data from Twitter in real-time. See the documentation provided by Twitter for further information: https://developer.twitter.com/en/docs/tweets/filter-realtime/api-reference/post-statuses-filter
 
+## Object types
 Starting nodes for fetching data from Twitter usually are search terms, user ids or user names. For example, if you want to get the most recent tweets of someone, you would add his or her username as a node. Once you fetched some tweets, take a look at the detail data. Every tweet has a unique numerical id, which subsequently may serve as starting point or otherwise be used in the parameters.
 
 [[/images/query_twitter.png|Query Twitter]]<br>_**Please remind**: This screenshot was taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
+
+## Query Settings
 
 |Query settings|Explanation|
 |---|---|
@@ -14,6 +17,7 @@ Starting nodes for fetching data from Twitter usually are search terms, user ids
 |Maximum pages|You can’t get all tweets of all times in a single request. But you may get bunches of tweets one after another, which is called pagination. Increase the maximum pages to get more results. Twitter provides different kinds of pagination and Facepager tries to automatically detect the best way. See the [documentation](https://developer.twitter.com/en/docs/tweets/timelines/overview) of Twitter for further information.
 |Access Token|Crawling data from Twitter requires a login with your user credentials. Before starting your data collection process, you have to complete the login via the corresponding button. A login page directly served by Twitter will open and once the login is successful, Facepager gets an Access Token. With this Access Token Facepager acts on behalf of the logged in user. <br><br> _Note: The Access Token is stored locally on your computer. No personal data is submitted to the developers or any other authority._|
 
+## Access restrictions
 Access to historical data is very limited in the free search API. At the time of this writing you only get data for the last seven days. A workaround ist to request tweets of specific users instead of searching, see https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html. To limit the request to a certain time period use the parameter `max_id` or `since_id`:
 
 - **max_id:** Twitter normally gives you the most recent tweets. To access older tweets you need to know, that IDs for tweets are counted up in the order of the time posted. With the max_id parameter you can then restrict the results to contain only tweets posted before a given ID (plus the tweet with the given ID).
