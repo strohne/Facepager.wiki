@@ -10,7 +10,7 @@ To get an basic understanding of Facepager you should learn about [placeholders]
 
 ### Placeholders
 
-One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, "placeholders" are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
+One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, placeholders are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
 You may use these placeholders in the Base path field (or the Resource field respectively) as well as in the parameter values. There are three types of placeholders:
 1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for.
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
@@ -38,16 +38,17 @@ The Base path generated to fetch the data for the three example settings is alwa
 
 ### Keys
 
-Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. Furthermore, data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. To quickly get a specific key you can select it in the Data View and click `Add Column`. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View.
+Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). 
+The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. To get the value on the right side you use the key to the left. Data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. 
 
-How the fetched result will show up if you use `Add All Columns`. The key `comments.data` will show all possible data at once in one column:
+To quickly get a specific key you can select it in the Data View and click `Add Column`. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View. You can click `Add All Columns` to add keys for all values at once. Nested data will be output as a JSON string containing all the data. For example, the key `comments.data` gives you all items pasted together:
+
 [[/images/keys_1.png|Keys 1]]
 
-For addressing multiple values, you may use the asterisk*-operator. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. For example `comments.data.0.message` will only address the first comment, while `comments.data.*.message` will give you the messages of all comments, separated by semicolons.
+To get a single value you can use a key addressing deeper values. For example, the key `comments.data.0.message` will give you the message content of the first comment only. For addressing multiple values, you may use the asterisk-operator *. Replace a key with the asterisk to address all keys on the same level. All values will be concatenated by semicolons. While `comments.data.0.message` will only address the first comment, `comments.data.*.message` will give you the messages of all comments, separated by semicolons.
 
-The keys function will get you a more sorted view:
 [[/images/keys_2.png|Keys 2]]
 
-If you're intrested in other information of comments.data just change the las part, e. g. in `comments.data.*.created_time`.
+This works the same way for other fields, e.g. `comments.data.*.created_time`.
 
 Remember, that only columns defined in the Column Setup are exported by Facepager. So keys relate to columns in the resulting Excel sheet, while values are the row-values in a single column.
