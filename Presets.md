@@ -14,7 +14,13 @@ To edit presets, load an existing one, make changes in the description and/or ov
 |Buttons|Function|
 |---|---|
 |Apply|Load the selected preset.|
-|New preset|Creates a new preset and stores the current column setup and query settings. Adjust these settings before creating the new preset.[[/images/new_presets.png|New preset]]|
-|Edit preset|Edit the currently selected preset. You can change the name and description or the settings as well. If you want to edit the settings, adjust the Column Setup and query settings before editing the preset. Then click on `Edit preset` and set a tick on `Overwrite parameters with current settings`. Presets marked with an asterisk are default presets and cannot be edited. ![Edit_Presets](https://github.com/strohne/Facepager/blob/master/docs/images/edit_presets.png)|
+|New preset|Creates a new preset and stores the current column setup and query settings. Adjust these settings before creating the new preset.|
+|Edit preset|Edit the currently selected preset. You can change the name and description or the settings as well. If you want to edit the settings, adjust the Column Setup and query settings before editing the preset. Then click on `Edit preset` and set a tick on `Overwrite parameters with current settings`. Presets marked with an asterisk are default presets and cannot be edited.|
 |Delete preset|Deletes the currently selected preset from the list. Presets marked with an asterisk are default presets and cannot be deleted.|
 | Cancel|Close the preset window.|
+
+## Create a preset
+[[/images/new_presets.png|New preset]]
+
+## Edit a preset
+[[/images/edit_presets.png|Edit_Presets]]
