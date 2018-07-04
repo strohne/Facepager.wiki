@@ -25,9 +25,12 @@ A: Ein [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorizatio
 
 A: Es gibt zwei verschiedene Wege, über Facepager Zugang zu den Plattformen Facebook, Twitter und YouTube zu bekommen. Zum einen kann man sich mit Facepager bei den Plattformen einloggen und erhält einen [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
 Zum anderen ist es aber auch möglich seine eigene Anwendung bei diesen Plattformen zu registrieren, die dir mehr Kontrolle gibt. Du kannst die Anwendung beispielsweise zur Überprüfung/Review einreichen, um Zugriff auf eingeschränkte Bereiche einer API zu erhalten.
-In beiden Fällen ist Facepager ein zwischengeschaltetes Programm zwischen einer registrierten Anwendung und der API. Die Registrierung (in beiden Fällen) ist notwendig, da der Provider wissen möchte, dass Facepager die Zugriffsberechtigung für die angefragten Daten hat. Wenn du deine eigene Anwendung registrierst, erhältst du einige Kennungen wie eine "Client-ID", die du dann in das Abfrage-Setup eingeben kannst. Abhängig von der API werden verschiedene Arten von Bezeichnungen verwendet:
+In beiden Fällen ist Facepager ein zwischengeschaltetes Programm zwischen einer registrierten Anwendung und der API. Die Registrierung (in beiden Fällen) ist notwendig, da der Provider wissen möchte, dass Facepager die Zugriffsberechtigung für die angefragten Daten hat. Wenn du deine eigene Anwendung registrierst, erhältst du einige Kennungen wie eine "Client-ID", die du dann in das Abfrage-Setup eingeben kannst. Abhängig von der API werden verschiedene Daten verwendet:
 
 Facebook: Client Id<br>YouTube: Client Id, Client Secret<br>Twitter: Consumer Key und Consumer Secret
+
+Wenn Du eine eigene App registrieren willst, dann schau Dir die Hinweise in der Datei https://github.com/strohne/Facepager/blob/master/src/credentials.py.readme an.
+
 
 **Q: Was kann ich mit dem "Scope field" machen?**
 
