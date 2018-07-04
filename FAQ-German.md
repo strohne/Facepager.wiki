@@ -156,7 +156,7 @@ Beachte außerdem, dass es neben der kostenlosen API auch kostenpflichtige APIs 
 ### Q: Ist es möglich, Tweets mit Facepager abzufragen, welche älter als sieben Tage sind?
 
 A: Ältere Tweets zu erhalten gelingt nur über Umwege oder gegen Geld. Es gibt hierbei verschiedene Möglichkeiten.
-1. Du kannst es mit der kostenlosen Version der Premium Search API versuchen. Dazu müsstest du eine eigene App auf Twitter registrieren und kannst dann den Consumer Key und Secret in Facepager eintragen. Siehe dafür folgende Seite: https://developer.twitter.com/en/docs/tweets/search/overview/premium
+1. Du kannst es mit der kostenlosen Version der Premium Search API versuchen. Dazu müsstest du eine eigene App auf Twitter registrieren und kannst dann Consumer Key und Secret [in Facepager eintragen](https://github.com/strohne/Facepager/wiki/FAQ-English#q-what-is-the-field-client-id-for). Siehe dafür folgende Seite: https://developer.twitter.com/en/docs/tweets/search/overview/premium
 2. Du kannst außerdem versuchen statt der Search API die Timelines von Nutzern abzurufen. Allerdings ist das auch begrenzt und zwar auf die letzten 3200 Tweets eines Nutzers. Siehe https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html
 3. Du recherchierst z.B. über die Webseite von Twitter oder über einen Webscraper die Tweet IDs und rufst dann mit Facepager die Inhalte der Tweets ab. Siehe https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
-4. Du benutzt die kostenpflichtigen APIs von Twitter bzw. Dienste wie GNIP. Facepager kann dir dann dabei helfen, die Daten herunterzuladen. 
+4. Du benutzt die [kostenpflichtigen APIs](https://developer.twitter.com/en/pricing.html) von Twitter bzw. Dienste wie GNIP. Facepager kann dir dann dabei helfen, die Daten herunterzuladen. 
