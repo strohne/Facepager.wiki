@@ -35,6 +35,8 @@ In both cases, Facepager will be an intermediary program between a registered ap
 
 Facebook: Client Id<br>YouTube: Client Id and Client Secret<br>Twitter: Consumer Key and Consumer Secret
 
+If you want to register your own app you will find some hints for the settings in https://github.com/strohne/Facepager/blob/master/src/credentials.py.readme
+
 ### Q: What can you do with the Scope field?
 
 The Scope field determines which type of permissions are requested at login. Sometimes you need specific permissions, e. g. to access privacy protected data. See the details in the documentation of the specific API.
