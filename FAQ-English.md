@@ -116,7 +116,7 @@ Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.tw
 
 ## Facebook
 
-### Q: Is it possible do extract data about group members from private groups?
+### Q: Is it possible to extract data about group members from private groups?
 
 A: No, it is not. As of late, it is not possible to get data of group members, whether the group is private or open.
 Look here: https://developers.facebook.com/docs/graph-api/reference/v2.12/group/members
