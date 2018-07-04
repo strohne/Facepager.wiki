@@ -12,4 +12,4 @@
 **What is next?**
 - Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys).
 - Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get comments of a post and posts of a Facebook page.
-- For further information just click through this wiki.
+- Get familiar with the Facebook Graph API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook) and the [reference on Facebook](https://developers.facebook.com/docs/graph-api).
