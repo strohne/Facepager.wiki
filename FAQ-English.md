@@ -6,19 +6,19 @@ Don't be afraid to have questions. Everyone has them. Here you find the frequent
 
 ## General
 
-**Q: What kind of operating systems does Facepager support?**
+### Q: What kind of operating systems does Facepager support?
 
 A: You can use Facepager with Mac and Windows devices out of the box.
 Linux-Users please have a look at the instructions for running from code: https://github.com/strohne/Facepager/tree/master/src
 
-**Q: Is it necessary to be registered at Facebook or other platforms to use Facepager?**
+### Q: Is it necessary to be registered at Facebook or other platforms to use Facepager?
 
 A: Yes, it is necessary. You log in to Facebook or other platforms via Facepager. Facepager itself doesn’t get any information about you.
 When you log in via Facepager, you will get an Access Token. This token gives you access to the API of the provider.
 This procedure is called [Open Authorization](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token). This works until you delete the Access Token from the input field in Facepager.
 If you set a tick at `Clear settings when closing` the token will automatically be deleted when you close Facepager.
 
-**Q: What is an Access Token?**
+### Q: What is an Access Token?
 
 A: When you log in to Facebook or the other platforms via Facepager , you will get an [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token).
 It is a newly generated password that you will get from the provider of the specific API.
@@ -26,7 +26,7 @@ In the Query Setup, this token will be encoded, whereas it will be visible in th
 If you ask for help, you should black it in screenshots or in the messages from the Status View to prevent data misuse.
 If you work on public devices, you should delete your Access Token before closing Facepager or just set a tick at `Clear settings when closing`, because this token is available until you will delete it yourself.
 
-**Q: What is the field "Client Id" for?**
+### Q: What is the field "Client Id" for?
 
 A: There are two different ways to get access to Facebook, Twitter and YouTube via Facepager. 
 Firstly, you can log in with Facepager as it comes and you will get an [Access Token](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token) which is connected to our registration of Facepager at Facebook, Twitter or YouTube. Secondly, it is also possible to register your own application, which gives you more control. For example, you can hand it in for review to get access to restricted areas of an API. 
@@ -35,38 +35,38 @@ In both cases, Facepager will be an intermediary program between a registered ap
 
 Facebook: Client Id<br>YouTube: Client Id and Client Secret<br>Twitter: Consumer Key and Consumer Secret
 
-**Q: What can you do with the Scope field?**
+### Q: What can you do with the Scope field?
 
 The Scope field determines which type of permissions are requested at login. Sometimes you need specific permissions, e. g. to access privacy protected data. See the details in the documentation of the specific API.
 
-**Q: Is it possible to automate the extraction of data temporal?**
+### Q: Is it possible to automate the extraction of data temporal?
 
 A: Right next to the `fetch` button, you will find the timer function.
 
-**Q: I want to download information about other people. Why do I get different amounts of data for different people?**
+### Q: I want to download information about other people. Why do I get different amounts of data for different people?
 
 A: You only can download data about users on Facebook, Twitter or YouTube which the platform and the users give you access to.
 Facepager will not overcome privacy settings of users.
 
-**Q: How high are the rate limits at Facebook, Twitter and YouTube?**
+### Q: How high are the rate limits at Facebook, Twitter and YouTube?
 
 A: There are rate limits controlling the amount of data traffic in a time slot. The limits are different from API to API. Please see the documentations of the providers:
 
 Facebook: https://developers.facebook.com/docs/graph-api/advanced/rate-limiting<br>Twitter: https://developer.twitter.com/en/docs/basics/rate-limiting and https://developer.twitter.com/en/docs/basics/rate-limits<br>YouTube: https://developers.google.com/youtube/v3/getting-started
 
-**Q: Is it possible to run a paginated query?**
+### Q: Is it possible to run a paginated query?
 
 A: Yes, it is. For this you use the combination of the `limit` parameter and the number of `Maximum pages`.
 However, it depends on the specific API, how high you can set the `limit` parameter.
 For example, if you extract posts from a  Facebook page, you will have a limit of 100.
 Please regularly look at the documentation of the API. There you find information about which queries are allowed and possible.
 
-**Q: Is it possible to accelerate the download progress in case of a big amount of data?**
+### Q: Is it possible to accelerate the download progress in case of a big amount of data?
 
 A: Yes, it is. Increase the number of `Parallel Threads` and the `Requests per minute` in the Query Setup.
 Please note, that most platform providers limit the amount of queries in a specific time window. 
 
-**Q: Which export-settings should I use?**
+### Q: Which export-settings should I use?
 
 A: If you [export](https://github.com/strohne/Facepager/wiki/Export-Data) your database, you have different possibilities to create the csv-file. You can choose with which symbol you want to separate your columns. You choose whether you want to export only selected nodes or all of them.
 If you have problems with special characters, play with the `Use a BOM` field. BOM means “Byte Order Mark” and is a marker for the character encoding in UTF-format. In this specific format, special characters are stored with two bytes. Since the order of the two bytes is arbitrary a BOM is used to mark the order. A BOM is not always neccessary.
@@ -75,14 +75,14 @@ You can also choose to export your database in `wide-format`. If you choose this
 
 If you want full control, instead of exporting you can open your SQLite-database with a database program like SQLite-Browser or R.
 
-**Q: Settings, parameters or presets I usually use do not work anymore. Why?**
+### Q: Settings, parameters or presets I usually use do not work anymore. Why?
 
 A: One explanation could be that the API of the used platform changed.
 Regularly look at the documentation of the specific API.
 Another explanation could be that you use an outdated version of Facepager.
 Look out for the newest program version: https://github.com/strohne/Facepager/releases
 
-**Q: I receive error reports. How I can find out, what they mean?**
+### Q: I receive error reports. How I can find out, what they mean?
 
 A: Most errors are common HTTP status codes and not specific Facepager errors.
 You can see them in the Status View and in the Data View as well. The Data View explains more detailed, what went wrong.
@@ -92,12 +92,12 @@ Next to the general codes (look here: https://en.wikipedia.org/wiki/List_of_HTTP
 
 Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.twitter.com/en/docs<br>YouTube: https://developers.google.com/youtube/v3/
 
-**Q: Why does it take so long to delete all the nodes?**
+### Q: Why does it take so long to delete all the nodes?
 
 A: Well, the focus is on getting data, not on deleting it. ;)
 In case of doubt: Delete the whole database in your windows explorer or edit the created SQLite-database with a different program (e.g. SQLiteBrowser).
 
-**Q: Are there other resources about Facepager than this FAQ?**
+### Q: Are there other resources about Facepager than this FAQ?
 
 A: Yes, of course. Click through the articles of the [wiki](https://github.com/strohne/Facepager/wiki/Facepager) to learn more about the program.
 
@@ -114,36 +114,36 @@ Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.tw
 
 ## Facebook
 
-**Q: Is it possible do extract data about group members from private groups?**
+### Q: Is it possible do extract data about group members from private groups?
 
 A: No, it is not. As of late, it is not possible to get data of group members, whether the group is private or open.
 Look here: https://developers.facebook.com/docs/graph-api/reference/v2.12/group/members
 
-**Q: Can I get the mail address from other Facebook users with Facepager?**
+### Q: Can I get the mail address from other Facebook users with Facepager?
 
 A: No, the API does not allowed this.
 
-**Q: Is it possible to extract data from Facebook by using key words?**
+### Q: Is it possible to extract data from Facebook by using key words?
 
 A: Unfortunately not, because the API does not allowed this.
 However, you can fetch the data you want, like posts, export your results and filter the created csv-file by key words.
 Look also here: https://developers.facebook.com/docs/graph-api/reference
 
-**Q: Is it possible to fetch all the posts and comments of one Facebook page or group?**
+### Q: Is it possible to fetch all the posts and comments of one Facebook page or group?
 
 A: It depends how much there is. The API does not allow the extraction of very old posts or comments.
 And it will take a lot of time to fetch huge amounts of data because of rate limits by Facebook.
 Facepager itself doesn't allow you to set the `Maximum pages` parameter to infinity. This normally isn't necessary or useful.
 
-**Q: Can I also fetch the reactions to a Facebook post or comment?**
+### Q: Can I also fetch the reactions to a Facebook post or comment?
 
 A: Yes, see the preset or the documentation: https://developers.facebook.com/.../v2.11/object/reactions.
 
-**Q: Can I get the date of the likes or reactions?**
+### Q: Can I get the date of the likes or reactions?
 
 A: Unfortunately not, because the API doesn't allow this.
 
-**Q: When I extract comments the emoticons do not look like as they should look like. Why is that?**
+### Q: When I extract comments the emoticons do not look like as they should look like. Why is that?
 
 A: Not every website and device is using the same codes for emoticons.
 That is why your results can look different compared to the original post or comment.
@@ -152,13 +152,13 @@ https://github.com/today-is-a-good-day/emojis
 
 ## Twitter
 
-**Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same Parameters?**
+### Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same Parameters?
 
 A: Twitter and Facebook have completely different APIs.
 Not everything that is possible with the Facebook API is also possible with the one from Twitter - and vice versa.
 Please note the different types of APIs. Some queries are for free, for other you have to pay. Look here: https://developer.twitter.com/en/docs
 
-**Q: Is it possible to fetch tweets which are older than seven days?**
+### Q: Is it possible to fetch tweets which are older than seven days?
 
 A: To fetch older tweets you have to go detours or have to pay. Therefor you have different possibilities: 
 1. You can try it with the free version of the Premium search API. You have to registries your own App on Twitter to get a Consumer Key and Consumer Secret, which you can enter in Facepager. Look here: https://developer.twitter.com/en/docs/tweets/search/overview/premium
