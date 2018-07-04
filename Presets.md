@@ -8,7 +8,7 @@ Use presets to store and load your settings for certain API calls. These presets
 
 To edit presets, load an existing one, make changes in the description and/or overwrite the current settings. Alternatively you can go to the presets folder and edit the preset with a text-editor.
 
-**We encourage you to share your presets with us – do so by mailing the .json-file to the authors of Facepager and provide a short description of your preset!**
+**We encourage you to share your presets with us – do so by mailing the .json-file to [the authors of Facepager](https://github.com/strohne/Facepager/wiki#citation) and provide a short description of your preset!**
 
 ## Meaning of the buttons in the preset window
 |Buttons|Function|
