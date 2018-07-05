@@ -35,7 +35,7 @@ In both cases, Facepager will be an intermediary program between a registered ap
 
 Facebook: Client Id<br>YouTube: Client Id and Client Secret<br>Twitter: Consumer Key and Consumer Secret
 
-If you want to register your own app you will find some hints for the settings in https://github.com/strohne/Facepager/blob/master/src/credentials.py.readme
+If you want to register your own app you will find some hints for the settings in the [source code](https://github.com/strohne/Facepager/blob/master/src/credentials.py.readme). Don't bother about the first lines of the linked file, these are related to running Facepager from code. Skip to the sections starting with "# Create an app".
 
 ### Q: What can you do with the Scope field?
 
