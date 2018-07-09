@@ -7,7 +7,7 @@
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
 - [The Basic Concept: Working with Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys)
 - [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
-- [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/OpenAuthorization-and-Access-Token)
+- [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens)
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)
 - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
 
