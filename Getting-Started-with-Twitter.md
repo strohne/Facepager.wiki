@@ -9,7 +9,7 @@
 8. **Export data**: Click [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV file. Notice the options in the export mode field of the export dialog. You can open CSV files with Excel oder any statistics software you like.
 
 **What is next?**
-- Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys).
+- Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept).
 - Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get tweets by hashtag or a list of followers of a Twitter feed.
 - Get familiar with the Twitter API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and the [documentation on Twitter](https://developer.twitter.com/en/docs).
 

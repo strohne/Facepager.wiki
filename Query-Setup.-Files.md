@@ -6,7 +6,7 @@ You will find the URL to the cover photo in the key `cover.source` in the Data V
 
 [[/images/query_files_url.png|Query Setup Files URL]]
 
-Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders) for more information.
+Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#placeholders) for more information.
 
 [[/images/query_files_placeholders.png|Query Setup Files Placeholders]]
 
@@ -17,7 +17,7 @@ With the Files module you have the following options:
 |Query settings|Explanation|
 |---|---|
 |Base path|The web address of the file you want to download. You can use placeholders to use node data in the URL, see the help section about placeholders and keys.|
-|Resource|The Resource value simply is added to the Base path. You can use placeholders to refer to node data, see the help section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept.-Working-with-Placeholders-and-Keys#placeholders).|
+|Resource|The Resource value simply is added to the Base path. You can use placeholders to refer to node data, see the help section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#placeholders).|
 |Parameters|Every URL consists of different parts. One of these parts is called the query string, which consists of name-value pairs concatenated with ampersands. The query string starts with a question mark. For example, the query string of the URL  `https://gdata.youtube.com/feeds/api/videos?q=Facepager&alt=json&v=2` is `?q=Facepager&alt=json& v=2`. By using parameters you define the name-value pairs in the query string. <br><br> You don’t need to use the parameter fields, the full URL may be entered into the URL path field as well. The parameter field is just a convenient way to assemble query strings and to define placeholders. <br><br>You may specify key-value pairs in the query string of the URL or define placeholders.|
 |Headers|In addition to an URL you can sent so called headers to a server. Headers are used  to set the preferred language settings, to send cookies and for a lot of other things. See https://en.wikipedia.org/wiki/List_of_HTTP_header_fields for a general explanation. You may need to use headers to authorize. For example, if you want to fetch data from Google APIs you need to send your access token with a header field like explained in the presets.|
 |Folder|The folder on your hard drive where the file should be stored.|
