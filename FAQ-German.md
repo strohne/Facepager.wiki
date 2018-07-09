@@ -95,7 +95,7 @@ A: Der Fokus von Facepager liegt auf der Erhebung und nicht auf dem Löschen von
 
 ### Q: Gibt es noch andere Hilfsmittel für Facepager als diese FAQ?
 
-A: Ja! Klick dich einfach ein wenig durch die Artikel dieses [Wikis](https://github.com/strohne/Facepager/wiki/Facepager) , um mehr über das Programm zu lernen.
+A: Ja! Klick dich einfach ein wenig durch die Artikel dieses [Wikis](https://github.com/strohne/Facepager/wiki/About-Facepager) , um mehr über das Programm zu lernen.
 
 In der [Facebookgruppe](https://www.facebook.com/groups/facepagerusers/) findest du eine [Zusammenstellung](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/) verschiedener Anleitungen , welche im Laufe der Zeit entstanden sind. Außerdem ist die Gruppe der erste Anlaufpunkt für Fragen in jeglicher Hinsicht.
 

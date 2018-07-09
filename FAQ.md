@@ -101,7 +101,7 @@ In case of doubt: Delete the whole database in your windows explorer or edit the
 
 ### Q: Are there other resources about Facepager than this FAQ?
 
-A: Yes, of course. Click through the articles of the [wiki](https://github.com/strohne/Facepager/wiki/Facepager) to learn more about the program.
+A: Yes, of course. Click through the articles of the [wiki](https://github.com/strohne/Facepager/wiki/About-Facepager) to learn more about the program.
 
 In the [Facebook User Group](https://www.facebook.com/groups/facepagerusers/) you find also a [compilation](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/) of different manuals that have been written in the past years.
 Furthermore, this group is the first contact point for every question.

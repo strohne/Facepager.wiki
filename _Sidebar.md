@@ -4,7 +4,7 @@
 - [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 - [More help](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
 
-# [What is Facepager?](https://github.com/strohne/Facepager/wiki/Facepager)
+# [What is Facepager?](https://github.com/strohne/Facepager/wiki/About-Facepager)
 - [The Basic Concept: Working with Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept)
 - [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
 - [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens)
