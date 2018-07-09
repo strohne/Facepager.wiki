@@ -24,4 +24,4 @@ With the Files module you have the following options:
 |Custom filename|Normally, the filename would be derived from the URL path. Alternatively, you can specify the filename here. Using placeholders like  `<Object ID>` is possible. Files never get overwritten, because the current date and time is always appended by Facepager. If that is not enough, a running number is added to the file name.|
 |Custom file extension|Normally, Facepager tries to guess the file extension by the content type of the file. In this case this field must be filled with `<None>`. If you know better, specify the file extension, including the leading dot, e.g. `.jpg`.|
 
-**Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ-English).**
+**Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**

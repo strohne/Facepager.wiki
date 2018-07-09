@@ -1,6 +1,6 @@
 # [Home](https://github.com/strohne/Facepager/wiki)
 - [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
-- [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ-English)
+- [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ)
 - [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 - [More help](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
 

@@ -1,8 +1,8 @@
 Don't be afraid to have questions. Everyone has them. Here you find the frequently asked questions. There is [German version](https://github.com/strohne/Facepager/wiki/FAQ-German) as well. In case you have more questions: Check out our [Facebook User Group](https://www.facebook.com/groups/facepagerusers). 
 
-1. [General](https://github.com/strohne/Facepager/wiki/FAQ-English#general)
-2. [Facebook](https://github.com/strohne/Facepager/wiki/FAQ-English#facebook)
-3. [Twitter](https://github.com/strohne/Facepager/wiki/FAQ-English#twitter)
+1. [General](https://github.com/strohne/Facepager/wiki/FAQ#general)
+2. [Facebook](https://github.com/strohne/Facepager/wiki/FAQ#facebook)
+3. [Twitter](https://github.com/strohne/Facepager/wiki/FAQ#twitter)
 
 ## General
 
@@ -163,7 +163,7 @@ Please note the different types of APIs. Some queries are for free, for other yo
 ### Q: Is it possible to fetch tweets which are older than seven days?
 
 A: To fetch older tweets you have to use a workaround or pay:
-1. You can try it with the free version of the Premium search API. You have to register your own App on Twitter to get a Consumer Key and Consumer Secret, which you can [enter in Facepager](https://github.com/strohne/Facepager/wiki/FAQ-English#q-what-is-the-field-client-id-for). Look here: https://developer.twitter.com/en/docs/tweets/search/overview/premium 
+1. You can try it with the free version of the Premium search API. You have to register your own App on Twitter to get a Consumer Key and Consumer Secret, which you can [enter in Facepager](https://github.com/strohne/Facepager/wiki/FAQ#q-what-is-the-field-client-id-for). Look here: https://developer.twitter.com/en/docs/tweets/search/overview/premium 
 2. Instead of using the search API you could also try to fetch the timelines of users. You have a limit here, as well. By the time of this writing you can fetch the last 3200 tweets of a user. Look here: https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html
 3. Use the website of Twitter or a webscraper to get the tweet IDs. Facepager can help you to fetch the content of them afterwards. Look here: https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
 4. You can use the [paid version](https://developer.twitter.com/en/pricing.html) of the APIs of Twitter or services like GNIP. Facepager helps you to fetch the data after you paid for it.
