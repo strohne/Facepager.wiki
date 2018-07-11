@@ -118,12 +118,14 @@ Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.tw
 
 ### Q: Is it possible to extract data about group members from private groups?
 
-A: No, it is not. As of late, it is not possible to get data of group members, whether the group is private or open.
+A: No, it is not. As of late, it is not possible to get data of group members, whether the group is private or open. 
 Look here: https://developers.facebook.com/docs/graph-api/reference/v2.12/group/members
+
+To be precise, it could be possible if you register your own app and hand it in for app review. See https://developers.facebook.com/docs/apps/review/
 
 ### Q: Can I get the mail address from other Facebook users with Facepager?
 
-A: No, the API does not allowed this.
+A: No, the API does not allow this.
 
 ### Q: Is it possible to extract data from Facebook by using key words?
 
