@@ -1,4 +1,4 @@
-For detailed information on specific options have a look at the reference of the API provided by YouTube: https://developers.google.com/youtube/v3/docs/ The documentation may be confusing at the first time. Look out for methods called `list`. You will want to work with these methods most of the time.
+In the [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube) you find a quick introduction. For detailed information on specific options have a look at the reference of the API provided by YouTube: https://developers.google.com/youtube/v3/docs/ The documentation may be confusing at the first time. Look out for methods called `list`. You will want to work with these methods most of the time.
 
 ## Object types
 The starting points for working with the YouTube API usually are users, channels, playlists or videos:
@@ -15,6 +15,7 @@ The starting points for working with the YouTube API usually are users, channels
 |Resource|The most basic resource is "search" to get a list of results for a specific search term. |
 |Parameters|Some parameters are mandatory, depending on the selected resource. For example, you have to provide the parameter `q` when searching videos. Simply add search terms as nodes and set the parameter to `<Object ID>`. <br><br> One of the most common parameters is the `part` parameter. With this parameter you say which data fields you want to get back. See the documentation of the specific resource, e.g. regarding channels see https://developers.google.com/youtube/v3/docs/channels/list#parameters.|
 |Access Token|Crawling data from YouTube requires a login with your user credentials. Before starting your data collection, you have to complete the login via the corresponding button. A login page directly served by Google will open and once the login is successful, Facepager gets an Access Token. With this Access Token Facepager acts on behalf of the logged in user. <br><br> _Note: The Access Token is stored locally on your computer. No personal data is submitted to the developers or any other authority._|
+|Scope|For some endpoints Facepager needs to get permission to manage your account. For example, if you want to get comments you should add "https://www.googleapis.com/auth/youtube.force-ssl" and login to Google again.|
 
 Be aware that the amount of requests is limited. The more data you request the faster you run into the rate limit, see https://developers.google.com/youtube/v3/getting-started#quota
 
