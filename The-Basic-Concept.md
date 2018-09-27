@@ -3,10 +3,7 @@ Firstly, it assembles URLs from node data and the Query Setup. Secondly, data is
 
 To get an basic understanding of Facepager you should learn about [placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#placeholders) and [keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#keys)! These concepts are crucial for setting up the parameters.
 
-
 [[/images/process_model.png|Processmodel]]
-
-
 
 ## Placeholders
 
@@ -15,6 +12,8 @@ You may use these placeholders in the Base path field (or the Resource field res
 1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for.
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
 3.	Furthermore, placeholders used in the Base path may be defined in the parameters. The name of the placeholder is given on the left side, the value it should be replaced with on the right side. For example, if the Base path is set to `<page>/feed` you should define the placeholder `<page>`, so that it is replaced with the Object ID. See the example below.
+
+**Power user hint:** Angle brackets (`<` and `>`) have a special meaning in Facepager. If you literally need these brackets, escape them with a backslash (`\<`). If you need the backslash as well, escape it with another backslash (`\\<`).
 
 Imagine you just added a new node "BobMarley" and you want to fetch the last 10 posts before the current date from the corresponding Facebook page. There are different equivalent ways to achieve this. One option would be to just type the URL with all needed parameters into the Resource field:
 

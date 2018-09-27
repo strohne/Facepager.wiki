@@ -1,4 +1,4 @@
-For detailed information on specific options of the Twitter API have a look at the [documentation](https://developer.twitter.com/en/docs) provided by Twitter. Some information from the documentation also shows up in tooltips when hovering with the mouse cursor over options in the query settings or even over keys in the Data View.
+The [Getting Started section](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter) gives you a quick introduction. For detailed information on specific options of the Twitter API have a look at the [documentation](https://developer.twitter.com/en/docs) provided by Twitter. Some information from the documentation also shows up in tooltips when hovering with the mouse cursor over options in the query settings or even over keys in the Data View.
 
 In addition to the normal search API there is a “Twitter Streaming” tab, which allows you to fetch data from Twitter in real-time. See the documentation provided by Twitter for further information: https://developer.twitter.com/en/docs/tweets/filter-realtime/api-reference/post-statuses-filter
 
