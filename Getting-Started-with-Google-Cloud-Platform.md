@@ -26,7 +26,7 @@ Have a look at https://archive.org/details/audio for tons auf audio files. Try t
 - Login. Make sure you have entered your Client ID and Client Secret before, see above.
 - Add filename as node, e.g. "nobel-peace-speech.flac"
 - Click the button next to the folder input and select the folder on you computer which contains the audio file
-- Select the new node, click Fetch data-button and wait until the file is uploaded.
+- Select the new node, click Fetch data-button and wait until the file is uploaded. Patience please. There is no indiciation of progress yet.
 
 Check the web interface of Google Storage Browser (click the update button): https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
 
