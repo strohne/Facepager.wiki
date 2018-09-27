@@ -5,12 +5,12 @@ The speech recognition of Google is quite impressive. Using this function with F
 ## Register an app
 - Register at Google Cloud Console https://console.cloud.google.com
 - Create a project. See https://cloud.google.com/resource-manager/docs/creating-managing-projects for help.
-- Enable Cloud Text-to-Speech API by entering the name of the API into the search field or by using te sandwich menu. For a list of all APIs see https://cloud.google.com/apis/docs/overview (the section about machine learning possibly is of special interest to you).
+- Enable Cloud Text-to-Speech API by entering the name of the API into the search field or by using the sandwich menu. For a list of all APIs see https://cloud.google.com/apis/docs/overview (the section about machine learning possibly is of special interest to you).
 - Enable Cloud Storage API using the search field or the sandwich menu and open the Storage browser at https://console.cloud.google.com/storage/browser. Create a blank bucket. I recommend to name the bucket by the following scheme: `myfancyusername-myfancybucketname`
 
 - Go back to the API section of your project and create OAuth 2.0 permissions to get Client ID and Client Secret: https://console.cloud.google.com/apis/credentials. You have to fill out the name field for the OAuth dialog with what you like. Leave everything else as is. When asked set the type of application to "other". 
 
-To access the APIs with Facepager, authentication is performed by OAuth2. In the Generic Tab of Facepager click the Settings-button (next to Login-Button) and enter Client ID and Client Secret. When working on a public computer make sure to blank out these fields when closing Facepager. You can set a tick at "Clear settings when closing" to automatically wipe out all the secrets.
+To access the APIs with Facepager, authentication is performed by OAuth2. In the Generic Tab of Facepager click the Settings-button (next to Login-Button) and enter Client ID and Client Secret. The other settings will be filled out later on by the presets coming with Facepager. When working on a public computer make sure to blank out these fields when closing Facepager. You can set a tick at "Clear settings when closing" to automatically wipe out all the secrets.
 
 Be aware of rate limits and prices:
 https://cloud.google.com/speech-to-text/quotas
