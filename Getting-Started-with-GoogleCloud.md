@@ -1,0 +1,62 @@
+The speech recognition of Google is quite impressive. Using this function with Facepager involves a bunch of steps. I think it is worth the time: you will learn a lot about the infrastructure of Google and about how APIs work. Get in touch with the magic of artificial intelligence.
+
+**You will need Facepager v3.10**
+
+## Register an app
+- Register at Google Cloud Console https://console.cloud.google.com
+- Create a project. See https://cloud.google.com/resource-manager/docs/creating-managing-projects for help.
+- Enable Cloud Text-to-Speech API by entering the name of the API into the search field or by using te sandwich menu. For a list of all APIs see https://cloud.google.com/apis/docs/overview (the section about machine learning possibly is of special interest to you).
+- Enable Cloud Storage API using the search field or the sandwich menu and open the Storage browser at https://console.cloud.google.com/storage/browser. Create a blank bucket. I recommend to name the bucket by the following scheme: `myfancyusername-myfancybucketname`
+
+- Go back to the API section of your project and create OAuth 2.0 permissions to get Client ID and Client Secret: https://console.cloud.google.com/apis/credentials. You have to fill out the name field for the OAuth dialog with what you like. Leave everything else as is. When asked set the type of application to "other". 
+
+To access the APIs with Facepager, authentication is performed by OAuth2. In the Generic Tab of Facepager click the Settings-button (next to Login-Button) and enter Client ID and Client Secret. When working on a public computer make sure to blank out these fields when closing Facepager. You can set a tick at "Clear settings when closing" to automatically wipe out all the secrets.
+
+Be aware of rate limits and prices:
+https://cloud.google.com/speech-to-text/quotas
+
+
+## Prepare audio files
+Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. You can convert your files to FLAC with Audacity or similar applications. For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
+
+Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format.
+
+## Upload audio to bucket
+- Preset "Upload to Bucket"
+- Login. Make sure you have entered your Client ID and Client Secret before, see above.
+- Add filename as node, e.g. "nobel-peace-speech.flac"
+- Click the button next to the folder input and select the folder on you computer which contains the audio file
+- Select the new node, click Fetch data-button and wait until the file is uploaded.
+
+Check the web interface of Google Storage Browser (click the update button): https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
+
+## Get contents of bucket
+- Preset "Bucket Contents"
+- Only login if not already done in the step before.
+- Add bucket name as node.
+- Select the new node and fetch data
+- New nodes for every object in the bucket should appear (don't forget to expand nodes)
+
+## Start speech recognition
+- Preset "Asynchrounous speech recognition using cloud storage"
+- Since you now need other permissions (see the scopes-field in the settings) a new login is neccessary.
+- Select the node from you bucket. You fetched these objects in the last step.
+- Fetch data
+
+This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds.
+
+## Fetch result of speech recognition
+- Preset "Get result of asyncronous speech recognition"
+- Only login if not done in the step before
+- Select the node with the operation number
+- Fetch data
+
+As soon as the transcription is ready you get a new node for every sentence. Notice the different alternatives in the detail view. You are now ready to export the result to a csv file.
+
+**Hints:**
+- Instead of uploading the file with Facepager you can use the web interface of Google.
+- Short audio files (< 1 minute) can be processed directly without uploading to cloud storage. See the preset "Synchrounous speech recognition" and https://cloud.google.com/speech-to-text/docs/sync-recognize
+- If you get authentication errors check the scopes, fill out client key and client secret fields and login again. You can add multiple scopes at once to reduce the need to login multiple times, just separate them by a space character. See https://developers.google.com/identity/protocols/googlescopes for a list of scopes.
+- Make sure to use supported file formats and check for typos in the bucket name and file name.
+- For uploading files with Facepager a special kind of placeholders is used. In the payload field you will find the placeholder `<Object ID|file>`. By using the pipe operator in conjunction with the file modifier the value of the placeholder is interpreted as a file name. The placeholder is then replaced by the contents of the file. The filename is relative to the folder specified in the input field below the payload field.
+- If you need to upload files with base64-encoding convert the contents by using the base64-modifier after the pipe: `<Object ID|file|base64>`. This type of placeholder is used in the setting for synchronous speech recognition.
