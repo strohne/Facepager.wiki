@@ -22,7 +22,7 @@ Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. You can conver
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format.
 
 ## Upload audio to bucket
-- Preset "Upload to Bucket"
+- Load preset "Upload files to Google Cloud Storage bucket"
 - Login. Make sure you have entered your Client ID and Client Secret before, see above.
 - Add filename as node, e.g. "nobel-peace-speech.flac"
 - Click the button next to the folder input and select the folder on you computer which contains the audio file
@@ -31,7 +31,7 @@ Have a look at https://archive.org/details/audio for tons auf audio files. Try t
 Check the web interface of Google Storage Browser (click the update button): https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
 
 ## Get contents of bucket
-- Preset "Bucket Contents"
+- Load preset "Get contents of bucket from Google Cloud Storage"
 - Only login if not already done in the step before.
 - Add bucket name as node.
 - Select the new node and fetch data
@@ -46,7 +46,7 @@ Check the web interface of Google Storage Browser (click the update button): htt
 This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds.
 
 ## Fetch result of speech recognition
-- Preset "Get result of asyncronous speech recognition"
+- Preset "Result of asyncronous speech recognition"
 - Only login if not done in the step before
 - Select the node with the operation number
 - Fetch data
