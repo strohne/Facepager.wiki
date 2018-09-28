@@ -21,6 +21,9 @@ Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. You can conver
 
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format.
 
+## Create a database
+In Facepager, click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
+
 ## Upload audio to bucket
 - Load preset "Upload files to Google Cloud Storage bucket"
 - Login. Make sure you have entered your Client ID and Client Secret before, see above.
