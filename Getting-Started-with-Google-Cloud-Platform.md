@@ -1,8 +1,8 @@
-The speech recognition from Google is quite impressive. Using this feature with Facepager requires a number of steps. I think it's worth it: you will learn a lot about Google's infrastructure and how APIs work. Get in touch with the magic of artificial intelligence. First time is intense, second time is simple.
+The speech recognition from Google is quite impressive. Using this feature with Facepager requires a number of steps. I think it's worth it: you will learn a lot about Google's infrastructure and how APIs work. Get in touch with the magic of artificial intelligence. First time is intense, second time is simple. When everything is prepared, step 5 & 6 are sufficient.
 
-**You will need [Facepager v3.10 or newer](https://github.com/strohne/Facepager/releases)**
+**You will need [Facepager v3.10 or newer](https://github.com/strohne/Facepager/releases).**
 
-## 1. Register an app
+## 1. Create a project at Google Cloud Console
 - Register at Google Cloud Console https://console.cloud.google.com
 - Create a project. See https://cloud.google.com/resource-manager/docs/creating-managing-projects for help.
 - Enable Cloud Text-to-Speech API by entering the name of the API into the search field or by using the sandwich menu. For a list of all APIs see https://cloud.google.com/apis/docs/overview (the section about machine learning possibly is of special interest to you).
@@ -30,7 +30,7 @@ Have a look at https://archive.org/details/audio for tons auf audio files. Try t
 - Set the \<bucket\>-parameter to the name of you bucket, e.g. "myfancyusername-myfancybucketname".
 - Select the new node, click Fetch data-button and wait until the file is uploaded. Patience please. There is no indiciation of progress yet.
 
-Check the web interface of Google Storage Browser (click the update button): https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
+Check the web interface of Google Storage Browser: https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
 
 ## 4. Get contents of bucket
 - Load preset "Get contents of bucket from Google Cloud Storage"
@@ -40,7 +40,7 @@ Check the web interface of Google Storage Browser (click the update button): htt
 - New nodes for every object in the bucket should appear (don't forget to expand nodes)
 
 ## 5. Start speech recognition
-- Preset "Asynchrounous speech recognition using cloud storage"
+- Preset "Asynchronous speech recognition using cloud storage"
 - Since you now need other permissions (see the scopes-field in the settings) a new login is neccessary.
 - Select the bucket item that refers to your audio file. You fetched these items in the last step.
 - Fetch data
@@ -57,7 +57,7 @@ As soon as the transcription is ready you get a new node for every sentence. Not
 
 ## Hints
 - Instead of uploading the file with Facepager you can use the web interface of Google: https://console.cloud.google.com/storage/browser
-- Short audio files (< 1 minute) can be processed directly without uploading to cloud storage. See the preset "Synchrounous speech recognition" and https://cloud.google.com/speech-to-text/docs/sync-recognize
+- Short audio files (< 1 minute) can be processed directly without uploading to cloud storage. See the preset "Synchronous speech recognition" and https://cloud.google.com/speech-to-text/docs/sync-recognize
 - Make sure to use supported file formats and check for typos in the bucket name and file name.
 - If you get authentication errors check the scopes, fill out client key and client secret fields and login again. You can add multiple scopes at once to reduce the need to login multiple times, just separate them by a space character. See https://developers.google.com/identity/protocols/googlescopes for a list of scopes.
 - For uploading files with Facepager a special kind of placeholders is used. In the payload field you will find the placeholder `<Object ID|file>`. By using the pipe operator in conjunction with the file modifier the value of the placeholder is interpreted as a file name. The placeholder is then replaced by the contents of the file. The filename is relative to the folder specified in the input field below the payload field.
