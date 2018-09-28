@@ -55,10 +55,13 @@ This results in a node containing an operation number. The file is processed by 
 
 As soon as the transcription is ready you get a new node for every sentence. Notice the different alternatives in the detail view. You are now ready to export the result to a csv file.
 
-## 7. Hints
+## Hints
 - Instead of uploading the file with Facepager you can use the web interface of Google: https://console.cloud.google.com/storage/browser
 - Short audio files (< 1 minute) can be processed directly without uploading to cloud storage. See the preset "Synchrounous speech recognition" and https://cloud.google.com/speech-to-text/docs/sync-recognize
 - Make sure to use supported file formats and check for typos in the bucket name and file name.
 - If you get authentication errors check the scopes, fill out client key and client secret fields and login again. You can add multiple scopes at once to reduce the need to login multiple times, just separate them by a space character. See https://developers.google.com/identity/protocols/googlescopes for a list of scopes.
 - For uploading files with Facepager a special kind of placeholders is used. In the payload field you will find the placeholder `<Object ID|file>`. By using the pipe operator in conjunction with the file modifier the value of the placeholder is interpreted as a file name. The placeholder is then replaced by the contents of the file. The filename is relative to the folder specified in the input field below the payload field.
 - If you need to upload files with base64-encoding feed the contents to the base64-modifier using another pipe: `<Object ID|file|base64>`. This type of placeholder is used in the setting for synchronous speech recognition.
+
+## What is next?
+What about feeding the result to named entity recognition, syntax parsing and sentiment analysis using the Natural Language API? See https://cloud.google.com/natural-language/docs/reference/rest/
