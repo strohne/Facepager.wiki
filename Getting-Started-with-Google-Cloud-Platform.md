@@ -17,7 +17,7 @@ https://cloud.google.com/speech-to-text/quotas
 
 
 ## Prepare audio files
-Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. You can convert your files to FLAC with Audacity or similar applications. For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
+Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. The file must be mono, not stereo. You can convert your files to FLAC with Audacity or similar applications. For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
 
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format.
 
@@ -44,7 +44,7 @@ Check the web interface of Google Storage Browser (click the update button): htt
 ## Start speech recognition
 - Preset "Asynchrounous speech recognition using cloud storage"
 - Since you now need other permissions (see the scopes-field in the settings) a new login is neccessary.
-- Select the node from you bucket. You fetched these objects in the last step.
+- Select the bucket item that refers to your audio file. You fetched these items in the last step.
 - Fetch data
 
 This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds.
