@@ -1,4 +1,4 @@
-The speech recognition from Google is quite impressive. Using this feature with Facepager requires a number of steps. I think it's worth it: you will learn a lot about Google's infrastructure and how APIs work. Get in touch with the magic of artificial intelligence. First time is intense, second time is simple. When everything is prepared, step 5 & 6 are sufficient.
+The speech recognition from Google is quite impressive. Using this feature with Facepager requires a number of steps. I think it's worth it: you will learn a lot about Google's infrastructure and how APIs work. Get in touch with the magic of artificial intelligence. First time is intense, second time is simple. When everything is prepared, steps 5 & 6 are sufficient.
 
 **You will need [Facepager v3.10 or newer](https://github.com/strohne/Facepager/releases).**
 
