@@ -55,6 +55,7 @@ As soon as the transcription is ready you get a new node for every sentence. Not
 
 ## Hints
 - Instead of uploading the file with Facepager you can use the web interface of Google: https://console.cloud.google.com/storage/browser
+- You can skip getting the contents of a bucket if you grasp the name from the browser. Add the name as a node, e.g. "myfancyusername-myfancybucket/awesomespeech.flac". After loading the preset for asychronous speech recognition look at the payload field and change "gs://<bucket>/<name>" to "gs://<Object ID>".
 - Short audio files (< 1 minute) can be processed directly without uploading to cloud storage. See the preset "Synchronous speech recognition" and https://cloud.google.com/speech-to-text/docs/sync-recognize
 - Make sure to use supported file formats and check for typos in the bucket name and file name.
 - If you get authentication errors check the scopes, fill out client key and client secret fields and login again. 
