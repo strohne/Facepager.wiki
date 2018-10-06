@@ -17,7 +17,9 @@ https://cloud.google.com/speech-to-text/quotas
 
 
 ## 2. Prepare audio files
-Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. The file must be mono, not stereo. You can convert your files to FLAC with Audacity or similar applications. For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
+Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. The file must be mono, not stereo. You can convert your [files to mono](https://www.youtube.com/watch?v=ZJ-Nq-os2YI) and [FLAC with Audacity](https://www.youtube.com/watch?v=HQ2GoReFgV0) or similar applications.
+
+For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
 
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format. Not every file works, it has to be mono!
 
