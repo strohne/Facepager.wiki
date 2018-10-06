@@ -2,7 +2,7 @@ The speech recognition from Google is quite impressive. Using this feature with 
 
 **You will need [Facepager v3.10 or newer](https://github.com/strohne/Facepager/releases).**
 
-If you never worked with Facepager before consider going through one of the shorter [Getting Started tutorials](https://github.com/strohne/Facepager/wiki/Getting-Started) and read about the [basic concept](https://github.com/strohne/Facepager/wiki/The-Basic-Concept).
+If you never worked with Facepager before consider going through one of the shorter [Getting Started tutorials](https://github.com/strohne/Facepager/wiki/Getting-Started) and read about the [basic concept](https://github.com/strohne/Facepager/wiki/The-Basic-Concept). Or just keep going going.
 
 ## 1. Create a project at Google Cloud Console
 - Register at Google Cloud Console https://console.cloud.google.com
