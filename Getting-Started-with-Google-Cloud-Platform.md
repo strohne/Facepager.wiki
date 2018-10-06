@@ -41,7 +41,7 @@ Check the web interface of Google Storage Browser: https://console.cloud.google.
 
 ## 5. Start speech recognition
 - Preset "Asynchronous speech recognition using cloud storage"
-- Select the bucket item that refers to your audio file. You fetched these items in the last step.
+- Select the bucket item that refers to your audio file. You fetched these items in the last step. You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
 - Fetch data
 
 This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds.
@@ -51,7 +51,7 @@ This results in a node containing an operation number. The file is processed by 
 - Select the node with the operation number
 - Fetch data
 
-As soon as the transcription is ready you get a new node for every sentence. Notice the different alternatives in the detail view. You are now ready to export the result to a csv file.
+As soon as the transcription is ready you get a new node for every chunk of speech. Notice the different alternatives in the detail view. You are now ready to export the result to a csv file.
 
 ## Hints
 - Instead of uploading the file with Facepager you can use the web interface of Google: https://console.cloud.google.com/storage/browser
