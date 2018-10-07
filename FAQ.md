@@ -6,6 +6,10 @@ Don't be afraid to have questions. Everyone has them. Here you find the frequent
 
 ## General
 
+### Q: Where do I find error messages?
+
+A: When fetching data the error codes are printed in the status view. Furthermore, you find the detailed error messages in the fetched data. Click onto the new node (expand the parent node first) and look at the [detail view](https://github.com/strohne/Facepager/wiki/Layout). If the message is too long, hover your mouse cursor over the item and wait until the tooltip comes up. You can copy the data from the detail view to a text editor to see everything. Or you can [setup the columns](https://github.com/strohne/Facepager/wiki/Layout#column-setup) to show the error message in the data view.
+
 ### Q: What kind of operating systems does Facepager support?
 
 A: You can use Facepager with Mac and Windows devices out of the box.
