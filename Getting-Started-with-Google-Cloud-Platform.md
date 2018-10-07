@@ -35,7 +35,7 @@ Have a look at https://archive.org/details/audio for tons auf audio files. Try t
 
 Check the web interface of Google Storage Browser: https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
 
-If something went wrong check for [error messages](https://github.com/strohne/Facepager/wiki/FAQ#q-where-do-i-find-error-messages) in the detail view.
+If something went wrong check for [error messages](https://github.com/strohne/Facepager/wiki/FAQ#q-where-do-i-find-error-messages) in the data view.
 
 ## 4. Get contents of bucket
 - Load preset "Get contents of bucket from Google Cloud Storage"
