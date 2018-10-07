@@ -22,12 +22,11 @@ https://cloud.google.com/speech-to-text/quotas
 ## 2. Prepare audio files
 Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. The file must be mono, not stereo. You can convert your [files to mono](https://www.youtube.com/watch?v=ZJ-Nq-os2YI) and [FLAC with Audacity](https://www.youtube.com/watch?v=HQ2GoReFgV0) or similar applications.
 
-You can use our [example file](files/audio-german.flac "Example audio file"), it is about weather in Germany. Make sure to change the language to German in step number 5 below.
-
-For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
+You can use our [example file](files/audio-german.flac "Example audio file"). It is about weather in Germany. Credits go to @spiderjens. Make sure to change the language to German in step number 5 below.
 
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format. Not every file works, it has to be mono!
 
+For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
 
 ## 3. Upload audio to bucket
 - Create a database: click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
