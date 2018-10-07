@@ -160,7 +160,7 @@ https://github.com/today-is-a-good-day/emojis
 
 ## Twitter
 
-### Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same Parameters?
+### Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same parameters?
 
 A: Twitter and Facebook have completely different APIs.
 Not everything that is possible with the Facebook API is also possible with the one from Twitter - and vice versa.
