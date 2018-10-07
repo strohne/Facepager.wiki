@@ -26,6 +26,8 @@ For information about other file formats see https://cloud.google.com/speech-to-
 
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format. Not every file works, it has to be mono!
 
+You can use our [example file](files/audio-german.flac "Example audio file"), it is about weather in Germany. Make sure to change the language to German in step number 5 below.
+
 ## 3. Upload audio to bucket
 - Create a database: click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
 - Load preset "Upload files to Google Cloud Storage bucket"
