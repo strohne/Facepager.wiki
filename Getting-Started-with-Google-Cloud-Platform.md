@@ -22,11 +22,12 @@ https://cloud.google.com/speech-to-text/quotas
 ## 2. Prepare audio files
 Audio files need to be FLAC-encoded, preferred is 16bit, 16000Hz. The file must be mono, not stereo. You can convert your [files to mono](https://www.youtube.com/watch?v=ZJ-Nq-os2YI) and [FLAC with Audacity](https://www.youtube.com/watch?v=HQ2GoReFgV0) or similar applications.
 
+You can use our [example file](files/audio-german.flac "Example audio file"), it is about weather in Germany. Make sure to change the language to German in step number 5 below.
+
 For information about other file formats see https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig#AudioEncoding and adjust the settings in the following steps. MP3 or MP4 is not supported.
 
 Have a look at https://archive.org/details/audio for tons auf audio files. Try to find a speech of your favorite politician, some come in FLAC format. Not every file works, it has to be mono!
 
-You can use our [example file](files/audio-german.flac "Example audio file"), it is about weather in Germany. Make sure to change the language to German in step number 5 below.
 
 ## 3. Upload audio to bucket
 - Create a database: click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
@@ -49,7 +50,7 @@ If something went wrong check for [error messages](https://github.com/strohne/Fa
 ## 5. Start speech recognition
 - Preset "Asynchronous speech recognition using cloud storage"
 - Select the bucket item that refers to your audio file. You fetched these items in the last step. You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
-- See the payload for setting file type or language. Leave everything as is for English language and FLAC encoded files. Information about other options can be found in the reference: https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig (click "RecognitionConfig" or "RecognitionAudio").
+- See the payload for setting file type or language. Leave everything as is for English language and FLAC encoded files. Information about other options can be found in the reference: https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig (click "RecognitionConfig" or "RecognitionAudio"). For example, replace "en-US" with "de-DE" for German language files.
 - Fetch data
 
 This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds.
