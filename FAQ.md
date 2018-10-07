@@ -6,6 +6,10 @@ Don't be afraid to have questions. Everyone has them. Here you find the frequent
 
 ## General
 
+### Q: Where do I find error messages?
+
+A: When fetching data the error codes are printed in the status view. Furthermore, you find the detailed error messages in the fetched data. Click onto the new node (expand the parent node first) and look at the [data view](https://github.com/strohne/Facepager/wiki/Layout). If the message is too long, hover your mouse cursor over the item and wait until the tooltip comes up. You can copy the data from the data view to a text editor to see everything. Or you can [setup the columns](https://github.com/strohne/Facepager/wiki/Layout#column-setup) to show the error message in the nodes view.
+
 ### Q: What kind of operating systems does Facepager support?
 
 A: You can use Facepager with Mac and Windows devices out of the box.
@@ -156,7 +160,7 @@ https://github.com/today-is-a-good-day/emojis
 
 ## Twitter
 
-### Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same Parameters?
+### Q: Why are there differences when I fetch data from Twitter and Facebook, even if I use the same parameters?
 
 A: Twitter and Facebook have completely different APIs.
 Not everything that is possible with the Facebook API is also possible with the one from Twitter - and vice versa.
