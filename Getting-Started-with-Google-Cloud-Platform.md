@@ -50,7 +50,7 @@ If something went wrong check for [error messages](https://github.com/strohne/Fa
 ## 5. Start speech recognition
 - Preset "Asynchronous speech recognition using cloud storage"
 - Select the bucket item that refers to your audio file. You fetched these items in the last step. You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
-- See the payload for setting file type or language. Leave everything as is for English language and FLAC encoded files. Information about other options can be found in the reference: https://cloud.google.com/speech-to-text/docs/reference/rest/v1/RecognitionConfig (click "RecognitionConfig" or "RecognitionAudio"). For example, replace "en-US" with "de-DE" for German language files.
+- See the payload for setting file type or language. Leave everything as is for English language and FLAC encoded files. Information about other options can be found in the reference: https://cloud.google.com/speech-to-text/docs/reference/rest/v1/speech/longrunningrecognize (click "RecognitionConfig" or "RecognitionAudio"). For example, replace "en-US" with "de-DE" for German language files.
 - Fetch data
 
 This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds.
