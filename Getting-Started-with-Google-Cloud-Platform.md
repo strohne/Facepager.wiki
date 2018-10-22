@@ -1,4 +1,4 @@
-The speech recognition from Google is quite impressive. Using this feature with Facepager requires a number of steps. I think it's worth it: you will learn a lot about Google's infrastructure and how APIs work. Get in touch with the magic of artificial intelligence. First time is intense, second time is simple. When everything is prepared, steps 5 & 6 are sufficient.
+The speech recognition from Google is quite impressive. Using this feature with Facepager requires a number of steps. I think it's worth it: you will learn a lot about Google's infrastructure and how APIs work. Get in touch with the magic of artificial intelligence. First time is intense, second time is simple. When everything is prepared, steps 4 & 5 are sufficient.
 
 **You will need [Facepager v3.10 or newer](https://github.com/strohne/Facepager/releases).**
 
@@ -41,21 +41,21 @@ Check the web interface of Google Storage Browser: https://console.cloud.google.
 
 If something went wrong check for [error messages](https://github.com/strohne/Facepager/wiki/FAQ#q-where-do-i-find-error-messages) in the data view.
 
-## 4. Get contents of bucket
+Maybe you want to work with files uploaded earlier or with files to uploaded with Facepager. In this case get the contents of your bucket instead of uploading files:
 - Load preset "Get contents of bucket from Google Cloud Storage"
 - Add bucket name as node.
 - Select the new node and fetch data
 - New nodes for every object in the bucket should appear (don't forget to expand nodes)
 
-## 5. Start speech recognition
+## 4. Start speech recognition
 - Preset "Asynchronous speech recognition using cloud storage"
-- Select the bucket item that refers to your audio file. You fetched these items in the last step. You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
+- Select the bucket item that refers to your audio file. You fetched these items in the last step (either by uploading files or by getting bucket content). You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
 - See the payload for setting file type or language. Leave everything as is for English language and FLAC encoded files. Information about other options can be found in the reference: https://cloud.google.com/speech-to-text/docs/reference/rest/v1/speech/longrunningrecognize (click "RecognitionConfig" or "RecognitionAudio"). For example, replace "en-US" with "de-DE" for German language files.
 - Fetch data
 
 This results in a node containing an operation number. The file is processed by Google under this number. Depending on how big your audio file is it takes some time. So repeat the next step until the result is ready. Five minutes of audio should not take longer than 30 seconds. 40 minutes may need up to 20 minutes. 
 
-## 6. Fetch result of speech recognition
+## 5. Fetch result of speech recognition
 - Preset "Result of asyncronous speech recognition"
 - Select the node with the operation number
 - Fetch data
