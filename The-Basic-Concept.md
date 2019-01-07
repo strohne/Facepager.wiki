@@ -33,12 +33,11 @@ In contrast to this way, the suggestions in the dropdown list of the resource fi
 
 **`<Object ID>` is replaced by BobMarley. `<page>` is replaced by `<Object ID>`. So `<page>` is replaced by BobMarley.**
 
-The finial URL generated to fetch the data for the three example settings is always "https://graph.facebook.com/v2.12/BobMarley/feed?until=2018-05-25&limit=10".
+The final URL generated to fetch the data for the three example settings is always "https://graph.facebook.com/v2.12/BobMarley/feed?until=2018-05-25&limit=10".
 
 ## Keys
 
-Another useful concept of Facepager is addressing node data by keys. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). 
-The data underlying the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) is formatted as JSON, which follows a quite simple logic of key-value pairs. To get the value on the right side you use the key to the left. Data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. 
+Another useful concept of Facepager is addressing node data by keys. With keys you pull out data from the nodes. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The starting point is the data shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view). These data are formatted as JSON, which follows a quite simple logic of key-value pairs. To get the value on the right side you use the key to the left. Data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. 
 
 To quickly get a specific key you can select it in the Data View and click `Add Column`. This will add the corresponding key to the Custom Table Columns ([Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup)) field right below the Data View. You can click `Add All Columns` to add keys for all values at once. Nested data will be output as a JSON string containing all the data. For example, the key `comments.data` gives you all items pasted together:
 
