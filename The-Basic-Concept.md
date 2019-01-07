@@ -7,9 +7,9 @@ To get an basic understanding of Facepager you should learn about [placeholders]
 
 ## Placeholders
 
-One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, placeholders are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
+One of the main features of Facepager is that it helps you with assembling URLs for an API. Instead of using the full URLs the whole time, placeholders are used. These are very useful, because they allow you to use data of your nodes. Thus, you don’t need to manually formulate URLs for every single node. In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout), every text in angle brackets (like `<Object ID>`) is handled as a placeholder.
 You may use these placeholders in the Base path field (or the Resource field respectively) as well as in the parameter values. There are three types of placeholders:
-1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for.
+1.	The placeholder `<Object ID>` is always replaced by the Object ID of the node Facepager is currently fetching data for. The Object ID is given in the first column of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout).
 2.	Placeholders may contain keys addressing specific values in the data of a node. For example, the placeholder `<cover.source>` is replaced by the corresponding value. You can look up the value in the Data View.
 3.	Furthermore, placeholders used in the Base path may be defined in the parameters. The name of the placeholder is given on the left side, the value it should be replaced with on the right side. For example, if the Base path is set to `<page>/feed` you should define the placeholder `<page>`, so that it is replaced with the Object ID. See the example below.
 
@@ -33,7 +33,7 @@ In contrast to this way, the suggestions in the dropdown list of the resource fi
 
 **`<Object ID>` is replaced by BobMarley. `<page>` is replaced by `<Object ID>`. So `<page>` is replaced by BobMarley.**
 
-The Base path generated to fetch the data for the three example settings is always "https://graph.facebook.com/v1.12/BobMarley/feed?until=2018-05-25&limit=10".
+The finial URL generated to fetch the data for the three example settings is always "https://graph.facebook.com/v2.12/BobMarley/feed?until=2018-05-25&limit=10".
 
 ## Keys
 
