@@ -6,58 +6,88 @@ Sometimes it is easier to work with the different levels side by side (wide form
 
 ```
 #
-# This script converts csv files of Facepager from long to wide format. 
-# It takes the lowest level (e.g. comments) and joins all levels above (e.g. posts, pages, seed) 
-# as columns instead of rows.
+# This script converts csv files of Facepager 
+# from long to wide format by dissolving the 
+# hierarchy. It takes the lowest level 
+# (e.g. comments) and joins all levels 
+# above (e.g. posts, pages, seed) as columns 
+# instead of rows. 
+#
+# Adjust the filenames in the last rows!
 #
 
 
-# Load libraries
+#
+# Libraries ----
+#
+
 library(tidyverse)
 library(janitor)
 
-# Load data (semicolon as separator)
-data.long <- read_csv2("input.csv",na = "None")
+#
+# Functions ----
+#
 
 # Transform to wide format
-maxlevel = max(data.long$level)
-for (currentlevel in c(maxlevel:0)) {
+hierarchy_to_wide <- function(data.long) {
+  maxlevel = max(data.long$level)
+  for (currentlevel in c(maxlevel:0)) {
+    
+    # Data of current level
+    data.level <- data.long %>% 
+      filter(level == currentlevel) %>% 
+      rename_all(funs(paste0("level",currentlevel,".",.)))
+    
+    # Start with lowest level
+    if (currentlevel == maxlevel)  {
+      
+      data.wide <- data.level
+      
+    } 
+    # Join all other levels
+    else {
+      
+      joinby <- paste0("level",currentlevel,".id")
+      names(joinby) <- paste0("level",currentlevel+1,".parent_id")
+      
+      data.wide <- data.wide %>% 
+        left_join(data.level,by=joinby)
   
-  # Data of current level
-  data.level <- data.long %>% 
-    filter(level == currentlevel) %>% 
-    rename_all(funs(paste0("level",currentlevel,".",.)))
-  
-  # Start with lowest level
-  if (currentlevel == maxlevel)  {
+    }
     
-    data.wide <- data.level
-    
-  } 
-  # Join all other levels
-  else {
-    
-    joinby <- paste0("level",currentlevel,".id")
-    names(joinby) <- paste0("level",currentlevel+1,".parent_id")
-    
-    data.wide <- data.wide %>% 
-      left_join(data.level,by=joinby)
-
   }
   
+  # Clean environment
+  rm(data.level,currentlevel,joinby,maxlevel)
+  
+  # Return value
+  return(data.wide)
 }
 
-# Clean environment
-rm(data.level,currentlevel,joinby,maxlevel)
-
-
 # Remove empty columns
-data.wide <- data.wide %>% 
-  mutate_if(is.character,na_if,"") %>% 
-  remove_empty("cols")
+clean_columns <- function(data) {
+  data <- data %>% 
+    mutate_if(is.character,na_if,"") %>% 
+    remove_empty("cols")
+  
+  return (data)
+}
+
+#
+# Convert file ----
+#
+
+
+# Read csv file (semicolon as separator)
+data.long <- read_csv2("input.csv",na = "None")
+
+# Convert and clean
+data.wide <- hierarchy_to_wide(data.long)
+data.wide <- clean_columns(data.wide)
 
 # Save result
-write_excel_csv2(data.wide,"output.wide.csv")
+write_excel_csv2(data.wide,"output.wide.csv",na ="")
+
 ```
 
 ## Reading the database file
