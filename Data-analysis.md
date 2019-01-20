@@ -40,21 +40,16 @@ hierarchy_to_wide <- function(data.long) {
     
     # Start with lowest level
     if (currentlevel == maxlevel)  {
-      
-      data.wide <- data.level
-      
+      data.wide <- data.level      
     } 
     # Join all other levels
-    else {
-      
+    else {      
       joinby <- paste0("level",currentlevel,".id")
       names(joinby) <- paste0("level",currentlevel+1,".parent_id")
       
       data.wide <- data.wide %>% 
-        left_join(data.level,by=joinby)
-  
-    }
-    
+        left_join(data.level,by=joinby)  
+    }    
   }
   
   # Clean environment
@@ -64,19 +59,18 @@ hierarchy_to_wide <- function(data.long) {
   return(data.wide)
 }
 
+
 # Remove empty columns
 clean_columns <- function(data) {
   data <- data %>% 
     mutate_if(is.character,na_if,"") %>% 
-    remove_empty("cols")
-  
+    remove_empty("cols")  
   return (data)
 }
 
 #
 # Convert file ----
 #
-
 
 # Read csv file (semicolon as separator)
 data.long <- read_csv2("input.csv",na = "None")
