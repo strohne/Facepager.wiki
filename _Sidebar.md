@@ -11,6 +11,7 @@
 - [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens)
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)
 - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
+- [Data analysis](https://github.com/strohne/Facepager/wiki/Data-Analysis)
 
 # [APIs and what you have to keep in mind](https://github.com/strohne/Facepager/wiki/APIs-and-what-you-have-to-keep-in-mind)
 - [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook)
