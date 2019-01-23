@@ -14,6 +14,8 @@ If you never worked with Facepager before consider going through one of the shor
 
   In the Generic Tab of Facepager click the Settings-button (next to Login-Button) and enter Client ID and Client Secret (Google calls this Client Key). The other settings will be filled out later on by the presets coming with Facepager. When you copy the credential data from the Google website be careful not to copy additional whitespaces at the end. The invisible space can lead to an error later in the login dialog.  When working on a public computer make sure to blank out these fields when closing Facepager. You can set a tick at "Clear settings when closing" to automatically wipe out all the secrets.
 
+[[/images/google_extraspace.png|Copy credentials]]
+
 - Open the storage browser at https://console.cloud.google.com/storage/browser. Create a blank bucket. I recommend to name the bucket by the following scheme: `myfancyusername-myfancybucketname`
 
 Be aware of rate limits and prices:
@@ -36,6 +38,8 @@ For information about other file formats see https://cloud.google.com/speech-to-
 - Click the button (`...`) next to the folder input and select the folder on you computer which contains the audio files. In the dialog make sure to check the option "Add files as nodes". Alternatively, you can manually add filenames afterwards, e.g. "nobel-peace-speech.flac".
 - Set the \<bucket\>-parameter to the name of you bucket, e.g. "myfancyusername-myfancybucketname".
 - Select the new node containing the filename, click Fetch data-button and wait until the file is uploaded.
+
+[[/images/google_cloudstorage.png|Query Setup Google Cloud Storage]]
 
 Check the web interface of Google Storage Browser: https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
 
