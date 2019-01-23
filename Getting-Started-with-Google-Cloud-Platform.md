@@ -12,7 +12,7 @@ If you never worked with Facepager before consider going through one of the shor
 
 - To access the APIs with Facepager, authentication is performed by OAuth2. Go to the API section of your project and create OAuth 2.0 permissions to get Client ID and Client Secret: https://console.cloud.google.com/apis/credentials. You have to fill out the name field for the OAuth dialog with what you like. Leave everything else as is. When asked set the type of application to "other". 
 
-  In the Generic Tab of Facepager click the Settings-button (next to Login-Button) and enter Client ID and Client Secret. The other settings will be filled out later on by the presets coming with Facepager. When working on a public computer make sure to blank out these fields when closing Facepager. You can set a tick at "Clear settings when closing" to automatically wipe out all the secrets.
+  In the Generic Tab of Facepager click the Settings-button (next to Login-Button) and enter Client ID and Client Secret (Google calls this Client Key). The other settings will be filled out later on by the presets coming with Facepager. When you copy the credential data from the Google website be careful not to copy additional whitespaces at the end. The invisible space can lead to an error later in the login dialog.  When working on a public computer make sure to blank out these fields when closing Facepager. You can set a tick at "Clear settings when closing" to automatically wipe out all the secrets.
 
 - Open the storage browser at https://console.cloud.google.com/storage/browser. Create a blank bucket. I recommend to name the bucket by the following scheme: `myfancyusername-myfancybucketname`
 
@@ -33,7 +33,7 @@ For information about other file formats see https://cloud.google.com/speech-to-
 - Create a database: click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
 - Load preset "Upload files to Google Cloud Storage bucket"
 - Login. Make sure you have entered your Client ID and Client Secret before, see above. The permissions which are requested are defined in the scopes field. This field is filled by the preset with all scopes you will need for the following steps. 
-- Click the button next to the folder input and select the folder on you computer which contains the audio files. In the dialog make sure to check the option "Add files as nodes". Alternatively, you can manually add filenames afterwards, e.g. "nobel-peace-speech.flac".
+- Click the button (`...`) next to the folder input and select the folder on you computer which contains the audio files. In the dialog make sure to check the option "Add files as nodes". Alternatively, you can manually add filenames afterwards, e.g. "nobel-peace-speech.flac".
 - Set the \<bucket\>-parameter to the name of you bucket, e.g. "myfancyusername-myfancybucketname".
 - Select the new node containing the filename, click Fetch data-button and wait until the file is uploaded. Patience please. There is no indiciation of progress yet.
 
