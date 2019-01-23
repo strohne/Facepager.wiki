@@ -35,7 +35,7 @@ For information about other file formats see https://cloud.google.com/speech-to-
 - Login. Make sure you have entered your Client ID and Client Secret before, see above. The permissions which are requested are defined in the scopes field. This field is filled by the preset with all scopes you will need for the following steps. 
 - Click the button (`...`) next to the folder input and select the folder on you computer which contains the audio files. In the dialog make sure to check the option "Add files as nodes". Alternatively, you can manually add filenames afterwards, e.g. "nobel-peace-speech.flac".
 - Set the \<bucket\>-parameter to the name of you bucket, e.g. "myfancyusername-myfancybucketname".
-- Select the new node containing the filename, click Fetch data-button and wait until the file is uploaded. Patience please. There is no indiciation of progress yet.
+- Select the new node containing the filename, click Fetch data-button and wait until the file is uploaded.
 
 Check the web interface of Google Storage Browser: https://console.cloud.google.com/storage/browser. The file should appear in your bucket.
 
