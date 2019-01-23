@@ -8,7 +8,7 @@ If you never worked with Facepager before consider going through one of the shor
 - Register at Google Cloud Console https://console.cloud.google.com
 - Create a project. See https://cloud.google.com/resource-manager/docs/creating-managing-projects for help.
 - Enable Cloud Text-to-Speech API by entering the name of the API into the search field or by using the sandwich menu. You should find a button to enable the API. Click it. For a list of all APIs see https://cloud.google.com/apis/docs/overview (the section about machine learning possibly is of special interest to you).
-- Enable Cloud Storage API using the search field or the sandwich menu. There should be a button to enable the API. click it.
+- Enable Google Cloud Storage JSON API using the search field or the sandwich menu. There should be a button to enable the API. click it.
 
 - To access the APIs with Facepager, authentication is performed by OAuth2. Go to the API section of your project and create OAuth 2.0 permissions to get Client ID and Client Secret: https://console.cloud.google.com/apis/credentials. You have to fill out the name field for the OAuth dialog with what you like. Leave everything else as is. When asked set the type of application to "other". 
 
