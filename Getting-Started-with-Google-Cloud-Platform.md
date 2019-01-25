@@ -45,7 +45,7 @@ Check the web interface of Google Storage Browser: https://console.cloud.google.
 
 If something went wrong check for [error messages](https://github.com/strohne/Facepager/wiki/FAQ#q-where-do-i-find-error-messages) in the data view.
 
-Maybe you want to work with files uploaded earlier or with files to uploaded with Facepager. In this case get the contents of your bucket instead of uploading files:
+Maybe you want to work with files uploaded earlier or with files not uploaded with Facepager. In this case get the contents of your bucket instead of uploading files:
 - Load preset "Get contents of bucket from Google Cloud Storage"
 - Add bucket name as node.
 - Select the new node and fetch data
@@ -53,7 +53,7 @@ Maybe you want to work with files uploaded earlier or with files to uploaded wit
 
 ## 4. Start speech recognition
 - Preset "Asynchronous speech recognition using cloud storage"
-- Select the bucket item that refers to your audio file. You fetched these items in the last step (either by uploading files or by getting bucket content). You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
+- Select the node with the bucket item that refers to your audio file. You fetched these items in the last step (either by uploading files or by getting bucket content). You can instead add the name of the bucket object as node and adjust the payload setting, see the hints below.
 - See the payload for setting file type or language. Leave everything as is for English language and FLAC encoded files. Information about other options can be found in the reference: https://cloud.google.com/speech-to-text/docs/reference/rest/v1/speech/longrunningrecognize (click "RecognitionConfig" or "RecognitionAudio"). For example, replace "en-US" with "de-DE" for German language files.
 - Fetch data
 
