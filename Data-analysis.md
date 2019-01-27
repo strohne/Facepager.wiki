@@ -107,12 +107,14 @@ library(jsonlite)
 # Functions ----
 #
 
+# Function to read JSON from text
 from_ndjson <- function(data) {
   data[is.na(data)] = "{}"
   jsonlite::stream_in(textConnection(data))
 }
 
-add_response_data <- function (nodes) {
+# Function to convert JSON in the response to columns of a data frame
+parse_response_data <- function (nodes) {
   responses = from_ndjson(nodes$response)
   responses = jsonlite::flatten(responses,recursive = T)
   colnames(responses) = paste0("response.",colnames(responses))
@@ -121,6 +123,7 @@ add_response_data <- function (nodes) {
   nodes
 }
 
+# Function to load data from the database
 load_nodes <- function(dbname) {
   db.con = dbConnect(RSQLite::SQLite(), dbname=dbname,flags=SQLITE_RO)
   
@@ -136,6 +139,6 @@ load_nodes <- function(dbname) {
 #
 
 data <- load_nodes("input.db")
-data <- add_response_data(data)
+data <- parse_response_data(data)
 
 ```
