@@ -142,3 +142,54 @@ data <- load_nodes("input.db")
 data <- parse_response_data(data)
 
 ```
+
+## Prepare data for Gephi
+
+The following code shows how to prepare a like network for visualization with Gephi. First, you need to fetch and export likes of a page and the likes of the likes and so on. Second, you create a node and an edge list by the following script.
+
+
+```
+#
+# Load packages and data ----
+#
+
+library(tidyverse)
+likes <- read_csv2("pirates-likes.csv",na = "None")
+
+#
+# Prepare data ----
+#
+
+# filter out irrelevant rows  (filter)
+# select urelevant columns (select)
+likes <- likes %>%
+  filter(object_type == "data") %>%
+  select(id,parent_id,object_id,name,level)
+
+# Create  edge list:
+# - join parent row to every row  (left_join)
+# - Select and rename columns  (select)
+# - Remove duplicates  (distinct)
+likes.edges <- likes %>%
+  left_join(likes,by= c("parent_id"="id")) %>%
+  select(Source=object_id.y,Target=object_id.x) %>% 
+  distinct() %>% 
+  na.omit()
+
+# Create node list:
+# - Select and rename solumns (select)
+# - Remove duplicates
+likes.nodes <- likes %>%
+  #filter(level < 4) %>% 
+  select(Id=object_id,Label=name) %>% 
+  distinct()
+
+
+#
+# Save for Gephi ----
+#
+
+write_csv(likes.edges,"pirates-likes-edges.csv",na = "")
+write_csv(likes.nodes,"pirates-likes-nodes.csv",na = "")
+
+```
