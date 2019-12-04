@@ -5,15 +5,16 @@ This Getting Started helps you to construct a network of related YouTube videos.
 The following software is needed for this getting started: 
 - [Facepager](https://github.com/strohne/Facepager/releases)
 - [R](https://www.r-project.org/) and [RStudio Desktop](https://rstudio.com/products/rstudio/download/)
-- [Gephi](https://gephi.org/)
+- [Gephi](https://gephi.org/) 
 
-**Part 1: Facepager**
+
+**Part 1: Facepager**  
 The following steps help to extract the data for the network from YouTube and export it using Facepager. A network consists of nodes and the relations between these nodes, the edges. Think about how your network should look like, before collecting the data. For a network of related videos, you can for example decide, whether the nodes should be the titles of the videos or the channels, who posted the videos. The relationship between the videos is in the case of a network of related YouTube videos, that the videos are recommended by YouTube.
 
 1. **Create a database**: Click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) to create a blank database.
 2. **Login to YouTube**: In the YouTube tab of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) click on `Login to Google` and login to get a valid Access Token. Notice: the [Access Token](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens) is like a password to Google. Since it may be printed in the Status Log and saved in the application settings don't give anyone untrusted access to your computer or to the Status Log.
 3. **Add nodes**: For the starting point of the network, add a first YouTube video as a node. Add a YouTube video by clicking `Add Nodes` in the Menu Bar. You find the ID of the Video in the last part of the URL of the Video (the part coming after "watch?v="). For example add O2t8EDyBPPs to get comments to the video [https://www.youtube.com/watch?v=O2t8EDyBPPs](https://www.youtube.com/watch?v=O2t8EDyBPPs). By the way: the video is very much related to this Getting Started, you should definitely watch it. 
-4. **Get information about video**: In a first query, you can collect information about the video added as a node in Step 3. This is required for creating the network later on, as this first video is one node of the network. Therefore, click on `Presets` in the Menu Bar and apply the YouTube Preset "Get video statistics". You can adjust the Parameter `part` by removing "contentDetails" and "statistics" in the right field, so that you only have "snippet" standing there. (This reduces the quota cost of your query. For more information read the section "Quota usage" in the [YouTube Data API Overview](https://developers.google.com/youtube/v3/getting-started). Fetch the data by selecting the node and clicking `Fetch data`. Inspect the data by expanding your node or clicking `Expand nodes` in the Menu Bar. Select the child node and look at the raw data in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right.
+4. **Get information about video**: In a first query, you can collect information about the video added as a node in Step 3. This is required for creating the network later on, as this first video is one node of the network. Therefore, click on `Presets` in the Menu Bar and apply the YouTube Preset "Get video statistics". You can adjust the Parameter `part` by removing "contentDetails" and "statistics" in the right field, so that you only have "snippet" standing there. (This reduces the quota cost of your query. For more information read the section "Quota usage" in the [YouTube Data API Overview](https://developers.google.com/youtube/v3/getting-started).) Fetch the data by selecting the node and clicking `Fetch data`. Inspect the data by expanding your node or clicking `Expand nodes` in the Menu Bar. Select the child node and look at the raw data in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right.
 
 [[/images/get_video_information.png|Get Video Information]] 
 
@@ -27,7 +28,8 @@ The following steps help to extract the data for the network from YouTube and ex
 
 7. **Get further related videos**: You can collect more related videos for further levels. Therefore, you only have to adjust the `Node level` in the Settings section according to the level of the child nodes you want to fetch the data for. Beware, the higher the node level, the more child nodes exist and the longer will the query take. Also, you will reach the rate limit of the API at some point. Then, you can either stop your data collection and export the data as it is or wait until midnight, as you have free requests every day.
 
-8. **Export data**: Expand the nodes and select all the nodes you want to export. Click [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV file. Notice the options in the export mode field of the export dialog. You can open CSV files with Excel or any statistics software you like.
+8. **Export data**: Expand the nodes and select all the nodes you want to export. Click [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV file. Notice the options in the export mode field of the export dialog. You can open CSV files with Excel or any statistics software you like. 
+
 
 
 **Part 2: R-Script**
@@ -76,7 +78,8 @@ videos.nodes <- videos %>%
 write_csv(videos.edges,"related_videos_edges.csv",na = "")
 write_csv(videos.nodes,"related_videos_nodes.csv",na = "")
 
-```
+```  
+
 
 **Part 3: Gephi**
 The following steps show you, how to visualize the network of related videos and perform some basic network analysis.
@@ -90,6 +93,7 @@ To get a more profound idea of the available features in Gephi for network visua
 
 **What is next?**
 - Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept).
-- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get the results of a YouTube video search.
-- Get familiar with the YouTube API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube) and the [reference on Google](https://developers.google.com/youtube/v3/docs/).
+- Get familiar with the YouTube API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube) and the [reference on Google](https://developers.google.com/youtube/v3/docs/).  
 
+
+**Note**: This page is under construction. Please apologize errors, mistakes and bugs.
