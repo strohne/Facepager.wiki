@@ -1,4 +1,4 @@
-This Getting Started helps you to construct a network of related YouTube videos. In the first part, you will learn how to collect and export the needed data with Facepager. The second part is a R-Script, which prepares the data by creating a node list and an edge list. The third part depicts exemplary how to visualize the network with Gephi.
+This Getting Started helps you to construct a network of related YouTube videos. In the first part, you will learn how to collect and export the needed data with Facepager. The second part contains a R-Script to prepare the data by creating a node list and an edge list. The third part shows how to visualize the network with Gephi. 
 
 [[/images/network_related_videos.png|Network of Videos]]
 
@@ -7,6 +7,7 @@ The following software is needed for this tutorial:
 - [R](https://www.r-project.org/) and [RStudio Desktop](https://rstudio.com/products/rstudio/download/)
 - [Gephi](https://gephi.org/) 
 
+If you never worked with these tools it will take you some time to get familiar. Eventually, you hopefully learn the basics about how to create all kinds of networks.
 
 # Part 1: Facepager
 The following steps show how to extract the data for the network from YouTube and export it using Facepager. A network consists of nodes and the relations between these nodes, the edges. Think about how your network should look like before collecting the data. For a network of related videos you can, for example, decide whether the nodes should be the titles of the videos or the channels posting the videos. In the following example, the relationship between two videos is based on videos recommended by YouTube on the basis of the current video.
