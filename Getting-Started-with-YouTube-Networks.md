@@ -28,7 +28,11 @@ The following steps show how to extract the data for the network from YouTube an
 8. **Export data**: Expand the nodes and select all the nodes you want to export. Click [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV file. Notice the options in the export mode field of the export dialog. You can open CSV files with Excel or any statistics software you like. 
 
 # Part 2: R script
-The following R-script prepares the data for a network analysis by creating a nodes list and an edges list. These lists can be used in R or Gephi. First, install R and RStudio. Second, create a new RStudio project and place the CSV file (related_videos.csv) into the project folder. Third, run the following script to produce two new CSV files containing nodes and edges.
+The following R-script prepares the data for a network analysis by creating a nodes list and an edges list. These lists can be used in R or Gephi. 
+
+1. Create a new RStudio project.
+2. Place the CSV file (related_videos.csv) into the project folder of your project. 
+3. Create a new R script, paste the following code, then run the script to produce two new CSV files containing nodes and edges.
 
 ```
 #
