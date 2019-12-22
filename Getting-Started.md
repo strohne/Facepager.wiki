@@ -5,7 +5,7 @@ You are excited about what you can do with Facepager? Click the links to get sta
 - [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook)
 
 Some more elaborate tutorials:
-- [Crawling Links from Webpages](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Crawling-Links-from-Webpages)
+- [Scraping Links from Webpages](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Scraping-Links-from-Webpages)
 - [YouTube Related Videos Network](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks)
 - [Google Cloud Platform](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Google-Cloud-Platform)
 
