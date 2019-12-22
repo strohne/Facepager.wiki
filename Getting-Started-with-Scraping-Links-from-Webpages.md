@@ -1,6 +1,6 @@
 This Getting Started introduces you to the basics of webscraping with the help of Facepager. Webscraping can be used to extract information from the HTML source code of webpages.  
 
-With the Generic Module in Facepager you can download the HTML source code from a webpage and simultaneously extract all the links from this page. These links are automatically added as new nodes and can then be used as starting points for further downloads. Following the links is a technique called webcrawling. By crawling the web you can, for example, explore the Blogosphere.
+With the Generic Module in Facepager you can download the HTML source code from a webpage and simultaneously extract all the links from that page. These links are automatically added as new nodes and can then be used as starting points for further downloads. Following the links is a technique called webcrawling. By crawling the web you can, for example, explore the Blogosphere.
 
 1. **Create a database**: Click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) to create a blank database.
 2. **Add seed node**: Add the URL of a webpage as a first node. This seed node will serve as the starting point for the scraping. Click `Add Nodes` in the Menu Bar and, for example, enter "https://en.wikipedia.org/wiki/Web_scraping". 
