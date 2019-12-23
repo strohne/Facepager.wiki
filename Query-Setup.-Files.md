@@ -1,8 +1,10 @@
-With the Files module you can download files and store them on your hard drive. This could be webpages, pictures from Facebook or any other web resource. For example, look at the data fetched for the Facebook page of Bob Marley. The data was fetched with the Facebook-module:
+*Please note: parts of the text refer to the former Files module. The Files module was replaced by the Generic module with more options.*
+
+With the Generic module you can download files and store them on your hard drive. This could be webpages, pictures from Facebook or any other web resource. For example, look at the data fetched for the Facebook page of Bob Marley. The data was fetched with the Facebook-module:
 
 [[/images/facepager_coversource.png|Files cover.source]]<br>_**Please remind**: These screenshots were taken on 25th of June in 2018. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text._
 
-You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the Base path-field of the Files module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
+You will find the URL to the cover photo in the key `cover.source` in the Data View. One option would be to copy the URL and paste it into the Base path-field of the Generic module. After specifying a folder and clicking `Fetch Data` you will find the picture on your hard drive in the selected folder. Additionally a child node is created containing information about the file location.
 
 [[/images/query_files_url.png|Query Setup Files URL]]
 
@@ -12,7 +14,7 @@ Another option would be to use a placeholder in the Resource. In this example th
 
 The URL of your request (the file to download) is assembled by concatenating the Base path, Resource and Parameters. It is up to you which part of the URL you put into the base path or the resource. You even can put the full URL into the base path and omit resource and parameter setting.
 
-With the Files module you have the following options:
+With the Generic module you have the following options:
 
 |Query settings|Explanation|
 |---|---|
