@@ -22,4 +22,4 @@ In order to analyze the data, you can use different kinds of statistics software
 
 To learn more about Facepager, have a look at the introduction to the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept).
 
-*Note: This page is under construction. Please apologize errors, mistakes and bugs.*
+*Credits go to ChantalGrtnr!*
