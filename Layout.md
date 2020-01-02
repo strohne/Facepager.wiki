@@ -28,14 +28,14 @@ Here is a short explanation of the different object types of the nodes:
 | data 	|	When fetching data, the newly created child nodes are labeled data. Always check the Query Status to look whether the fetching process was successful.|
 |offcut		| After Facepager downloaded data, the result coming from the API is sliced into single data nodes. E. g. every comment of a post results in a single data node. If after slicing there is any data left, the remaining data is put into an additional childnode of type "offcut". If your data comes on multiple pages, an offcut node is created for every page.|
 | empty		| Requesting data for the chosen node did not return any errors, but the result was empty.|
-|unpacked	|If you use the `Unpack List` command, the resulting child nodes are labeled "unpacked"|
+|unpacked	|If you use the `Extract Data` command, the resulting child nodes are labeled "unpacked"|
 
 The first five columns do not change, because they are crucial throughout the whole data collection process. Other columns are shown as defined in the Column Setup. Multiple objects in the view can be selected at once by pressing down `shift` or `control` while selecting the objects with the mouse. This makes bulk deletions easier and also enables a request against the API for multiple objects at once. 
 
 Nodes and their Object IDs are central concepts for Facepager: Every request is issued against a specific node. If multiple nodes are selected (via `shift`), one request for each node is issued. Usually every single of these requests depends on the Object ID of the specific node.
 
 ## Data View
-This view shows all data of the selected object or row in the Nodes View. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree. You can unfold nested data. If the data contains a list (marked with square brackets [ ]), you can slice it by clicking the button `Unpack List`. This puts every item into a single row in the Nodes View.
+This view shows all data of the selected object or row in the Nodes View. Internally this view parses raw JSON-data as returned by API requests and displays the result in a tree. You can unfold nested data. If the data contains a list (marked with square brackets [ ]), you can slice it by clicking the button `Extract Data` and passing the key of the list. This puts every item into a single row in the Nodes View.
 
 In case of error messages, you’ll get more detailed information about what went wrong in the Data View. Click on the relevant node in the Nodes View and if neccessary unfold the items in the Data View. If the explanation is not completely readable, copy the line to a common text program with `STRG+C` or `Command+C`. You can also use the button `Copy JSON to Clipboard`. The documentations of the specific API provider should help you with understanding the error reports.
 
