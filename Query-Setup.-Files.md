@@ -1,4 +1,4 @@
-*Please note: parts of the text refer to the former Files module. The Files module was replaced by the Generic module with more options.*
+**Please note: parts of the text refer to the former Files module. The Files module was replaced by the Generic module with more options. Nevertheless, it works the same way and the explanations still should work.**
 
 With the Generic module you can download files and store them on your hard drive. This could be webpages, pictures from Facebook or any other web resource. For example, look at the data fetched for the Facebook page of Bob Marley. The data was fetched with the Facebook-module:
 
