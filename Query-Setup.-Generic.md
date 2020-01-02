@@ -1,4 +1,6 @@
-With the Generic module you can fetch data from a lot of different APIs. For this an API needs to fulfill two preconditions: it has to deliver JSON encoded data and access should be possible without sophisticated authorization procedures. One example for APIs meeting these criteria is Google+. See the presets coming with Facepager and the providers documentation. 
+With the Generic module you can fetch data from a lot of different APIs. For this an API needs to fulfill two preconditions: it has to deliver JSON encoded data and access should be possible without sophisticated authorization procedures or with OAuth 2.0. One example for APIs meeting these criteria is Google+. See the presets coming with Facepager and the providers documentation. 
+
+Furthermore, you can upload and download files as well as scrape HTML data with the Generic module. For a brief introduction see the sections about [the file syntax](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#files) and the [pipe&modifiers syntax](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#webscraping-with-css-and-xpath). 
 
 Authorization is sometimes done by access tokens, which you get from the provider and set as parameters in the Query Setup. In the following example data would be requested from [Google Cloud Storage](https://cloud.google.com/storage/docs/). Your access token has to be added to the headers instead of the string "INSERT_ACCESS_TOKEN_HERE".
 
