@@ -57,3 +57,20 @@ A special kind of placeholders is used for working with file contents: `<Object 
 To upload the file you insert the placeholder into the payload field. If you need to upload files with base64-encoding feed the contents to the base64-modifier using another pipe: `<Object ID|file|base64>`.
 
 See the presets coming with Facepager for an example or read the [Getting Started with Google Cloud Platform](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Google-Cloud-Platform).
+
+## Webscraping with CSS and XPath
+**The webscraping feature is very experimental. We are working on a better documentation.**
+
+If you set the response format to "text", after downloading HTML files you will find the HTML source code of a page in the text property. You can use CSS selectors and XPath to scrape data. This is possible with a special key syntax. Values can be passed to further functions using the pipe `|` operator followed by the modifiers `css:` or `xpath:`.
+
+For example, `text|css:div.article` will first select the text key and second pass the value to an XML parser in order to select all elements matching the CSS selector `div.article` (=all div elements containing "article" in the class attribute).
+
+The same may be achieved using xpath: `text|xpath://div[@class='article']` will first select the text key and second pass the value to an XML parser in order to select all elements matching the XPath expression `//div[@class='article']` (=all div elements with class attribute "article").  
+
+You can even chain functions. For example, `text|css:div.article|xpath://text()` will at first select the text key, then select div elements with class "article", and finally extract all text in the elements. 
+
+The pipe- and modifier syntax can be used at different places: 
+
+1. You can extract elements and values when downloading data using the fields `Key to extract` and `Key for Object ID` in the Generic Module. New child nodes are created from the extracted data.
+2. In order to show HTML data in the data view and export it as a CSV file you can scrape data in the column setup. 
+3. The function `Extract data` right above the Detail View lets you extract data after downloading. This function follows the same logic like in the downloading step. New child nodes are created from the extracted data.
