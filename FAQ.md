@@ -10,6 +10,10 @@ Don't be afraid to have questions. Everyone has them. Here you find the frequent
 
 A: When fetching data the error codes are printed in the status view. Furthermore, you find the detailed error messages in the fetched data. Click onto the new node (expand the parent node first) and look at the [data view](https://github.com/strohne/Facepager/wiki/Layout). If the message is too long, hover your mouse cursor over the item and wait until the tooltip comes up. You can copy the data from the data view to a text editor to see everything. Or you can [setup the columns](https://github.com/strohne/Facepager/wiki/Layout#column-setup) to show the error message in the nodes view.
 
+### Q: Can I import local files with Facepager?
+
+A: You can use [file URIs](https://en.wikipedia.org/wiki/File_URI_scheme) in the base path or resource path field. For example, the URL `file:///c:/users/powerwomen/myfile.json` references a file on Windows systems. To assemble these URIs from existing files, in the Generic module, click the folder button next to the download or upload folder field and check the "Add selected files as nodes" option to import filenames. 
+
 ### Q: What kind of operating systems does Facepager support?
 
 A: You can use Facepager with Mac and Windows devices out of the box.
