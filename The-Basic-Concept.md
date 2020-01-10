@@ -69,6 +69,8 @@ The same may be achieved using XPath: `text|xpath://div[@class='article']` will 
 
 You can even chain functions. For example, `text|css:div.article|xpath://text()` will first select the text key, then select div elements with class "article", and finally extract all text in the elements. 
 
+If the extracted HTML or XML elements contain JSON, you can convert it from text to JSON with the modifier `json:`. Add a key if you are only interested in specific values of the object.
+
 The pipe & modifier syntax can be used inside of keys at different places: 
 
 1. You can extract elements and values when downloading data using the fields `Key to extract` and `Key for Object ID` in the Generic Module. New child nodes are created from the extracted data.
