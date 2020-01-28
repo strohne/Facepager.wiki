@@ -23,3 +23,4 @@
 - [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube)
 - [Twitter](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming)
 - [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic)
+- [Amazon](https://github.com/strohne/Facepager/wiki/Query-Setup.-Amazon)
