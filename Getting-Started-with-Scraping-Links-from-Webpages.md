@@ -21,6 +21,6 @@ In order to analyze the data, you can use different kinds of statistics software
 - You can use [Gephi](https://gephi.org/) to visualize a network of linked websites. Have a look at the [Getting Started with YouTube Networks](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks).
 - A simple way to find and extract data from HTML is using a text editor such as Notepad++ and [regular expressions](https://en.wikipedia.org/wiki/Regular_expression). For more control, use a programming language such as [Python](https://www.python.org/) and the library [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/). Beautiful Soup was created for extracting data from HTML and XML files. 
 
-To learn more about Facepager, have a look at the introduction to the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept).
+To learn more about Facepager, have a look at the [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts).
 
 *Credits go to ChantalGrtnr!*

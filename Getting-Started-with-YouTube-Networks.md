@@ -91,7 +91,7 @@ To get a more profound idea of the available features in Gephi, you find [tutori
 
 
 **What is next?**
-- Learn about the [Basic Concept, Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept).
+- Learn about the [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts).
 - Get familiar with the YouTube API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube) and the [reference on Google](https://developers.google.com/youtube/v3/docs/).  
 
 *Credits go to ChantalGrtnr!*

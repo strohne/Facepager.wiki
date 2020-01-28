@@ -1,4 +1,4 @@
-** Note: This page is under construction. We are working on a better documentation for the webscraping feature.**
+**Note: This page is under construction. We are working on a better documentation for the webscraping feature.**
 
 ## Webscraping with CSS and XPath
 
