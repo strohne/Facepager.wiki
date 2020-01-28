@@ -1,9 +1,5 @@
-The main work Facepager is doing for you consists of three steps for every node (see the process model below).
-Firstly, it assembles URLs from node data and the Query Setup. Secondly, data is requested from the web by using these URLs. You can see the URLs in the Status Log. In the third step, the downloaded data is sliced up and put into the database as new nodes – ready for [export](https://github.com/strohne/Facepager/wiki/Export-Data) or as new starting points for fetching data.
-
-To get an basic understanding of Facepager you should learn about [placeholders](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#placeholders) and [keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#keys)! These concepts are crucial for setting up the parameters.
-
-[[/images/process_model.png|Processmodel]]
+## URLs 
+**Note:** This section of the page is under construction. You will soon learn here more about the structure of URLs. 
 
 ## Placeholders
 
@@ -35,6 +31,9 @@ In contrast to this way, the suggestions in the dropdown list of the resource fi
 
 The final URL generated to fetch the data for the three example settings is always "https://graph.facebook.com/v2.12/BobMarley/feed?until=2018-05-25&limit=10".
 
+## Nodes
+**Note:** This section of the page is under construction. You will soon learn here more about Nodes in Facepager.  
+
 ## Keys
 
 Another useful concept of Facepager is addressing node data by keys. With keys you pull out data from the nodes. You can use this concept in placeholders or to define the columns of the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view). The starting point is the data shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view). These data are formatted as JSON, which follows a quite simple logic of key-value pairs. To get the value on the right side you use the key to the left. Data may be arranged as a nested hierarchy. Nested key-value pairs are addressed by chaining the keys separated by a dot, e.g. `comments.data`. 
@@ -58,21 +57,3 @@ To upload the file you insert the placeholder into the payload field. If you nee
 
 See the presets coming with Facepager for an example or read the [Getting Started with Google Cloud Platform](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Google-Cloud-Platform).
 
-## Webscraping with CSS and XPath
-**The webscraping feature is very experimental. We are working on a better documentation.**
-
-If you set the response format to "text", after downloading HTML files you will find the HTML source code of pages in the text property. You can use CSS selectors and XPath to scrape data using the pipe & modifier syntax inside of keys. Values can be passed to further functions using the pipe `|` operator followed by the modifiers `css:` or `xpath:`.
-
-For example, `text|css:div.article` will first select the text key and second pass the value to an XML parser in order to select all elements matching the CSS selector `div.article` (=all div elements containing "article" in the class attribute).
-
-The same may be achieved using XPath: `text|xpath://div[@class='article']` will first select the text key and second pass the value to an XML parser in order to select all elements matching the given XPath expression (=all div elements with class attribute "article").  
-
-You can even chain functions. For example, `text|css:div.article|xpath://text()` will first select the text key, then select div elements with class "article", and finally extract all text in the elements. 
-
-If the extracted HTML or XML elements contain JSON, you can convert it from text to JSON with the modifier `json:`. Add a key if you are only interested in specific values of the object.
-
-The pipe & modifier syntax can be used inside of keys at different places: 
-
-1. You can extract elements and values when downloading data using the fields `Key to extract` and `Key for Object ID` in the Generic Module. New child nodes are created from the extracted data.
-2. In order to show HTML data in the data view and export it as a CSV file you can scrape data in the column setup. 
-3. The function `Extract data` right above the Detail View lets you extract data after downloading. This function follows the same logic like in the downloading step. New child nodes are created from the extracted data.

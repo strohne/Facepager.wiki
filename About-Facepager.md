@@ -1,5 +1,10 @@
-Facepager is a program with which you can download data from so-called Application Programming Interfaces (APIs). Most of the social media websites have an API. Which operations and queries are possible depends on the specific API. For example, the APIs of Facebook and Twitter work quite differently and can’t be compared to each other. What they have in common is the data format of the results. Facepager can be used to get data from most APIs which deliver JSON data.
+With Facepager you can extract data from the web. This may be data from social media platforms or websites. Depending on the website provider, there are three different options: 
+- interacting with [Application Programming Interfaces (APIs)](https://github.com/strohne/Facepager/wiki/APIs),
+- [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping), 
+- downloading and uploading media [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files). 
 
-This process is different from webscraping. Webscraping means to extract data directly from HTML webpages. Facepager does not support this. But it can help you with the first step: you can download HTML files with the Files module.
+APIs are provided by platform operators – e.g. Facebook or Twitter. They can be requested and return data in a structured format. Webscraping can be used to extract information from the HTML source code from websites. Downloading files can be useful when the required data is a resource such as an image. 
 
-All in all, Facepager is not a “one-click-to-get-the-result-program”. The APIs are changing very often, so it is necessary to understand how Facepager works to find new solutions after API changes. This wiki shall help you with understanding Facepager.
+In all of the three cases – APIs, webscraping and downloading files – Facepager assembles URLs to access the data. However, Facepager is not a “one-click-to-get-the-result-program”. You still have to adjust the setting in the Query Setup. So, it is necessary to understand how Facepager works to find solutions according to your needs. This wiki shall help you with understanding Facepager. 
+
+To start with Facepager, learn about its [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts).

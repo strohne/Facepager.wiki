@@ -6,16 +6,20 @@
 - [Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy)
 
 # [What is Facepager?](https://github.com/strohne/Facepager/wiki/About-Facepager)
-- [The Basic Concept: Working with Placeholders and Keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept)
+- [APIs](https://github.com/strohne/Facepager/wiki/APIs)
+- [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping)
+- [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files)
+
+# [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts)
+- [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys)
 - [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
 - [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens)
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)
 - [Presets](https://github.com/strohne/Facepager/wiki/Presets)
 - [Data analysis](https://github.com/strohne/Facepager/wiki/Data-Analysis)
 
-# [APIs and what you have to keep in mind](https://github.com/strohne/Facepager/wiki/APIs-and-what-you-have-to-keep-in-mind)
+# [Modules](https://github.com/strohne/Facepager/wiki/Modules)
 - [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook)
 - [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube)
 - [Twitter](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming)
 - [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic)
-- [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files)
