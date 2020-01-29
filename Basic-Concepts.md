@@ -8,8 +8,8 @@ The main work Facepager is doing for you for getting the data, consists of three
 [[/images/process_model.png|Processmodel]]
 
 To understand the basic concepts of Facepager and use Facepager efficiently, it is worthwhile to look at some things: 
-- Learn about the underlying principle of Facepager and have a look at [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys).
-- Understand the structure of Facepager with the [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout).
+- Learn about the underlying principle of Facepager and [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys).
+- Understand the [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout) of Facepager.
 - Be able to access data from different platforms through authorization via [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens).
 - Learn about the fetching progress and its [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings).
 - Get a quick start to collecting data with the help of [Presets](https://github.com/strohne/Facepager/wiki/Presets). 
