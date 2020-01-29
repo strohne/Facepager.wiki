@@ -10,7 +10,9 @@ Even if the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query
 
 They can be accessed and applied via the API Viewer. The API Viewer can be opened in different ways. One option is to click on the `APIs` button in the Menu Bar. Another option is to click on the `?` next to the Resource dropdown list in the Query Setup. This will show you the information of the applied endpoint. Also, if documentation is available, you can select a key in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) and click on the `?`, which will show you the information of the selected item. 
 
-The API Viewer gives an overview about endpoints of the Facebook, Twitter and YouTube APIs. This comprises all the possible resources, that can be requested via the particular API. Every endpoint is documented with: 
+The API Viewer gives an overview about endpoints of the Facebook, Twitter and YouTube APIs. This comprises a selection of the possible resources, that can be requested via the particular API. For more options, you should lookup the documentation of the API provider. You will find links in the API viewer.
+
+Every endpoint is documented with: 
 - A description of the endpoint. 
 - A link to the official documentation of the endpoint. 
 - The path of the endpoint. This path is assembled from the base path and the resource path.  
