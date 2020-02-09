@@ -1,4 +1,4 @@
-**Note: This page is under construction. We are working on a better documentation for the webscraping feature. Make sure you use the latest version of Facepager.**
+**Note: This page is under construction. We are working on a better documentation for the webscraping feature. Make sure to use the latest version of Facepager.**
 
 ## Webscraping with CSS, XPath and Regular Expressions
 
