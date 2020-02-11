@@ -15,7 +15,7 @@ No matter which API you’re working with, you need to add starting points by us
 At the end of your data fetching process use the command [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to create a CSV file. CSV files can be read by all common statistic programs or programs like Excel.
 
 ## Nodes View
-The [nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys#nodes) are the objects of your data collection and are included in the nodes view. 
+The [nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys#nodes) are the objects of your data collection and are included in the Nodes View. 
 
 Objects may contain other objects (they may be nested). For example, a Facebook post may have comments related to that post. When you request the comments for a post and a result is returned, these comments are automatically inserted under the post as single rows. You'll notice - depending on your operating system - an arrow or plus sign besides the objects. Clicking it, will unfold the object showing related "child"-objects. Of course, objects may have multiple levels or relationships.
 
@@ -42,7 +42,7 @@ In case of error messages, you’ll get more detailed information about what wen
 Facebook: https://developers.facebook.com/docs/<br>Twitter: https://developer.twitter.com/en/docs<br>YouTube: https://developers.google.com/youtube/v3/
 
 ## Column Setup
-One can control which data is shown in the Nodes View with the Column Setup. Furthermore, only these columns will be [exported](https://github.com/strohne/Facepager/wiki/Export-Data). Each line in this field defines one column. The lines correspond to a key in the Data View. For example, if there is an item with the key "message" in the Data View, insert `message` into this field and click `Apply`. Vice versa, if you do not want to display the "message" data, simply delete `message` from the setup and click `Apply`. Instead of manually writing down keys, you may select a row in the Data View and click `Add Column`. Clicking `Add All Columns` will analyze all data of the selected nodes and add as many columns as possible. See the page [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys) for more information about using keys.
+You can control which data is shown in the Nodes View with the Column Setup. Furthermore, only these columns will be [exported](https://github.com/strohne/Facepager/wiki/Export-Data). Each line in this field defines one column. The lines correspond to a [keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys#keys) in the Data View. For example, if there is an item with the key "message" in the Data View, insert `message` into this field and click `Apply`. Vice versa, if you do not want to display the "message" data, simply delete `message` from the setup and click `Apply`. Instead of manually writing down keys, you may select a row in the Data View and click `Add Column`. Clicking `Add All Columns` will analyze all data of the selected nodes and add as many columns as possible. 
 
 ## Query Setup
 The Query Setup is the starting point for fetching data from an API. To the left side you find modules for different APIs.
