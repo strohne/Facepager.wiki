@@ -1,6 +1,6 @@
-Please note: parts of the text refer to an older version. A lot of sophisticated features were added. The Generic module meanwhile support webscraping.
+**Please note: parts of the text refer to an older version. A lot of sophisticated features were added. The Generic module meanwhile supports webscraping.**
 
-With the Generic module you can fetch data from a lot of different APIs. For this an API needs to fulfill two preconditions: it has to deliver JSON encoded data and access should be possible without sophisticated authorization procedures or with OAuth 2.0. One example for APIs meeting these criteria is Google+. See the presets coming with Facepager and the providers documentation. 
+With the Generic module you can fetch data from a lot of different APIs. For examples, see the presets coming with Facepager and the providers documentation.
 
 Furthermore, you can upload and download files as well as scrape HTML data with the Generic module. For a brief introduction see the sections about the syntax of [files](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys#files) or look at the documentation for [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping). 
 
