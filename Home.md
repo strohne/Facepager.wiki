@@ -1,16 +1,22 @@
 ## Welcome to the Facepager wiki!
 
-We are really happy that you want to work with this program and want to learn more about automated data collection with Facepager. This wiki will help you to understand the program: [how it works](https://github.com/strohne/Facepager/wiki/The-Basic-Concept) and [what you can do with it](https://github.com/strohne/Facepager/wiki/About-Facepager).
+We are really happy that you want to work with this program and want to learn more about automated data collection with Facepager. This wiki will help you to understand the program.
 
-Everyone has to start from the beginning, so just look at the [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started) section to start your journey with Facepager. You have for sure a lot of question and are looking for answers. Our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ) will help you to get the answers to the most common questions.
+First things first: To start your journey with Facepager straight ahead, have a look at the [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started) section. 
 
-In case you can't find an answer for your problem and still need help, come to the [Facebook User Group](https://www.facebook.com/groups/facepagerusers/). This group is a place to help each other, discuss issues and finally improve the Facepager experience.
+With Facepager you can extract data from the web. This may be data from social media platforms or websites. Depending on the website provider, there are three different options: 
+- interacting with [Application Programming Interfaces (APIs)](https://github.com/strohne/Facepager/wiki/APIs),
+- [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping), 
+- downloading and uploading media [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files). 
 
-A bug can be beautiful in nature, but is just annoying in a program. If a little bug makes your work with Facepager a living hell, please let us know in our [GitHub Issues](https://github.com/strohne/Facepager/issues).
+APIs are provided by platform operators – e.g. Facebook or Twitter. They can be requested and return data in a structured format. Webscraping can be used to extract information from the HTML source code from websites. Downloading files can be useful when the required data is a resource such as an image. 
+
+In all of the three cases – APIs, webscraping and downloading files – Facepager assembles URLs to access the data. However, Facepager is not a “one-click-to-get-the-result-program”. You still have to adjust the setting in the Query Setup. So, it is necessary to understand how Facepager works to find solutions according to your needs. This wiki shall help you with understanding Facepager. 
+
+To learn about Facepager, have a look at its [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts).
+
 
 **Now we wish you a lot of fun and great findings! After all, this is the key point!**
-
-
 
 ## Citation
 [Jünger, Jakob](https://ipk.uni-greifswald.de/kommunikationswissenschaft/dr-jakob-juenger/) / [Keyling, Till](http://tillkeyling.com/) (2018). Facepager. An application for generic data retrieval through APIs. Source code and releases available at https://github.com/strohne/Facepager/.

@@ -1,11 +1,5 @@
-# [Home](https://github.com/strohne/Facepager/wiki)
+# [What is Facepager?](https://github.com/strohne/Facepager/wiki)
 - [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
-- [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ)
-- [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
-- [More help](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
-- [Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy)
-
-# [What is Facepager?](https://github.com/strohne/Facepager/wiki/About-Facepager)
 - [APIs](https://github.com/strohne/Facepager/wiki/APIs)
 - [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping)
 - [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files)
@@ -24,3 +18,9 @@
 - [Twitter](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming)
 - [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic)
 - [Amazon](https://github.com/strohne/Facepager/wiki/Query-Setup.-Amazon)
+
+# [More help](https://github.com/strohne/Facepager/wiki/More-help)
+- [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ)
+- [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
+- [Additional resources](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
+- [Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy)
