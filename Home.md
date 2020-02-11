@@ -1,8 +1,6 @@
-## Welcome to the Facepager wiki!
+## What is Facepager?
 
-We are really happy that you want to work with this program and want to learn more about automated data collection with Facepager. This wiki will help you to understand the program.
-
-First things first: To start your journey with Facepager straight ahead, have a look at the [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started) section. 
+Welcome to the Facepager wiki! We are really happy that you want to work with this program and want to learn more about automated data collection with Facepager. This wiki will help you to understand the program. First things first: To start your journey with Facepager straight ahead, have a look at the [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started) section. 
 
 With Facepager you can extract data from the web. This may be data from social media platforms or websites. Depending on the website provider, there are three different options: 
 - interacting with [Application Programming Interfaces (APIs)](https://github.com/strohne/Facepager/wiki/APIs),
