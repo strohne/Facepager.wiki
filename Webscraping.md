@@ -1,8 +1,7 @@
 **Note: This page is under construction. We are working on a better documentation for the webscraping feature. Make sure to use the latest version of Facepager.**
 
 ## Webscraping with CSS, XPath and Regular Expressions
-
-If you set the response format to "text", after downloading HTML files you will find the HTML source code of pages in the text property. You can use CSS selectors, XPath and regular expressions to scrape data using the pipe & modifier syntax inside of keys. Values can be passed to further functions using the pipe `|` operator followed by the modifiers `css:` or `xpath:` or `re:`.
+You can download webpages with the Generic module by adding an URL as seed node and setting the base path to `<Object ID>`. If you set the response format to "text", after downloading HTML files you will find the HTML source code of pages in the text property. You can use CSS selectors, XPath and regular expressions to scrape data using the pipe & modifier syntax inside of keys. Values can be passed to further functions using the pipe `|` operator followed by the modifiers `css:` or `xpath:` or `re:`.
 
 For example, `text|css:div.article` will first select the text key and second pass the value to an XML parser in order to select all elements matching the CSS selector `div.article` (=all div elements containing "article" in the class attribute).
 
