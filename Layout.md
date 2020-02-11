@@ -15,7 +15,7 @@ No matter which API you’re working with, you need to add starting points by us
 At the end of your data fetching process use the command [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to create a CSV file. CSV files can be read by all common statistic programs or programs like Excel.
 
 ## Nodes View
-The Nodes View includes the objects of your data collection: Facebook posts, statuses or Twitter tweets and any other objects that an API is able to return. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
+The [nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys#nodes) are the objects of your data collection and are included in the nodes view. 
 
 Objects may contain other objects (they may be nested). For example, a Facebook post may have comments related to that post. When you request the comments for a post and a result is returned, these comments are automatically inserted under the post as single rows. You'll notice - depending on your operating system - an arrow or plus sign besides the objects. Clicking it, will unfold the object showing related "child"-objects. Of course, objects may have multiple levels or relationships.
 
