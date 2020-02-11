@@ -6,18 +6,18 @@ One option to extract data from the web is by means of Application Programming I
 To work with the APIs from [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube), [Twitter](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and [Amazon](https://github.com/strohne/Facepager/wiki/Query-Setup.-Amazon), Facepager has respective modules in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup). To fetch data from other APIs, the [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) Module  can be used. For example, using the Generic Module you can interact with Google+ or Wikipedia. To get familiar with the different APIs, see the [Presets](https://github.com/strohne/Facepager/wiki/Presets) and the [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started) tutorials.
 
 ## API Viewer
-Even if the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) of the  modules look quite similar, the functionality of each API is different. So, it is necessary to know the endpoints and parameters of the different APIs. An endpoint is the URL of a specific resource you can access with the API, for example the URL to access YouTube comments. In Facepager, some basic endpoints of the Facebook, Twitter and YouTube APIs are already implemented. 
+Even if the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) of the  modules look quite similar, the functionality of each API is different. So, it is necessary to know the endpoints and parameters of the different APIs. An endpoint is the URL of a specific resource you can access with the API, for example the URL to access YouTube comments. 
 
-They can be accessed and applied via the API Viewer. The API Viewer can be opened in different ways. One option is to click on the `APIs` button in the Menu Bar. Another option is to click on the `?` next to the Resource dropdown list in the Query Setup. This will show you the information of the applied endpoint. Also, if documentation is available, you can select a key in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) and click on the `?`, which will show you the information of the selected item. 
+In Facepager, some basic endpoints of the Facebook, Twitter and YouTube APIs are already implemented. They can be accessed and applied via the API Viewer. You can open The API Viewer in different ways. One option is to click on the `APIs` button in the Menu Bar. Another option is to click on the `?` next to the Resource dropdown list in the Query Setup. This will show you the information of the applied endpoint. Also, if documentation is available, you can select a key in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) and click on the `?`, which will show you the documentation of the selected item. 
 
-The API Viewer gives an overview about endpoints of the Facebook, Twitter and YouTube APIs. This comprises a selection of the possible resources, that can be requested via the particular API. For more options, you should lookup the documentation of the API provider. You will find links in the API viewer.
+The API Viewer gives an overview about endpoints of the Facebook, Twitter and YouTube APIs. This comprises a selection of the possible resources that can be requested via the particular API. For more options, you should lookup the documentation of the API provider. You will find links in the API viewer.
 
 Every endpoint is documented with: 
 - A description of the endpoint. 
 - A link to the official documentation of the endpoint. 
-- The path of the endpoint. This path is assembled from the base path and the resource path.  
+- The path of the endpoint (assembled from the base path and the resource path).  
 - The parameters you can use with the endpoint. Sometimes, parameters are mandatory. For example, if you want to get the list of Twitter friends from a Twitter user, you have to specify the user name in a parameter. 
-- The description of the response, that is returned after requesting the resource. The data of the response is visible in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) after fetching the data. 
+- The description of the response, that is returned after requesting the resource. The response data is visible in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) after fetching the data. 
 
 [[/images/API_Viewer_example_endpoint.png|API Viewer]]
 
