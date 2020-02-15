@@ -63,7 +63,7 @@ hierarchy_to_wide <- function(data.long) {
 # Remove empty columns
 clean_columns <- function(data) {
   data <- data %>% 
-    mutate_if(is.character,na_if,"") %>% 
+    mutate_if(is.character,~na_if(.,"")) %>% 
     remove_empty("cols")  
   return (data)
 }
