@@ -66,6 +66,16 @@ The final URL generated to fetch the data for the three example settings is alwa
 
 Nodes are the objects of the data collection. This can be any object returned by an API – such as Facebook posts, Twitter tweets or YouTube comments. When doing webscraping nodes can be links or media files. Usually one object corresponds to one row. Here the terms row, object and node all refer to the same concept. We apologize for being somewhat unclear.
 
+In Facepager, there are four different kinds of nodes. You can see the type of a node in the `Object Type` column:
+
+
+|Object type|Explanation|
+|---|---|
+|seed|Seed nodes were manually added by you using the `Add nodes` button.|
+|data|The data returned from the API or from webscraping is sliced into single data nodes. For example, a data node is created for each tweet.|
+|offcut|The remaining part of the returned data, after cutting out data nodes, is put into an offcut node. Here you find, for example, data about the pagination. If you fetch multiple pages using the `Maximum pages` setting, one offcut node is created for each requested page.|
+|unpacked|You can slice your data later using the `Extract data` function. The created nodes have the object type "unpacked".|
+
 For example, if want to collect the list of Twitter followers from the accounts "TheAcademy", "HBO" and "goldenglobes", these accounts are your nodes. You can add starting nodes (also called seed nodes) by clicking `Add Nodes` in the Menu Bar. 
 
 [[/images/seed_nodes.png|Seed Nodes]]
