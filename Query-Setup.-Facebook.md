@@ -12,8 +12,8 @@ On Facebook every object has at least one ID. This identifier is shown in the co
 |117533210756|Also refers to the page http://www.facebook.com/BobMarley. Every object has such a numerical id. When fetching data for BobMarley you will find this numerical id in the detail data.|
 
 ## Data types
-With the Facebook Graph API you can get data about the referred objects themselves, as well as data about related objects. The relations between different objects are called edges. Different types of objects have different edges. For example, a page has posts, albums, likes, events and some other edges. Whether you fetch data about the object or about related objects depends on the resource setting explained below.
-Keep in mind, that Facebook works with hierarchical structures: pages have posts, which have comments. Comments can be commented on by replying. In consequence, if you want to fetch comments, you need the data about the posts of the page first. You can then get the comments and the comments to the comments.
+With the Facebook Graph API you can get data about the referred objects themselves, as well as data about related objects. The relations between different objects are called edges. Different types of objects have different edges. For example, a page has posts, albums, likes, events and some other edges. Whether you fetch data about the object or about related objects depends on the resource setting explained below. Keep in mind, that Facebook works with hierarchical structures: pages have posts, which have comments. Comments can be commented on by replying. In consequence, if you want to fetch comments, you need the data about the posts of the page first. You can then get the comments and the comments to the comments.
+
 Sometimes the data is nested. For example, if you have a post that contains different pictures, you can't directly access the pictures. Instead you get the post data and add `attachments` to the fields parameter. The resulting data contains attachments and subattachments:
 
 [[/images/facebook_attachments.png|Attachments and subattachments]]
