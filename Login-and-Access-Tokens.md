@@ -24,6 +24,8 @@ In the **Generic module** different types of authentication can be selected afte
 
 Depending on the selected option different fields need to be populated. You can even mimic the behavior of the YouTube or Twitter module if you want. 
 
+[[/images/authentication_settings.png|Authentication settings]]
+
 - **Disable**: Authentication is disabled, the authorization method should be set to "disabled" as well.
 - **OAuth2** stands for Open Authorization 2.0. For example, when using Google APIs you need to provide different kinds of URIs, Client ID and Client Secrets. Different endpoints further require to ask for the right scopes. After filling the fields, click "Login" to get an access token. When fetching data, the access token is send as an authorization header (e.g. "Authorization: Bearer XXXXX"). See the Google presets for an example. 
 - **API key**: If you got an access token from elsewhere (e.g. from the Graph API explorer of Facebook or from another provider) you can manually enter it into the access token field. Choose one of the options next to the access token field. Choosing "param" will append an parameter to the URL. Choosing "header" will send an header. You should define the name of the parameter or header. Typical names for parameters are "access_token" or "key" and for headers "Authorization", it depends on the API provider.
