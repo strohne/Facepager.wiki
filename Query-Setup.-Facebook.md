@@ -14,16 +14,6 @@ On Facebook every object has at least one ID. This identifier is shown in the co
 ## Data types
 With the Facebook Graph API you can get data about objects such as pages themselves, as well as data about related objects such as the posts on a page. The relations between different objects are called edges. Different types of objects have different edges. For example, a page has posts, albums, likes, events and some other edges. Whether you fetch data about the object or about related objects depends on the resource setting explained below. Keep in mind, that Facebook works with hierarchical structures: pages have posts, which have comments. Comments can be commented on by replying. In consequence, if you want to fetch comments, you need the data about the posts of the page first. You can then get the comments and the comments to the comments.
 
-Sometimes the data are nested. For example, if you have a post that contains different pictures, you can't directly access the pictures. Instead you add `attachments` to the fields parameter and get the post data. The resulting data contains attachments and subattachments:
-
-[[/images/facebook_attachments.png|Attachments and subattachments]]
-
-In the example, a list of the attached photos is placed in the somewhat lengthy key `attachments.data.0.subattachment.data`. In the Facebook module these attachments are not automatically extracted. You can use the `Extract data` function right above the data view to slice the list into single nodes. To use the ID of the photo as Object ID, set the key to `target.id` and click `Apply`.
-
-[[/images/unpackednodes.png|Attachments and subattachments]]
-
-Once you have the list of attachments, you can get comments of the photo (resource `/<post-id>/comments`, see the preset for comments) or download the image file with the Generic module (base path `<media.image.src>`, see the preset for downloading images). 
-
 
 ## Query settings
 
@@ -40,5 +30,18 @@ Once you have the list of attachments, you can get comments of the photo (resour
 
 ## Login settings
 If you are the administrator of a Facebook page, you can access some dedicated API endpoints, for example, to get all posts of your page or access to the insights endpoint. In this case, click the `Settings` button next to the `Login` button and enter your Page ID (the name of your page). After the login you get a page access token. 
+
+## Nested data (attachments)
+
+Sometimes the data are nested. For example, if you have a post that contains different pictures, you can't directly access the pictures. Instead you add `attachments` to the fields parameter and get the post data. The resulting data contains attachments and subattachments:
+
+[[/images/facebook_attachments.png|Attachments and subattachments]]
+
+In the example, a list of the attached photos is placed in the somewhat lengthy key `attachments.data.0.subattachment.data`. In the Facebook module these attachments are not automatically extracted. You can use the `Extract data` function right above the data view to slice the list into single nodes. To use the ID of the photo as Object ID, set the key to `target.id` and click `Apply`.
+
+[[/images/unpackednodes.png|Attachments and subattachments]]
+
+Once you have the list of attachments, you can get comments of the photo (resource `/<post-id>/comments`, see the preset for comments) or download the image file with the Generic module (base path `<media.image.src>`, see the preset for downloading images). 
+
 
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
