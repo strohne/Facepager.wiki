@@ -1,4 +1,4 @@
-**Please note: parts of the text refer to the former Files module. The Files module was replaced by the Generic module with more options. Nevertheless, it works the same way and the explanations still should work.**
+**Please note: parts of the text refer to the former Files module. The Files module was replaced by the Generic module with more options. Nevertheless, it works the same way and the explanation still should be valid.**
 
 With the Generic module you can download files and store them on your hard drive. This could be webpages, pictures from Facebook or any other web resource. For example, look at the data fetched for the Facebook page of Bob Marley. The data was fetched with the Facebook-module:
 
@@ -8,7 +8,7 @@ You will find the URL to the cover photo in the key `cover.source` in the Data V
 
 [[/images/query_files_url.png|Query Setup Files URL]]
 
-Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/The-Basic-Concept#placeholders) for more information.
+Another option would be to use a placeholder in the Resource. In this example the placeholder would be `<cover.source>`. Please read the section about [placeholders and keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys) for more information.
 
 [[/images/query_files_placeholders.png|Query Setup Files Placeholders]]
 
@@ -26,4 +26,4 @@ With the Generic module you have the following options:
 |Custom filename|Normally, the filename would be derived from the URL path. Alternatively, you can specify the filename here. Using placeholders like  `<Object ID>` is possible. Files never get overwritten, because the current date and time is always appended by Facepager. If that is not enough, a running number is added to the file name.|
 |Custom file extension|Normally, Facepager tries to guess the file extension by the content type of the file. In this case this field must be filled with `<None>`. If you know better, specify the file extension, including the leading dot, e.g. `.jpg`.|
 
-**Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
+**Searching for more answers and explanations? Read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
