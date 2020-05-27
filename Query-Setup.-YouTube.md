@@ -13,9 +13,9 @@ If you start with the channel ID, you can use the preset "Channel information".
 
 Thus, a typical pipeline for collecting comments would be:
 1. Fetch channel information. 
-2. Fetch playlist items in the uploads playlist. You find the ID of the uploads playlist in the channel data and can use the placeholder `<contentDetails.relatedPlaylists.uploads>` instead of adding IDs as seed nodes.
+2. Fetch playlist items in the uploads playlist. You find the ID of the uploads playlist in the channel data (`<contentDetails.relatedPlaylists.uploads>`).
 3. Fetch details for the videos referenced in the playlist items. You find the ID of the video in the key
-`<contentDetails.videoId>`. You can skip this step if you aim at comments only.
+`<contentDetails.videoId>`. 
 4.  Fetch top level comments aka comment threads. Again, you need the video ID as a starting node.
 5. Fetch replies.
 
