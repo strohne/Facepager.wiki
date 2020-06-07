@@ -23,18 +23,18 @@ The pipe & modifier syntax can be used inside of keys at different places:
 ## Supported modifiers
 Modifiers parse and convert the data. Mosts modifiers consist of a name followed by a colon and options after the colon. Some modifiers don't have options and the colon is omitted, see below. Modifiers can be chained by using a pipe `|`. You can escape special characters such as the pipe with a backslash.
 
-|modifier|options|example|
+|modifier|options|examples|
 |---|---|---|
-|css|Add css selectors to extract elements from HTML or XML|`css:a`|
-|xpath|Add xpath selectors to extract elements from HTML or XML.|`xpath://a/@href` or `xpath://a/text()` or `css:div.article|xpath:string()`|
-|re|Use regular expressions to find and extract text. The first matching group (first parentheses) is returned. Special characters are escaped by a backslash.|`re:[0-9]+` or `re:hashtag/(\\w+)`|
-|js|Parse Javascript and get the content of variables or objects by their name. This is helpful if your HTML contains script tags.|`js:captions` or `xpath://script/text()|js:display_comments`|
-|json|Parse JSON and get components by key. This is helpful if your HTML contains JSON inside of tags or JavaScript|`json:messagetext` or `xpath://script/text()|js:commentslist|json:comment`|
-|not|Return false if any of the values contains the given value, otherwise true. This is helpful for stopping pagination if specific data is not present|`not:hasNextPage` or `summary|not:hasNextPage`|
-|is|Return true if any of the values contains the given value, otherwise false. This is helpful for stopping pagination if specific data is present|`is:lastPage` or `summary|is:lastPage`|
-|timestamp|Convert unix timestamp to a formatted UTC date|`timestamp`|
-|shortdate|Convert shortdates (e.g. on Twitter) to a formatted UTC date. The parsed pattern is '%a %b %d %H:%M:%S %z %Y'`` |`shortdate`|
-|encode|Change encoding of the text.|`encode:utf-8` or `css:div.article|encode:utf-8`|
-|base64|Base64 encode the value. This is helpful for uploading base64 encoded data|`base64`|
-|length|Get the number of values.|`length` or `css:div.article|length`|
-|file|The previous value is interpreted as filename and loaded from your upload folder. You can add filenames with the `Add Nodes` -> `Add files` button.|`Object ID|file` or `<filename|file>`|
+|css|Add css selectors to extract elements from HTML or XML|`css:a` <br> `css:div.article` |
+|xpath|Add xpath selectors to extract elements from HTML or XML.|`xpath://a/@href` <br> `xpath://a/text()` <br> `css:div.article\|xpath:string()` |
+|re|Use regular expressions to find and extract text. The first matching group (first parentheses) is returned. Special characters are escaped by a backslash.|`re:[0-9]+` <br> `re:hashtag/(\\w+)` |
+|js|Parse Javascript and get the content of variables or objects by their name. This is helpful if your HTML contains script tags.|`js:captions` <br> `xpath://script/text()\|js:display_comments` |
+|json|Parse JSON and get components by key. This is helpful if your HTML contains JSON inside of tags or JavaScript|`json:messagetext` <br> `xpath://script/text()\|js:commentslist\|json:comment` |
+|not|Return false if any of the values contains the given value, otherwise true. This is helpful for stopping pagination if specific data is not present|`not:hasNextPage` <br> `summary\|not:hasNextPage` |
+|is|Return true if any of the values contains the given value, otherwise false. This is helpful for stopping pagination if specific data is present|`is:lastPage` <br> `summary\|is:lastPage` |
+|timestamp|Convert unix timestamp to a formatted UTC date|`timestamp` |
+|shortdate|Convert shortdates (e.g. on Twitter) to a formatted UTC date. The parsed pattern is `%a %b %d %H:%M:%S %z %Y` |`shortdate`|
+|encode|Change encoding of the text.|`encode:utf-8` <br> `css:div.article\|encode:utf-8` |
+|base64|Base64 encode the value. This is helpful for uploading base64 encoded data|`base64` |
+|length|Get the number of values.|`length` <br> `css:div.article\|length` |
+|file|The previous value is interpreted as filename and loaded from your upload folder. You can add filenames with the `Add Nodes` -> `Add files` button.|`Object ID\|file` <br> `filename\|file` |
