@@ -2,7 +2,7 @@ In the Menu Bar you will find a button to open a list of presets. These presets 
 
 Presets marked with an asterisk are included by default. They are downloaded from GitHub automatically and stored inside the application directory everytime you start Facepager. Your own presets are stored in your user directory as shown in the Status Bar of the preset window (e.g. `C:\Users\username\Facepager\Presets`). They may be copied, distributed and shared with other users. Click the Status Bar to open the directory. 
 
-[[/images/presets.png|Preset window]]
+<!-- [[/images/presets.png|Preset window]] -->
 
 **We encourage you to share your presets with us – do so by mailing the .json-file to [the authors of Facepager](https://github.com/strohne/Facepager/wiki#citation) and provide a short description of your preset!**
 
@@ -27,6 +27,8 @@ To edit presets, load an existing one, make changes in the description and/or ov
 [[/images/edit_presets.png|Edit_Presets]]
 
 ## Load a preset
-You can load presets provided by other users. Open the preset folder by clicking on the path in the status bar of the preset window. Then copy the preset into this folder. Click `Reload` in the status window or restart Facepager.
+You can load presets provided by other users. Open the preset folder by clicking onto the path in the status bar of the preset window. Then copy the preset into this folder. Click `Reload` in the preset window or restart Facepager.
 
-[Twitter: Get old tweets](presets/Twitter-Get_tweets_in_date_range.fp4.json "Preset")
+In the following list you find some additional presets. You can save them into you preset folder (download by right mouse click).
+
+- [Twitter: Get old tweets](presets/Twitter-Get_tweets_in_date_range.fp4.json "Preset")
