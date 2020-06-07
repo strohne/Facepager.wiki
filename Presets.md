@@ -29,4 +29,4 @@ To edit presets, load an existing one, make changes in the description and/or ov
 ## Load a preset
 You can load presets provided by other users. Open the preset folder by clicking on the path in the status bar of the preset window. Then copy the preset into this folder. Click `Reload` in the status window or restart Facepager.
 
-[Twitter: Get old tweets](/presets/Twitter-Get_tweets_in_date_range.fp4.json "Preset")
+[Twitter: Get old tweets](presets/Twitter-Get_tweets_in_date_range.fp4.json "Preset")
