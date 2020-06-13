@@ -1,6 +1,5 @@
-Please let us know if you published a paper and used Facepager for your study. The following papers mention Facepager. 
+**Please let us know if you published a paper and used Facepager for your study. The following papers mention Facepager.**  
 
-### References
 
 Bachl, M. (2017, September). An evaluation of retrospective Facebook content collection. Deutsche Gesellschaft für > > Publizistik und Kommunikationswissenschaft. Fachgruppe Methoden der Publzistik- und Kommunikationswissenschaft, Mainz. https://doi.org/10.31219/osf.io/6txge
 
