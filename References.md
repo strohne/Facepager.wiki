@@ -89,7 +89,7 @@ Peslak, A. (2018). Facebook fanatics: A linguistic and sentiment analysis of the
 
 Roth-Cohen, O., &amp; Lahav, T. (2018). Behind the mask: Consumer engagement tactics in tourism marketing in Facebook groups. In International Communication Association (Ed.), _Conference Papers - 68th Annual Conference of the International Communication Association_ (pp. 1–31).
 
-Russmann, U. (2018). Going negative on Facebook: Negative user expressions and political parties&#39; reactions in the 2013 Austrian national election campaign. _International Journal of Communication_, _12_, 2578–2598.
+Russmann, U. (2018). Going negative on Facebook: Negative user expressions and political parties&#39; reactions in the 2013 Austrian national election campaign. _International Journal of Communication_, _12_, 2578–2598. https://ijoc.org/index.php/ijoc/article/view/7677/2381
 
 Russmann, U. (2019). _Using content analysis to explore negative user expressions on political parties&#39; Facebook pages_. London: SAGE. https://doi.org/10.4135/9781526469670
 
