@@ -16,6 +16,9 @@ To learn about Facepager, have a look at its [Basic Concepts](https://github.com
 
 **Now we wish you a lot of fun and great findings! After all, this is the key point!**
 
+## Studies using Facepager
+We compiled a [list of papers that mention Facepager](https://github.com/strohne/Facepager/wiki/References). Please let us know if you used Facepager for your study.
+
 ## Citation
 [Jünger, Jakob](https://ipk.uni-greifswald.de/kommunikationswissenschaft/dr-jakob-juenger/) / [Keyling, Till](http://tillkeyling.com/) (2020).  Facepager. An application for automated data retrieval on the web. Source code and releases available at https://github.com/strohne/Facepager/.
 
