@@ -19,8 +19,9 @@
 - [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic)
 - [Amazon](https://github.com/strohne/Facepager/wiki/Query-Setup.-Amazon)
 
-# [More help](https://github.com/strohne/Facepager/wiki/More-help)
+# [More resources](https://github.com/strohne/Facepager/wiki/More-help)
 - [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ)
 - [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
+- [Studies using Facepager](https://github.com/strohne/Facepager/wiki/References)
 - [Additional resources](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
 - [Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy)
