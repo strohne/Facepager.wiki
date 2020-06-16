@@ -1,7 +1,7 @@
 **Please let us know if you published a paper and used Facepager for your study. The following papers mention Facepager.**  
 
 
-Bachl, M. (2019). An evaluation of retrospective Facebook content collection. In P. Müller, S. Geiß, C. Schemer, T. K. Naab, &amp; C. Peter (Eds.), _Methoden und Forschungslogik der Kommunikationswissenschaft: v. 15. Dynamische Prozesse der öffentlichen Kommunikation: Methodische Herausforderungen [Methods and research logic of communication science: v. 15 Dynamic processes of public communication: methodological challenges]_ (pp. 57–73). Köln: Herbert von Halem Verlag. https://doi.org/10.31219/osf.io/6txge
+Bachl, M. (2019). An evaluation of retrospective Facebook content collection. In P. Müller, S. Geiß, C. Schemer, T. K. Naab, &amp; C. Peter (Eds.), _Methoden und Forschungslogik der Kommunikationswissenschaft: Dynamische Prozesse der öffentlichen Kommunikation: Methodische Herausforderungen [Methods and research logic of communication science: Dynamic processes of public communication: methodological challenges]_ (pp. 57–73). Köln: Herbert von Halem Verlag. https://doi.org/10.31219/osf.io/6txge
 
 Barbosa Caro, E. (2018). _Plan de investigación: Medios informativos en entornos virtuales: Marcos e interacción con los usuarios [Research Plan: Media in Virtual Environments: Frameworks and User Interaction]_ (Dissertation). Universidad de Salamanca, Salamanca. Retrieved from http://hdl.handle.net/10366/138081
 
