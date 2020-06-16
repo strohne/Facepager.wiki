@@ -45,7 +45,7 @@ Jukic, T., &amp; Merlak, M. (2017). The use of social networking sites in public
 
 Kocks, J. N., &amp; Raupp, J. (2020). Zur digitalen Präsentation von Repräsentation: Parlamentarische Öffentlichkeitsarbeit unter Online-Bedingungen.[On the digital presentation of representation: parliamentary public relations work under online conditions.] In K. Kocks, S. Knorre, &amp; J. N. Kocks (Eds.), _Öffentliche Verwaltung – Verwaltung in der Öffentlichkeit_ (pp. 103–137). Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-28008-6\_6
 
-Kumari, S., Pawar, S., &amp; Saquib, Z. U. (2018). Machine learning approach for text classification in cybercrime. In Institute of Electrical and Electronics Engineers (Ed.), _2018 Fourth International Conference on Computing Communication Control and Automation (ICCUBEA)_. IEEE. Retrieved from DOI: 10.1109/ICCUBEA.2018.8697442
+Kumari, S., Pawar, S., &amp; Saquib, Z. U. (2018). Machine learning approach for text classification in cybercrime. In Institute of Electrical and Electronics Engineers (Ed.), _2018 Fourth International Conference on Computing Communication Control and Automation (ICCUBEA)_. IEEE. https://ieeexplore.ieee.org/document/8697442
 
 Kuş, O. (2016). Dijital Nefret Söylemini Anlamak: Suriyeli Mülteci Krizi Örnek Olayı Bağlamında BBC World Service Facebook Sayfasına Gelen Yorumların Metin Madenciliği Tekniği ile Analizi.[Analysis of the Comments on the BBC World Service Facebook Page in the Context of the Syrian Refugee Crisis Case Study Using the Text Mining Technique.] _İstanbul Üniversitesi İletişim Fakültesi Dergisi | Istanbul University Faculty of Communication Journal_, _24_(51), 97–121. https://doi.org/10.17064/iuifd.289373
 
