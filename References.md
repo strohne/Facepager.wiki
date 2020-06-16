@@ -7,7 +7,7 @@ Barbosa Caro, E. (2018). _Plan de investigación: Medios informativos en entorno
 
 Blassnig, S., Ernst, N., Büchel, F., &amp; Engesser, S. (2018). Populist communication in talk shows and social media. A comparative content analysis in four countries. _Studies in Communication | Media_, _7_(3), 338–363. https://doi.org/10.5771/2192-4007-2018-3-338
 
-Blassnig, S., Ernst, N., Engesser, S., &amp; Esser, F. (2019). Populism and social media popularity. In R. Davis &amp; D. Taras (Eds.), _Power shift? Political leadership and social media_ (pp. 97–111). New York: Routledge.
+Blassnig, S., Ernst, N., Engesser, S., &amp; Esser, F. (2019). Populism and social media popularity. In R. Davis &amp; D. Taras (Eds.), _Power shift? Political leadership and social media_ (pp. 97–111). New York: Routledge. https://www.zora.uzh.ch/id/eprint/177376/
 
 Boca, P. (2019). Good things come to those who binge: An exploration of binge-watching related behavior. _Journal of Media Research_, _12_(2), 5–31. https://doi.org/10.24193/jmr.34.1
 
@@ -41,7 +41,7 @@ Ihle, H., &amp; Hinz, K. (2018). Mehr Siege, mehr Likes: Wie beeinflusst sportli
 
 Johann, M., &amp; Oswald, M. (2018). Bürgerdialog 2.0 – Eine empirische Analyse zum Einsatz von Facebook als Kommunikationsmedium deutscher Polizeien. [Civil Dialogue 2.0 - An empirical analysis of the use of Facebook as a communication medium of German police forces.] In T.-G. Rüdiger &amp; P. S. Bayerl (Eds.), _Digitale Polizeiarbeit_ (pp. 19–38). Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-19756-8\_2
 
-Jukic, T., &amp; Merlak, M. (2017). The use of social networking sites in public administration: The case of Slovenia. _Electronic Journal of E-Government_, _15_(1), 2–18.
+Jukic, T., &amp; Merlak, M. (2017). The use of social networking sites in public administration: The case of Slovenia. _Electronic Journal of E-Government_, _15_(1), 2–18. http://www.ejeg.com/volume15/issue1
 
 Kocks, J. N., &amp; Raupp, J. (2020). Zur digitalen Präsentation von Repräsentation: Parlamentarische Öffentlichkeitsarbeit unter Online-Bedingungen.[On the digital presentation of representation: parliamentary public relations work under online conditions.] In K. Kocks, S. Knorre, &amp; J. N. Kocks (Eds.), _Öffentliche Verwaltung – Verwaltung in der Öffentlichkeit_ (pp. 103–137). Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-28008-6\_6
 
@@ -51,7 +51,7 @@ Kuş, O. (2016). Dijital Nefret Söylemini Anlamak: Suriyeli Mülteci Krizi Örn
 
 Kwok, L., Zhang, F., Huang, Y.‑K., Yu, B., Maharabhushanam, P., &amp; Rangan, K. (2015). Documenting business-to-consumer (B2C) communications on Facebook. _Worldwide Hospitality and Tourism Themes_, _7_(3), 283–294. https://doi.org/10.1108/WHATT-03-2015-0018
 
-Lischka, J. A., &amp; Werning, M. (2017). Wie Facebook den Regionaljournalismus verändert: Publikums- und Algorithmusorientierung bei der Facebook-Themenselektion von Regionalzeitungen.[How Facebook is changing regional journalism: Audience and algorithm orientation in the Facebook topic selection of regional newspapers.] _Kommunikation@gesellschaft_, _18_, 1–25.
+Lischka, J. A., &amp; Werning, M. (2017). Wie Facebook den Regionaljournalismus verändert: Publikums- und Algorithmusorientierung bei der Facebook-Themenselektion von Regionalzeitungen.[How Facebook is changing regional journalism: Audience and algorithm orientation in the Facebook topic selection of regional newspapers.] _Kommunikation@gesellschaft_, _18_, 1–25. https://www.ssoar.info/ssoar/handle/document/51469
 
 Magin, M., Podschuweit, N., Haßler, J., &amp; Russmann, U. (2017). Campaigning in the fourth age of political communication. A multi-method study on the use of Facebook by German and Austrian parties in the 2013 national election campaigns. _Information, Communication &amp; Society_, _20_(11), 1698–1719. https://doi.org/10.1080/1369118X.2016.1254269
 
@@ -69,9 +69,9 @@ Meltzer, M., Ștefănescu, L., &amp; Ozunu, A. (2018). Keep them engaged: Romani
 
 Metz, M., Kruikemeier, S., &amp; Lecheler, S. (2019). Personalization of politics on Facebook: examining the content and effects of professional, emotional and private self-personalization. _Information, Communication &amp; Society_, _22_, 1–18. https://doi.org/10.1080/1369118X.2019.1581244
 
-Meza, R. M. (2016). Hate-speech in the Romanian online media. _Journal of Media Research_, _9_(3), 55–77.
+Meza, R. M. (2016). Hate-speech in the Romanian online media. _Journal of Media Research_, _9_(3), 55–77. https://www.academia.edu/30173854/Hate_speech_in_the_Romanian_Online_Media
 
-Meza, R. M., &amp; Meza, S. N. (2019). A triadic formal oncept analysis approach to analyzing online hate speech in Facebook comments. _Broad Research in Artificial Intelligence and Neuroscience_, _10_(1), 73–81.
+Meza, R. M., &amp; Meza, S. N. (2019). A triadic formal oncept analysis approach to analyzing online hate speech in Facebook comments. _Broad Research in Artificial Intelligence and Neuroscience_, _10_(1), 73–81. https://www.edusoft.ro/brain/index.php/brain/article/view/883
 
 Meza, R. M., Vincze, H.‑O., &amp; Mogos, A. (2018). Targets of online hate speech in context. _Intersections_, _4_(4), 26–50. https://doi.org/10.17356/ieejsp.v4i4.503
 
@@ -85,7 +85,7 @@ Pancer, E., Chandler, V., Poole, M., &amp; Noseworthy, T. J. (2019). How readabi
 
 Pancer, E., &amp; Poole, M. (2016). The popularity and virality of political social media: hashtags, mentions, and links predict likes and retweets of 2016 U.S. presidential nominees&#39; tweets. _Social Influence_, _11_(4), 259–270. https://doi.org/10.1080/15534510.2016.1265582
 
-Peslak, A. (2018). Facebook fanatics: A linguistic and sentiment analysis of the most &quot;fanned&quot; Facebook pages. _Journal of Information Systems Applied Research_, _11_(1), 23–33.
+Peslak, A. (2018). Facebook fanatics: A linguistic and sentiment analysis of the most &quot;fanned&quot; Facebook pages. _Journal of Information Systems Applied Research_, _11_(1), 23–33. http://www.jisar.org/2018-11/n1/JISARv11n1p23.pdf
 
 Roth-Cohen, O., &amp; Lahav, T. (2018). Behind the mask: Consumer engagement tactics in tourism marketing in Facebook groups. In International Communication Association (Ed.), _Conference Papers - 68th Annual Conference of the International Communication Association_ (pp. 1–31).
 
@@ -105,13 +105,13 @@ Steiner, M. (2016). Boulevard goes Facebook? Ein inhaltsanalytischer Vergleich p
 
 Strippel, C., Bock, A., Katzenbach, C., Mahrt, M., Merten, L., Nuernbergk, C., . . . Waldherr, A. (2018). Die Zukunft der Kommunikationswissenschaft ist schon da, sie ist nur ungleich verteilt. [The future of communication science is already here, it is just unequally distributed.] _Publizistik_, _63_(1), 11–27. https://doi.org/10.1007/s11616-017-0398-5
 
-Valera-Ordaz, L. (2019). Liberal individualist, communitarian, or deliberative? Analyzing political discussion on Facebook based on three notions of democracy. _International Journal of Communication_, _13_, 1056–1076.
+Valera-Ordaz, L. (2019). Liberal individualist, communitarian, or deliberative? Analyzing political discussion on Facebook based on three notions of democracy. _International Journal of Communication_, _13_, 1056–1076. https://ijoc.org/index.php/ijoc/article/view/8309
 
 Valera-Ordaz, L., Calvo, D., &amp; López-García, G. (2018). Conversaciones políticas en Facebook. Explorando el papel de la homofilia en la argumentación y la interacción comunicativa. _Revista Latina De Comunicación Social_, _73_, 55–73. https://doi.org/10.4185/RLCS-2018-1245
 
 Wessler, H., Floeser, L., Ludwig, K., &amp; Victoria, N. _Imagining refugees as enemies: German right-wing Facebook pages as counter-public spheres._ International Communication Association. Proceedings of the 68th Annual ICA Conference, Prag.
 
-Woodward, S. C. (2017). _The dynamics of social media interaction in a Free-Choice religious education experience_ (Dissertation). Brigham Young University, Utah, USA.
+Woodward, S. C. (2017). _The dynamics of social media interaction in a Free-Choice religious education experience_ (Dissertation). Brigham Young University, Utah, USA. https://www.academia.edu/35072761/The_Dynamics_of_Social_Media_Interaction_in_a_Free-Choice_Religious_Education_Experience_PhD_Dissertation_2017
 
 Wu, Q., Gupta, S., &amp; Huang, Y. (2018). Examining conversations between police agencies and the public on Facebook. In M. Janssen, S. A. Chun, &amp; V. Weerakkody (Eds.), _Proceedings of the 19th Annual International Conference on Digital Government Research Governance in the Data Age - dgo &#39;18_ (pp. 1–10). New York, New York, USA: ACM Press. https://doi.org/10.1145/3209281.3209371
 
