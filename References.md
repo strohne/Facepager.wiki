@@ -107,7 +107,7 @@ Strippel, C., Bock, A., Katzenbach, C., Mahrt, M., Merten, L., Nuernbergk, C., .
 
 Valera-Ordaz, L. (2019). Liberal individualist, communitarian, or deliberative? Analyzing political discussion on Facebook based on three notions of democracy. _International Journal of Communication_, _13_, 1056–1076. https://ijoc.org/index.php/ijoc/article/view/8309
 
-Valera-Ordaz, L., Calvo, D., &amp; López-García, G. (2018). Conversaciones políticas en Facebook. Explorando el papel de la homofilia en la argumentación y la interacción comunicativa. _Revista Latina De Comunicación Social_, _73_, 55–73. https://doi.org/10.4185/RLCS-2018-1245
+Valera-Ordaz, L., Calvo, D., &amp; López-García, G. (2018). Conversaciones políticas en Facebook. Explorando el papel de la homofilia en la argumentación y la interacción comunicativa. [Political conversations on Facebook. Exploring the role of homophilia in argumentation and communicative interaction.] _Revista Latina De Comunicación Social_, _73_, 55–73. https://doi.org/10.4185/RLCS-2018-1245
 
 Wessler, H., Floeser, L., Ludwig, K., &amp; Victoria, N. _Imagining refugees as enemies: German right-wing Facebook pages as counter-public spheres._ International Communication Association. Proceedings of the 68th Annual ICA Conference, Prag.
 
@@ -115,4 +115,4 @@ Woodward, S. C. (2017). _The dynamics of social media interaction in a Free-Choi
 
 Wu, Q., Gupta, S., &amp; Huang, Y. (2018). Examining conversations between police agencies and the public on Facebook. In M. Janssen, S. A. Chun, &amp; V. Weerakkody (Eds.), _Proceedings of the 19th Annual International Conference on Digital Government Research Governance in the Data Age - dgo &#39;18_ (pp. 1–10). New York, New York, USA: ACM Press. https://doi.org/10.1145/3209281.3209371
 
-Ziegele, M. (2016). _Nutzerkommentare als Anschlusskommunikation_. Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-12822-7
+Ziegele, M. (2016). _Nutzerkommentare als Anschlusskommunikation [User comments as follow-up communication]_. Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-12822-7
