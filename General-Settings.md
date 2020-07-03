@@ -1,7 +1,9 @@
 The settings on the right side of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) apply to all the different modules for fetching data.
 
 
-<img src="/strohne/Facepager/wiki/images/General_Settings.png" alt="General settings" height="350px">
+<img src="/strohne/Facepager/wiki/images/General_Settings.png" alt="General settings">
+
+<br><br><br>
 
 |Field|Explanation|
 |---|---|
