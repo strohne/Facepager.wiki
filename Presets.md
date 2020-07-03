@@ -32,3 +32,4 @@ You can load presets provided by other users. Open the preset folder by clicking
 In the following list you find some additional presets. You can save them into you preset folder (download by right mouse click).
 
 - [Twitter: Get old tweets](presets/Twitter-Get_tweets_in_date_range.fp4.json "Preset")
+- [Twitter: Get replies](presets/Twitter-Get_conversations_replies.fp4"Preset")
