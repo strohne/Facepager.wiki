@@ -1,0 +1,43 @@
+{
+  "name": "Search Instagram",
+  "category": "Instagram",
+  "description": "Add search terms as seed nodes, e.g. \"The Guardian\". \n\nThis preset mimics the search field of the website. For example, open https://www.instagram.com/ and insert your search term into the top search box.\n\nYou can't get any posts or comments with this preset. But you can get Instagram user names and use other presets to get posts.",
+  "module": "Generic",
+  "options": {
+    "basepath": "https://www.instagram.com/web/search/topsearch/",
+    "resource": "",
+    "params": {
+      "context": "blended",
+      "query": "<Object ID>"
+    },
+    "headers": {},
+    "verb": "GET",
+    "format": "json",
+    "filename": "<None>",
+    "fileext": "<None>",
+    "pages": 1,
+    "paging_type": "key",
+    "key_paging": null,
+    "paging_stop": null,
+    "param_paging": null,
+    "nodedata": "users",
+    "objectid": "user.username",
+    "scope": "",
+    "proxy": "",
+    "auth_type": "Disable",
+    "auth_uri": "",
+    "redirect_uri": "",
+    "token_uri": "",
+    "auth": "disable",
+    "auth_tokenname": "",
+    "auth_prefix": ""
+  },
+  "speed": 2000,
+  "saveheaders": false,
+  "columns": [
+    "user.username",
+    "user.full_name",
+    "user.is_verified",
+    "user.profile_pic_url"
+  ]
+}
