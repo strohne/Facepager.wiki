@@ -41,6 +41,6 @@ When using the Facebook, Twitter, or YouTube modules you have two options.
   If you want to use this option, enter the Client ID of your registered app into the settings and login.
 - *Use the preregistered Facepager apps.* <br>
   If you want to use this option, leave the Client ID settings blank and login.
-  To comply to the usage terms of the API providers we need to log users. See the (privacy policy)[https://github.com/strohne/Facepager/wiki/Privacy-policy] for further information.
+  To comply to the usage terms of the API providers we need to log users. See the [privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy) for further information.
 
 In any case, you need to comply to laws, ethical standards and the API providers' terms. Read the terms! Be responsible!
