@@ -33,3 +33,14 @@ Depending on the selected option different fields need to be populated. You can 
 - **Cookie**: For scraping password protected webpages you can login to the website with Facepager and use the Cookie of the page to authorize your requests. Enter the login page URL of the website into the field `Login URI` and click `Login`. A small webbrowser window opens and after you logged in, the Cookie is transferred into the access token field. Just close the login window and make sure the authorization method is set to "header" and the name of the header is "Cookie". For clarification: no data is tranferred to the developers of Facepager. The login completely runs in the small webbrowser window in the same way you would login with Firefox or Chrome.
 
 If you live behind a proxy, you can provide the IP-Address or hostname of the proxy. All requests for fetching data are send through the proxy. But, by now, the field is not used for authentication.
+
+# Preregistered apps
+When using the Facebook, Twitter, or YouTube modules you have two options.
+- *Register an own app at Facebook.* <br>
+  You have full control over the API but need to go through the App Review yourself.<br>
+  If you want to use this option, enter the Client ID of your registered app into the settings and login.
+- *Use the preregistered Facepager apps.* <br>
+  If you want to use this option, leave the Client ID settings blank and login.
+  To comply to the usage terms of the API providers we need to log users.
+
+In any case, you need to comply to laws, ethical standards and the API providers' terms. Read the terms! Be responsible!
