@@ -1,5 +1,5 @@
 # Introduction
-Facepager helps you with using application programming interfaces (APIs) for scientific research purposes. The application does not collect any data about you by itself. All requests are under your full control and no data is transferred between you and the developers of Facepager.
+Facepager helps you with using application programming interfaces (APIs) for scientific research purposes. The application does not collect any data about you by itself. All requests are under your full control. No data is transferred between you and the developers of Facepager with the exception of an anonymized user token (see below).
 
 However, when you interact with an API data is transferred between the API server and your computer, i.e. between the platform provider and you. You are responsible for complying with the terms of services of the specific provider. Furthermore, we presume that you are committed to the ethical standards of science. See the ethics reports of the [Association of Internet Researchers](https://aoir.org/ethics/) and the [ICC/ESOMAR code of conduct](https://www.esomar.org/what-we-do/code-guidelines) for further guidance.
 
