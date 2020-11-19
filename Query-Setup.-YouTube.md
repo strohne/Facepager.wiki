@@ -36,7 +36,7 @@ Please read the following terms of services from Youtube to get more information
 
 * the developer policies: https://developers.google.com/youtube/terms/developer-policies
 
-* the Youtube API services terms of services (here you have to select your region: American, Asia-Pacific (APAC), European-Middle East (EMDA) and Russia): https://developers.google.com/youtube/terms/api-services-terms-of-service
+* the Youtube API services terms of services (here you have to select your region: American, Asia-Pacific (APAC), European-Middle East (EMEA) and Russia): https://developers.google.com/youtube/terms/api-services-terms-of-service
 
 * the content manager policies: https://support.google.com/youtube/answer/9142671
 
