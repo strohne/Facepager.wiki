@@ -43,5 +43,8 @@ In the example, a list of the attached photos is placed in the somewhat lengthy 
 
 Once you have the list of attachments, you can get comments of the photo (resource `/<post-id>/comments`, see the preset for comments) or download the image file with the Generic module (base path `<media.image.src>`, see the preset for downloading images). 
 
+# Terms of services
+Please read the following terms of servicen from Facebook to get more information about the developer policies: 
+https://developers.facebook.com/devpolicy/
 
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
