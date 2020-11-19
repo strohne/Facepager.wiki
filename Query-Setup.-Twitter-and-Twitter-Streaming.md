@@ -25,4 +25,10 @@ Access to historical data is very limited in the free search API. At the time of
 
 Alternatively, you can try out the Premium APIs, see https://developer.twitter.com/en/docs/tweets/search/overview. You then have to register an own App on Twitter and enter the Consumer Key and Consumer secret into the corresponding fields of Facepager.
 
+## Terms of services
+Please read the following terms of services from Twitter to get more information about
+
+* the developer agreement and policies: https://developer.twitter.com/en/developer-terms/agreement-and-policy
+* and the Twitter terms of service (here you have to look for you specific region): https://twitter.com/en/tos
+
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
