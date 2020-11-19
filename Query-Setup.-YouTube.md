@@ -31,4 +31,15 @@ Thus, a typical pipeline for collecting comments would be:
 
 Be aware that the amount of requests is limited. The more data you request the faster you run into the rate limit, see https://developers.google.com/youtube/v3/getting-started#quota. You can register your own app at Google, see the first steps in the [Getting Started with Google Cloud Platform](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Google-Cloud-Platform#1-create-a-project-at-google-cloud-console). Just add the YouTube Data API to your app. Instead of configuring OAuth2 you can use an API key (clear the access token field and manually define the key parameter).
 
+## Terms of services
+Please read the following terms of services from Youtube to get more information about: 
+
+* the developer policies: https://developers.google.com/youtube/terms/developer-policies
+
+* the Youtube API services terms of services (here you have to select your region: American, Asia-Pacific (APAC), European-Middle East (EMDA) and Russia): https://developers.google.com/youtube/terms/api-services-terms-of-service
+
+* the content manager policies: https://support.google.com/youtube/answer/9142671
+
+* and the community guidelines: https://www.youtube.com/howyoutubeworks/policies/community-guidelines/#community-guidelines
+
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
