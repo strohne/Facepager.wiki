@@ -29,6 +29,6 @@ Alternatively, you can try out the Premium APIs, see https://developer.twitter.c
 Please read the following terms of services from Twitter to get more information about
 
 * the developer agreement and policies: https://developer.twitter.com/en/developer-terms/agreement-and-policy
-* and the Twitter terms of service (here you have to look for you specific region): https://twitter.com/en/tos
+* and the Twitter terms of service (here you have to look for your specific region): https://twitter.com/en/tos
 
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
