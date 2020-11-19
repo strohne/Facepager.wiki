@@ -47,4 +47,9 @@ Once you have the list of attachments, you can get comments of the photo (resour
 Please read the following terms of services from Facebook to get more information about the developer policies: 
 https://developers.facebook.com/devpolicy/
 
+Here you can see the full documentation about the terms of use for the Facebook platform: 
+https://developers.facebook.com/terms
+
+The Instagram terms of services and terms of use are now integrated in the Facebook policies you can see above.
+
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
