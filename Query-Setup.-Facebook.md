@@ -47,7 +47,7 @@ Once you have the list of attachments, you can get comments of the photo (resour
 Please read the following terms of services from Facebook: 
 
 - https://www.facebook.com/terms.php
-- https://developers.facebook.com/devpolicy/
+- https://developers.facebook.com/devpolicy
 - https://developers.facebook.com/terms
 
 The Instagram terms of services and terms of use are now integrated in the Facebook policies you find above.
