@@ -44,12 +44,12 @@ In the example, a list of the attached photos is placed in the somewhat lengthy 
 Once you have the list of attachments, you can get comments of the photo (resource `/<post-id>/comments`, see the preset for comments) or download the image file with the Generic module (base path `<media.image.src>`, see the preset for downloading images). 
 
 ## Terms of services
-Please read the following terms of services from Facebook to get more information about the developer policies: 
-https://developers.facebook.com/devpolicy/
+Please read the following terms of services from Facebook: 
 
-Here you can see the full documentation about the terms of use for the Facebook platform: 
-https://developers.facebook.com/terms
+- https://www.facebook.com/terms.php
+- https://developers.facebook.com/devpolicy/
+- https://developers.facebook.com/terms
 
-The Instagram terms of services and terms of use are now integrated in the Facebook policies you can see above.
+The Instagram terms of services and terms of use are now integrated in the Facebook policies you find above.
 
 **Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).**
