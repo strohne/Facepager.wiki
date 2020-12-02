@@ -21,6 +21,7 @@
 
 # [More resources](https://github.com/strohne/Facepager/wiki/More-help)
 - [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ)
+- [Tutorial on YouTube](https://www.youtube.com/channel/UCiIbKv5b5rz-6LPTLQgVGug)
 - [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
 - [Studies using Facepager](https://github.com/strohne/Facepager/wiki/References)
 - [Additional resources](https://www.facebook.com/notes/facepager/resources-for-working-with-facepager/1795323323834780/)
