@@ -1,4 +1,6 @@
-Data analysis is out of scope of Facepager. But you can open the exported files with Excel, SPSS, Stata, R or any analysis program you like. The following scripts may help you to read and prepare the data.
+Data analysis is out of scope of Facepager. But you can open the exported files with Excel, SPSS, Stata, R or any analysis program you like. 
+
+We recommend [R](https://www.r-project.org/) and [RStudio](https://www.rstudio.com/products/rstudio/download/) for data wrangling. The following scripts may help you to read and prepare the data.
 
 ## From long to wide format
 
