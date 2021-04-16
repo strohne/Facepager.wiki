@@ -1,8 +1,6 @@
 **Please let us know if you published a paper and used or discussed Facepager. The following papers mention Facepager, though the list is not complete. More papers can be found via [Google Scholar](https://scholar.google.de/scholar?q=Facepager).**  
 
 
-Johann, M., Wolf, C., Godulla, A. (2021): Managing relationships on Facebook: A long-term analysis of leading companies in Germany. _Public Relations Review_, _47_(3). Advance online publication. https://doi.org/10.1016/j.pubrev.2021.102044
-
 Bachl, M. (2019). An evaluation of retrospective Facebook content collection. In P. Müller, S. Geiß, C. Schemer, T. K. Naab, &amp; C. Peter (Eds.), _Methoden und Forschungslogik der Kommunikationswissenschaft: Dynamische Prozesse der öffentlichen Kommunikation: Methodische Herausforderungen [Methods and research logic of communication science: Dynamic processes of public communication: methodological challenges]_ (pp. 57–73). Köln: Herbert von Halem Verlag. https://doi.org/10.31219/osf.io/6txge
 
 Barbosa Caro, E. (2018). _Plan de investigación: Medios informativos en entornos virtuales: Marcos e interacción con los usuarios [Research Plan: Media in Virtual Environments: Frameworks and User Interaction]_ (Dissertation). Universidad de Salamanca, Salamanca. Retrieved from http://hdl.handle.net/10366/138081
@@ -43,6 +41,7 @@ Ihle, H., &amp; Hinz, K. (2018). Mehr Siege, mehr Likes: Wie beeinflusst sportli
 
 Johann, M., &amp; Oswald, M. (2018). Bürgerdialog 2.0 – Eine empirische Analyse zum Einsatz von Facebook als Kommunikationsmedium deutscher Polizeien. [Civil Dialogue 2.0 - An empirical analysis of the use of Facebook as a communication medium of German police forces.] In T.-G. Rüdiger &amp; P. S. Bayerl (Eds.), _Digitale Polizeiarbeit_ (pp. 19–38). Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-19756-8\_2
 
+Johann, M., Wolf, C., Godulla, A. (2021): Managing relationships on Facebook: A long-term analysis of leading companies in Germany. _Public Relations Review_, _47_(3). Advance online publication. https://doi.org/10.1016/j.pubrev.2021.102044
 Jukic, T., &amp; Merlak, M. (2017). The use of social networking sites in public administration: The case of Slovenia. _Electronic Journal of E-Government_, _15_(1), 2–18. http://www.ejeg.com/volume15/issue1
 
 Kocks, J. N., &amp; Raupp, J. (2020). Zur digitalen Präsentation von Repräsentation: Parlamentarische Öffentlichkeitsarbeit unter Online-Bedingungen.[On the digital presentation of representation: parliamentary public relations work under online conditions.] In K. Kocks, S. Knorre, &amp; J. N. Kocks (Eds.), _Öffentliche Verwaltung – Verwaltung in der Öffentlichkeit_ (pp. 103–137). Wiesbaden: Springer Fachmedien. https://doi.org/10.1007/978-3-658-28008-6\_6
