@@ -1,6 +1,8 @@
 **Please let us know if you published a paper and used or discussed Facepager. The following papers mention Facepager, though the list is not complete. More papers can be found via [Google Scholar](https://scholar.google.de/scholar?q=Facepager).**  
 
 
+Johann, M., Wolf, C., Godulla, A. (2021): Managing relationships on Facebook: A long-term analysis of leading companies in Germany. _Public Relations Review_, _47_(3). Advance online publication. https://doi.org/10.1016/j.pubrev.2021.102044
+
 Bachl, M. (2019). An evaluation of retrospective Facebook content collection. In P. Müller, S. Geiß, C. Schemer, T. K. Naab, &amp; C. Peter (Eds.), _Methoden und Forschungslogik der Kommunikationswissenschaft: Dynamische Prozesse der öffentlichen Kommunikation: Methodische Herausforderungen [Methods and research logic of communication science: Dynamic processes of public communication: methodological challenges]_ (pp. 57–73). Köln: Herbert von Halem Verlag. https://doi.org/10.31219/osf.io/6txge
 
 Barbosa Caro, E. (2018). _Plan de investigación: Medios informativos en entornos virtuales: Marcos e interacción con los usuarios [Research Plan: Media in Virtual Environments: Frameworks and User Interaction]_ (Dissertation). Universidad de Salamanca, Salamanca. Retrieved from http://hdl.handle.net/10366/138081
