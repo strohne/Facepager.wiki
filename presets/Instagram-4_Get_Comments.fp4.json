@@ -1,0 +1,55 @@
+{
+  "name": "4 Get Comments",
+  "category": "Instagram",
+  "description": "Add shortcodes of posts as seed nodes. You will find the shortcodes by using the Get posts preset.\n\nBe aware that you have to send a valid user agent in the headers. Therefore, add \"User-Agent\" (without quotation marks) into the left field in the header settings. Add a valid user-agent into the right field. You can find out the User Agent of your browser, for example, using https://www.whatismybrowser.com/de/detect/what-is-my-user-agent.\n",
+  "module": "Generic",
+  "options": {
+    "basepath": "https://www.instagram.com/graphql/query/",
+    "resource": "",
+    "params": {
+      "query_hash": "bc3296d1ce80a24b1b6e40b1e72903f5",
+      "variables": "{\"shortcode\":\"<Object ID>\",\"first\":50,\"after\":\"<after>\"}"
+    },
+    "extension": "",
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.104 Safari/537.36"
+    },
+    "verb": "GET",
+    "format": "json",
+    "filename": "<None>",
+    "fileext": "<None>",
+    "pages": 200,
+    "paging_type": "key",
+    "key_paging": "data.shortcode_media.edge_media_to_parent_comment.page_info.end_cursor",
+    "paging_stop": null,
+    "param_paging": "<after>",
+    "nodedata": "data.shortcode_media.edge_media_to_parent_comment.edges",
+    "objectid": "node.id",
+    "scope": "",
+    "proxy": "",
+    "auth_type": "Disable",
+    "auth_uri": "",
+    "redirect_uri": "",
+    "token_uri": "",
+    "auth": "disable",
+    "auth_tokenname": "",
+    "auth_prefix": ""
+  },
+  "speed": 200,
+  "saveheaders": false,
+  "timeout": 15,
+  "maxsize": 5,
+  "columns": [
+    "node.id",
+    "node.text",
+    "node.created_at",
+    "node.did_report_as_spam",
+    "node.owner.id",
+    "node.owner.is_verified",
+    "node.owner.profile_pic_url",
+    "node.owner.username",
+    "node.edge_liked_by.count",
+    "node.is_restricted_pending",
+    "node.edge_threaded_comments.count"
+  ]
+}

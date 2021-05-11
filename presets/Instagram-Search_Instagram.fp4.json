@@ -1,7 +1,7 @@
 {
   "name": "Search Instagram",
   "category": "Instagram",
-  "description": "Add search terms as seed nodes, e.g. \"The Guardian\". \n\nThis preset mimics the search field of the website. For example, open https://www.instagram.com/ and insert your search term into the top search box.\n\nYou can't get any posts or comments with this preset. But you can get Instagram user names and use other presets to get posts.",
+  "description": "Add search terms as seed nodes, e.g. \"The Guardian\". \n\nThis preset mimics the search field of the website. For example, open https://www.instagram.com/ and insert your search term into the top search box.\n\nBe aware that you have to send a valid user agent in the headers. Therefore, add \"User-Agent\" (without quotation marks) into the left field in the header settings. Add a valid user-agent into the right field. You can find out the User Agent of your browser, for example, using https://www.whatismybrowser.com/de/detect/what-is-my-user-agent.\n\nYou can't get any posts or comments with this preset. But you can get Instagram user names and use other presets to get posts.",
   "module": "Generic",
   "options": {
     "basepath": "https://www.instagram.com/web/search/topsearch/",
@@ -10,7 +10,10 @@
       "context": "blended",
       "query": "<Object ID>"
     },
-    "headers": {},
+    "extension": "",
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:88.0) Gecko/20100101 Firefox/88.0"
+    },
     "verb": "GET",
     "format": "json",
     "filename": "<None>",
@@ -34,6 +37,8 @@
   },
   "speed": 2000,
   "saveheaders": false,
+  "timeout": 15,
+  "maxsize": 5,
   "columns": [
     "user.username",
     "user.full_name",
