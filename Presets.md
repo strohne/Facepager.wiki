@@ -36,3 +36,4 @@ In the following list you find some additional presets. You can save them into y
 - [Instagram: Search](presets/Instagram-Search_Instagram.fp4.json "Preset")
 - [Instagram: Get profile data](presets/Instagram-Get_profile_data.fp4.json "Preset")
 - [Instagram: Get posts](presets/Instagram-Get_posts.fp4.json "Preset")
+- [Instagram: Get Comments](presets/Instagram-Get_Comments.fp4.json "Preset")
