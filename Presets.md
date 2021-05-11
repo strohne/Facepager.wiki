@@ -33,7 +33,7 @@ In the following list you find some additional presets. You can save them into y
 
 - [Twitter: Get old tweets](presets/Twitter-Get_tweets_in_date_range.fp4.json "Preset")
 - [Twitter: Get replies](presets/Twitter-Get_conversations_replies.fp4.json "Preset")
-- [Instagram: Search](presets/Instagram-Search_Instagram.fp4.json "Preset")
-- [Instagram: Get profile data](presets/Instagram-Get_profile_data.fp4.json "Preset")
-- [Instagram: Get posts](presets/Instagram-Get_posts.fp4.json "Preset")
-- [Instagram: Get Comments](presets/Instagram-Get_Comments.fp4.json "Preset")
+- [Instagram: Search](presets/Instagram-1_Search_Instagram.fp4.json "Preset")
+- [Instagram: Get profile data](presets/Instagram-2_Get_profile_data.fp4.json "Preset")
+- [Instagram: Get posts](presets/Instagram-3_Get_posts.fp4.json "Preset")
+- [Instagram: Get Comments](presets/Instagram-4_Get_Comments.fp4.json "Preset")
