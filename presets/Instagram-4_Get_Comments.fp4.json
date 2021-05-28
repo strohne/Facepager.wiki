@@ -42,7 +42,7 @@
   "columns": [
     "node.id",
     "node.text",
-    "node.created_at",
+    "node.created_at|timestamp",
     "node.did_report_as_spam",
     "node.owner.id",
     "node.owner.is_verified",

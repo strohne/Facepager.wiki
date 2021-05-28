@@ -45,7 +45,7 @@
     "is_video=node.is_video",
     "instagramid=node.id",
     "shortcode=node.shortcode",
-    "created_timestamp=node.taken_at_timestamp",
+    "created_timestamp=node.taken_at_timestamp|timestamp",
     "created_time=node.taken_at_timestamp|timestamp",
     "caption=node.edge_media_to_caption.edges.*.node.text",
     "display_url=node.display_url",
