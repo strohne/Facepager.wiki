@@ -27,7 +27,7 @@ CrowdTangle does not track all data from Facebook and Instagram, but only a) dat
 
 In order to search certain pages, they must first be added to CrowdTangle. This is what dashboards are for: With your CrowdTangle Dashboard you create custom lists of public accounts and groups you want to monitor and save searches or posts.
 
-[[/images/crowdtangle_dashboard.png|CrowdTangle Dashboard]]
+[[/images/crowdtangle_dashboard_overview.png|CrowdTangle Dashboard]]
 
 Once, the desired content is tracked by CrowdTangle, there are three ways to collect the data via the API:
 1.	If one knows the ID of a post, the content can be retrieved directly by using the ID.
