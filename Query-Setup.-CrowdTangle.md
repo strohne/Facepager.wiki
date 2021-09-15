@@ -55,15 +55,15 @@ In Facepager’s query setup you can make all the configurations that are necess
 |Resource|Select the endpoint you want to fetch from Facebook or Instagram. The given options in the drop-down menu in Facepager are suggestions, which may help you to know what is possible. For example, if you are interested in the posts about a special topic choose /post/search or select /lists to get the items of a list.|
 |Parameters	|Type the parameter names into the fields of the left column and put the belonging parameter values into the right ones.  See the documentation for all the possible parameter options. Click the little buttons next to the value column to open a window with more space for typing the field names.<br><br> Placeholders used in the Resource field have to be defined here and will be replaced by the given value. Helpful additional parameters might be: <br>-	startDate and endDate to reduce the fetching-time <br>-	sortby to get posts by date - the default setting will give you posts according to their performance, so you might miss underperforming posts.|
 |Maximum pages|With this setting you set the number of “pages” Facepager tries to download for the selected node. <br> Imagine you want to fetch 900 posts for an Instagram list. Instagram won’t let you get all these posts at once. While the limit of the API lies at about 100 at the time of this writing, you can set the limit in the parameters to 100 and the maximum pages to 9. Thus, for 900 posts there are 9 "pages" of data available, each containing 100 posts. <br> See the [documentation](https://github.com/CrowdTangle/API/) of the CrowdTangle API for more information about pagination.|
-|Access Token|Crawling data from CrowdTangle requires an access token. By pasting it into the access token field Facepager is ready to fetch the data, you don’t have to click any other buttons. <br><br> Note: The Access Token is stored locally on your computer. No personal data is submitted to the developers or any other authority.|
+|Access Token|Crawling data from CrowdTangle requires an access token. By pasting it into the access token field Facepager is ready to fetch the data, you don’t have to click any other buttons. <br><br> *Note: The Access Token is stored locally on your computer. No personal data is submitted to the developers or any other authority.*|
 
 See the documentation of the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) for further explanation.
 
 ## Terms of services
 Please read the following terms of services from CrowdTangle to get more information about
 
-the data policies: https://www.crowdtangle.com/data-policy
+- the data policies: https://www.crowdtangle.com/data-policy
 
-and the CrowdTangle terms of service: https://www.crowdtangle.com/terms.
+- and the CrowdTangle terms of service: https://www.crowdtangle.com/terms.
 
-Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ)
+Searching for more answers and explanations? Just read our [FAQ](https://github.com/strohne/Facepager/wiki/FAQ).
