@@ -3,6 +3,7 @@ You are excited about what you can do with Facepager? Click the links to get sta
 - [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube)
 - [Twitter](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter)
 - [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook)
+- [CrowdTangle](https://github.com/strohne/Facepager/wiki/Getting-Started-with-CrowdTangle)
 
 Some more elaborate tutorials:
 - [Scraping Links from Webpages](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Scraping-Links-from-Webpages)  
