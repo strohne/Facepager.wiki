@@ -37,6 +37,7 @@ Once, the desired content is tracked by CrowdTangle, there are three ways to col
 So, there are different objects you can query in CrowdTangle: posts, dashboards (via your access token), lists, URLs or search terms. To get the respective data, you have to add the search terms or identifiers of these objects in Facepager as seed nodes (`Add Nodes`). These seed nodes are shown in the column "Object ID" in the main window. Facepager then assembles the API query for each of these Object-IDs with the help of [placeholders](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys) in the query setup:
 
 [[/images/crowdtangle_objectID_querysetup.png|CrowdTangle ObjectID]]
+
 *Please remind: This screenshot was taken on 26th of August in 2021. If you try this out yourself, remind that APIs are changing constantly, so this approach may be outdated by the time you read this text.*
 
 In case you want to fetch post-data and don’t know the ID of a post in advance, you need to consider CrowdTangle’s hierarchical structure to fetch the IDs of the subordinate objects: dashboards contain lists, lists contain accounts (pages or groups), which in turn have posts. In consequence, if you want to have detail data about posts, you need the data about the page or list first. Thus, a typical pipeline for collecting post or account data from lists would be:
