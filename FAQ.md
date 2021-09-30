@@ -160,7 +160,11 @@ A: Unfortunately not, because the API doesn't allow this.
 A: Not every website and device is using the same codes for emoticons.
 That is why your results can look different compared to the original post or comment.
 Look here to understand these differences in the graphic representation: https://stackoverflow.com/questions/41541138/translation-and-mapping-of-emoticons-encoded-as-utf-8-code-in-text and
-https://github.com/today-is-a-good-day/emojis 
+https://github.com/today-is-a-good-day/emojis
+
+### Q: When I fetch Facebook posts for a selected period of time, I do not get any posts (or just a few), but there are definitely (more) posts. What does this mean?
+
+A: There is [Facebook's 600-post-limit](https://developers.facebook.com/docs/graph-api/reference/v11.0/page/feed), which means you cannot fetch all posts, when you fetch data from pages that publish more than 600 posts per year, even if you select a shorter period of time. You can check for the limit by altering the period. It is an indicator for this limitation if you are able to fetch posts for a wider period and do not get posts for the dates you are looking for. See the [study of Justin Chun-Ting Ho](https://journals.sagepub.com/doi/full/10.1177/2053951720905874) for further information about the sampling criteria.
 
 ## Twitter
 
