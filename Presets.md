@@ -1,6 +1,6 @@
 In the Menu Bar you will find a button to open a list of presets. These presets will help you to simplify your Facepager experience. Every preset includes a short description and an overview about its functionality.
 
-See the [Getting started tutorial](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Presets) to get a basic understanding about how to use the default presets. In the following sections you will find an introduction to editing and sharing presets.
+See the [Getting Started tutorial](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Presets "Presets") to get a basic understanding about how to use the default presets. In the following sections you will find an introduction to editing and sharing presets.
 
 Presets marked with an asterisk are included by default. They are downloaded from GitHub automatically and stored inside the application directory everytime you start Facepager. Your own presets are stored in your user directory as shown in the Status Bar of the preset window (e.g. `C:\Users\username\Facepager\Presets`). They may be copied, distributed and shared with other users. Click the Status Bar to open the directory.
 
