@@ -6,7 +6,7 @@ Presets marked with an asterisk are included by default. They are downloaded fro
 
 **We encourage you to share your presets with us – do so by mailing the .json-file to [the authors of Facepager](https://github.com/strohne/Facepager/wiki#citation) and provide a short description of your preset!**
 
-## Meaning of the buttons in the preset window Wiki
+## Meaning of the buttons in the preset window
 |Buttons|Function|
 |---|---|
 |Apply|Load the selected preset. This transfers the preset options into the query settings and the column setup.|
