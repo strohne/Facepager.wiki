@@ -1,5 +1,7 @@
 You are excited about what you can do with Facepager? Click the links to get started with...
 
+- [Presets](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Presets)
+
 - [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube)
 - [Twitter](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter)
 - [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook)
