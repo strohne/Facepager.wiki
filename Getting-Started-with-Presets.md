@@ -1,4 +1,3 @@
-# Getting Started with Presets
 Presets can be very useful as an introduction to Facepager. Facepager comes with a bunch of default presets provided by the developers of Facepager.
 Usually, the default presets can be applied directly without changes. This facilitates the understanding of the program, especially the selection of parameters.
 In the following, the use of a preset is shown using the Facebook API. Other presets work in a similar way.
@@ -8,7 +7,7 @@ In the following, the use of a preset is shown using the Facebook API. Other pre
 **Step 1:** First, after creating a database, add a seed node using the button `Add Nodes`. As an example, enter the Facebook handle of "BobMarley".
 You can add multiple nodes, one on each line. After that you need to confirm your input by clicking the `OK` button.
 
-[[\images/Preset_Schritt_1.png | Step 1]]
+![alt text](\images/Preset_Schritt_1.png "Step 1")
 
 **Step 2:** Click the `Presets` button and choose the preset named “2 Get Facebook Posts” in the Facebook category.
 In the description of the preset you will find information about how to use the preset and links to the respective API references.
