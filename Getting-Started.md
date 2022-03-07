@@ -1,6 +1,7 @@
 You are excited about what you can do with Facepager? Click the links to get started with...
 
-- [Presets](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Presets)
+### Presets
+- [Facebook preset](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Presets)
 
 ### Plattforms
 - [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube)
@@ -8,7 +9,7 @@ You are excited about what you can do with Facepager? Click the links to get sta
 - [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook)
 - [CrowdTangle](https://github.com/strohne/Facepager/wiki/Getting-Started-with-CrowdTangle)
 
-Some more elaborate tutorials:
+### Some more elaborate tutorials
 - [Scraping Links from Webpages](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Scraping-Links-from-Webpages)  
  *Thx to ChantalGrtnr!*
 - [YouTube Related Videos Network](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks)  
