@@ -11,7 +11,7 @@ Facepager is constantly updated because the APIs also change in the meantime. Th
 
 **3. Limits:** Sometimes no data can be collected even though there is some. This is mostly related to the limits of the particular API:
 
-- **Facebook:** Because of this 600-post limit, it's not possible to fetch more posts, even if the site publishes more posts. You can find more information in the Facebook documentation: https://developers.facebook.com/docs/graph-api/reference/v13.0/page/feed. There is also a study that points out this limitation: https://journals.sagepub.com/doi/full/10.1177/2053951720905874. *Important:* If you are the administrator of a page, you can work around the 600-posts limit by using the `published_posts` endpoint (to do this, you must enter your own page's handle in the settings before logging in).
+- **Facebook:** Because of this 600-post limit, it's not possible to fetch more posts, even if the site publishes more posts. You can find more information in the Facebook documentation: https://developers.facebook.com/docs/graph-api/reference/v13.0/page/feed. There is also a study that points out this limitation: https://journals.sagepub.com/doi/full/10.1177/2053951720905874. If you are the administrator of a page, you can work around the 600-posts limit by using the `published_posts` endpoint (to do this, you must enter your own page's handle in the settings before logging in).
 
 - **Twitter:** You can fetch the last 3,200 tweets of a user. Look here: https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html.
 
