@@ -21,7 +21,7 @@
 - [Amazon](https://github.com/strohne/Facepager/wiki/Query-Setup.-Amazon)
 
 # [More Resources](https://github.com/strohne/Facepager/wiki/More-help)
-- []
+- [Troubleshooting](https://github.com/strohne/Facepager/wiki/Troubleshooting)
 - [Frequently Asked Questions](https://github.com/strohne/Facepager/wiki/FAQ)
 - [Tutorials on YouTube](https://www.youtube.com/channel/UCiIbKv5b5rz-6LPTLQgVGug)
 - [Facebook User Group](https://www.facebook.com/groups/facepagerusers/)
