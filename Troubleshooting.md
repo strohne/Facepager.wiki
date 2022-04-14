@@ -11,24 +11,24 @@ Facepager is constantly updated because the APIs also change in the meantime. Th
 
 **3. Limits:** Sometimes no data can be collected even though there is some. This is mostly related to the limits of the particular API:
 
-**Facebook:** Because of this 600-post limit, it's not possible to fetch more posts, even if the site publishes more posts.
+        **Facebook:** Because of this 600-post limit, it's not possible to fetch more posts, even if the site publishes more posts.
 
-You can find more information in the Facebook documentation: https://developers.facebook.com/docs/graph-api/reference/v13.0/page/feed.
+        You can find more information in the Facebook documentation: https://developers.facebook.com/docs/graph-api/reference/v13.0/page/feed.
 
-There is also a study that points out this limitation: https://journals.sagepub.com/doi/full/10.1177/2053951720905874.
+        There is also a study that points out this limitation: https://journals.sagepub.com/doi/full/10.1177/2053951720905874.
 
-Important: If you are the administrator of a page, you can work around the 600-posts limit by using the `published_posts` endpoint (to do this, you must enter your own page's handle in the settings before logging in).
+        Important: If you are the administrator of a page, you can work around the 600-posts limit by using the `published_posts` endpoint (to do this, you must enter your own page's handle in the settings before logging in).
 
-**Twitter:** You can fetch the last 3,200 tweets of a user. Look here: https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html.
+        **Twitter:** You can fetch the last 3,200 tweets of a user. Look here: https://developer.twitter.com/en/docs/tweets/timelines/api-reference/get-statuses-user_timeline.html.
 
-**YouTube:** The YouTube Data API has a default limit of 10,000 units per day. See https://developers.google.com/youtube/v3/getting-started#quota for more information about this.
+        **YouTube:** The YouTube Data API has a default limit of 10,000 units per day. See https://developers.google.com/youtube/v3/getting-started#quota for more information about this.
 
 
 **4. Documentation of APIs:** Have you looked into the documentations of the APIs? Most important for working with APIs and Facepager is the respective documentation of the APIs. You can always look there to know which queries are possible and which are not. The APIs change regularly, so you should take a look at this documentation in case something doesn't work anymore:
 
-Facebook: https://developers.facebook.com/docs/
-Twitter: https://developer.twitter.com/en/docs
-YouTube: https://developers.google.com/youtube/v3/
+- Facebook: https://developers.facebook.com/docs/
+- Twitter: https://developer.twitter.com/en/docs
+- YouTube: https://developers.google.com/youtube/v3/
 
 
 ## If these steps are not helpful:
