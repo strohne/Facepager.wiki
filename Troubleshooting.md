@@ -2,7 +2,7 @@
 
 **Goal:** This article will help you with a troubleshooting checklist and give you more sources of information. We hope we can help you with Facepager.
 
-##If something is not working, try these three steps first:##
+## If something is not working, try these three steps first:
 
 **1. Latest Facepager version:** Do you have the latest Facepager version installed on your device?
 Facepager is constantly updated because the APIs also change in the meantime. Therefore, check first if you are using the latest version. The latest versions can be found at https://github.com/strohne/Facepager/releases. Open the arrow at "Assets" and you will see the newest versions for your operating system.
@@ -31,7 +31,7 @@ Twitter: https://developer.twitter.com/en/docs
 YouTube: https://developers.google.com/youtube/v3/
 
 
-##If these steps are not helpful:##
+## If these steps are not helpful:
 
 **1. Facepager User Group:** In the Facebook User Group you will also find a compilation of various instructions written over the years. Just enter your problem in the search function and read through the cases of other users. This group is the first place to go for any question! Not only we, but also other users can help answering. So if you have a question, it is best to send a screen shot of your settings with a visible object ID. Then we can reconstruct your problem and hopefully help quickly. Here you can join our User Group: https://www.facebook.com/groups/facepagerusers/.
 
