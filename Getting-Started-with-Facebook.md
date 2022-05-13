@@ -1,4 +1,3 @@
-*Please notice: the following steps will not work anymore, due to changes in the Facebook API. You can't request metadata about pages with the preregistered access. Alternatively, fetch posts, see the respective Facepager preset for further information*
 
 1.	**Create a database**: click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
 2.	**Login to Facebook**: In the Facebook tab of the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) click on `Login to Facebook` to get a valid access token. Notice: the [Access Token](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens) is like a password to Facebook. Since it may be printed in the status log and saved in the application settings don't give anyone untrusted access to your computer or to the status log.
