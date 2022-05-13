@@ -11,6 +11,6 @@
 10. **Export data**: Click [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV file. Notice the options in the export mode field of the export dialog. You can open CSV files with Excel oder any statistics software you like.
 
 **What is next?**
-- Try out the other [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get comments of a post or detail data about posts.
+- Try out the other [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets` button. Here you find examples about how to get comments of a post or detail data about posts.
 - Learn about the [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts) and get familiar with the [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings).
 - Get familiar with the Facebook Graph API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook) and the [reference on Facebook](https://developers.facebook.com/docs/graph-api).
