@@ -1,7 +1,6 @@
-## Layout of the Generic Modul
-
 While the other modules are tailor-made for specific [APIs](https://github.com/strohne/Facepager/wiki/APIs) (e.g. YouTube, Twitter), the Generic Module can be used to fetch data from other APIs *and* you can upload and download files as well as scrape HTML data. Within the Generic Module you can use [Presets](https://github.com/strohne/Facepager/wiki/Presets) (e.g. for subreddit posts or [Crowdtangle](https://github.com/strohne/Facepager/wiki/Query-Setup.-CrowdTangle)). The presets that ship with Facepager provide a starting point, you can edit and create presets yourself.
 
+## Layout of the Generic Modul
 Requesting data on the web – whether for downloading  and uploading media files, web scraping or interacting with APIs – typically consist of four different parts:
 -	The **URL** is the address of a specific resource on the web. In the URL, the protocol ("https://") is followed by a path and query parameters. In Facepager, this corresponds to the inputs for base path, resource and parameters.
 -	The **header** defines additional information such as authorization data that is not included in the URL.
