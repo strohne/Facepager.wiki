@@ -13,8 +13,7 @@ Requesting data on the web – whether for downloading  and uploading media file
 
 The Generic Module allows you to assemble these different parts, send them to a web server, and process the response. Facepager provides assistance with some standard tasks when compiling requests, such as pagination and authorization. Further, you can define how to process the response of the server and whether you want to save the downloaded data in the database or in a  download folder on your disk.
 
-[[layout_generic.png|Query Setup Generic]]
-
+[[/images/layout_generic.png|Query Setup Generic]]
 
 ## Building the URL
 
