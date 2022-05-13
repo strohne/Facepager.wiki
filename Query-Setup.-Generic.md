@@ -1,5 +1,3 @@
-# Query Setup. Generic  
-
 ## Layout of the Generic Modul
 
 While the other modules are tailor-made for specific [APIs](https://github.com/strohne/Facepager/wiki/APIs) (e.g. YouTube, Twitter), the Generic Module can be used to fetch data from other APIs *and* you can upload and download files as well as scrape HTML data. Within the Generic Module you can use [Presets](https://github.com/strohne/Facepager/wiki/Presets) (e.g. for subreddit posts or [Crowdtangle](https://github.com/strohne/Facepager/wiki/Query-Setup.-CrowdTangle)). The presets that ship with Facepager provide a starting point, you can edit and create presets yourself.
@@ -31,7 +29,7 @@ For defining headers, you can copy them from the developer tools of your web bro
 
 If you want to send information about a used web browser with your query, you can copy your user-agent from the header data. 
 
-[[layout_header.png|Query Setup Generic]]
+[[/images/layout_header.png|Query Setup Generic]]
 
 ## Selecting a method
 
@@ -69,9 +67,6 @@ Some APIs and websites require you to authenticate yourself by logging into the 
 Typically, by authenticating you get an access token or a cookie that works like a password. In every request to the server, you send the token or cookie either as a query parameter or as a header value. The specific procedure depends on the API or website, the server will only respond with data if you are authorized.
 
 ## Processing the response
-
-@Henrieke: Ich habe den Schritt zur Response unter eine eigene Überschrift gestellt...kannst Du das nochmal überarbeiten? Response legt erstens fest, wo die Daten abgespeichert werden (datenbank, datei oder beides) und zweitens wird dadurch bestimmt, wie sie weiterverarbeitet werden (extracting, slicing). Vielleicht kann hier auch noch einmal auf den Prozess unter https://github.com/strohne/Facepager/wiki/Basic-Concepts verwiesen werden.
-
 After sending a request to a server you have to decide where to store the response. You can store the collected data in the Facepager database, in files or in both. 
 
 In the **response** field, you can choose between several file formats: 
