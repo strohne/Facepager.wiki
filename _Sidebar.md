@@ -2,7 +2,6 @@
 - [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
 - [APIs](https://github.com/strohne/Facepager/wiki/APIs)
 - [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping)
-- [Files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files)
 
 # [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts)
 - [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys)
