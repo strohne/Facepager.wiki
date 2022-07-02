@@ -1,5 +1,3 @@
-# Getting Started with GTP3 and the OpenAI API
-
 This Getting Started provides an introduction for fetching data from GTP3, a language model that can produce human-like text. The [OpenAI API](https://beta.openai.com/overview) provides access to GTP-3 for [text completion](https://beta.openai.com/docs/api-reference/completions), [text classification](https://beta.openai.com/docs/api-reference/classifications), [searching in documents](https://beta.openai.com/docs/api-reference/searches) or [answering questions on the basis of documents](https://beta.openai.com/docs/api-reference/answers). 
 In Facepager, the OpenAI API can be used via the [Generic Module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic). 
 
