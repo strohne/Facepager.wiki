@@ -15,7 +15,7 @@ A secret API key is generated, which can be used in all API requests as an acces
 
 3. **Authorize with your access token:** Getting data from OpenAI API requires an access token. You will find your access token in the account settings on the OpenAI page. With Facepager, the access token will be sent as a header. Make sure that `header` is selected at the `Authorization` drop-down menu and that `Authorization` is entered as `Name`. After pasting your secret API key into the `Access token` field, Facepager is ready to fetch data, you don’t have to click any other login buttons.  
 
-4. **Add nodes:**: To fetch data, whether you want to complete or classify text, you need to add a seed node. The seed node contains the text that should be completed or classified. Click `Add nodes` in the Menu Bar and add "I love you".
+4. **Add nodes:** To fetch data, whether you want to complete or classify text, you need to add a seed node. The seed node contains the text that should be completed or classified. Click `Add nodes` in the Menu Bar and add "I love you".
 
 5. **Fetch data:** Select the added seed node in the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view) and click `Fetch data`. 
 
