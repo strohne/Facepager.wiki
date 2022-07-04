@@ -15,11 +15,15 @@ A secret API key is generated, which can be used in all API requests as an acces
 
 3. **Authorize with your access token:** Getting data from OpenAI API requires an access token. You will find your access token in the account settings on the OpenAI page. With Facepager, the access token will be sent as a header. Make sure that `header` is selected at the `Authorization` drop-down menu and that `Authorization` is entered as `Name`. After pasting your secret API key into the `Access token` field, Facepager is ready to fetch data, you don’t have to click any other login buttons.  
 
-4. **Add nodes:** To fetch data, whether you want to complete or classify text, you need to add a seed node. The seed node contains the text that should be completed or classified. Click `Add nodes` in the Menu Bar and add "I love you".
+4. **Add nodes:** To fetch data, whether you want to complete or classify text, you need to add a seed node. The seed node contains the text that should be completed or classified. Click `Add nodes` in the Menu Bar and add for example "The capital of germany is".
+   
+   [[/images/gtp3_gettingstarted_addnodes.png|Getting started GTP3]]
 
 5. **Fetch data:** Select the added seed node in the [Nodes View](https://github.com/strohne/Facepager/wiki/Layout#nodes-view) and click `Fetch data`. 
 
-6. **Inspect Data:** Expand the seed node or click `Expand nodes` in the Menu Bar to open all nodes. New childnodes that contain the response were created. The raw data is shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right.
+6. **Inspect Data:** Expand the seed node or click `Expand nodes` in the Menu Bar to open all nodes. New childnodes that contain the response were created. The raw data is shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right. 
+   
+   [[/images/gtp3_gettingstarted_response.png|Getting started GTP3]]
 
 7. **Setup columns:** The columns you see in the Nodes View are defined by the preset you applied. You can change the columns in the Columns Setup. Click `Clear Column Setup` below the Custom Table Columns area. Change the columns according to your needs by adding keys found in the raw data into the Custom Table Columns area. You can use `Add Column` after you clicked on the specific key or just use `Add All Columns` for all keys. Don't forget to click `Apply Column Setup` to add your defined columns in the Nodes View. If the columns don't show up, make sure to scroll right or to resize the columns (click between the headers). 
 
