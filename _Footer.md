@@ -1,1 +1,1 @@
-[Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy) 
+[Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy) [Terms of Service](https://github.com/strohne/Facepager/wiki/Terms-of-Service)
