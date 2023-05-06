@@ -1,0 +1,1 @@
+[Privacy policy](https://github.com/strohne/Facepager/wiki/Privacy-policy) 
