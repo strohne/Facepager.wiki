@@ -108,4 +108,4 @@ There is a wealth of resources available online to get a more profound idea of t
 
 **What's next?**  
 - Learn about the [basic concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts) of Facepager.  
-- Look at similar tutorial showing how to prepare a [network analysis of related YouTube videos](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks).
+- Look at similar a tutorial showing how to prepare a [network analysis of related YouTube videos](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks).
