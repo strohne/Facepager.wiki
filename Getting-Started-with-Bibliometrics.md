@@ -1,5 +1,7 @@
 [*This file is currently work in progress*]
 
+Facepager provides a number of presets that allow you to quickly start with the statistical analysis of scholarly publications, better known as **Bibliometrics**. In this exemplary Getting Started, we teach you the first steps on the basis of OpenAlex.
+
 [OpenAlex](https://openalex.org/about) is a free and open online repository of the world's research system maintained by the nonprofit [OurResearch](https://ourresearch.org/). It includes scholarly works, authors, sources, concepts, institutions, publishers, funders, their interconnections, and all kinds of metadata about each. The project aims to create an universal collection and index of scholarship. Notably, due to its open-source nature, OpenAlex requires no user nor institutional authentication. Look at [OpenAlex' own video introduction](https://www.youtube.com/watch?v=F-HtIJDDW4Q&ab_channel=OurResearch) if you are interested in working with their web interface.
 
 Each user is allowed a maximum of 100,000 API calls per day and 10 API calls per second. Should you need a higher limit, you can always register for [OpenAlex Premium](https://openalex.org/pricing) which also comes with the benefit of hassel-free access to their online support team. 
@@ -22,6 +24,7 @@ This short section will guide you through the beginner-friendly process of fetch
 5. **Export data:** Expand all nodes and select the ones you want to export. Hit [*Export Data*](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV-file. Notice the options provided by the export dialogue. You can open CSV files with Excel or any statistics software you like.   
 # What's next?
 
-- That wasn't too complicated, was it? To give you some advanced ideas about how to combine OpenAlex and Facepager, we have prepared a total of six presets for you to try and mess around with. All their descriptions contain step-by-step instructions just as detailed as the one at hand. Simply, open the *Presets* tab in Facepager and get going.
+- That wasn't too complicated, was it? To give you some advanced ideas about how to combine OpenAlex and Facepager, we have prepared a total of six presets for you to try and mess around with. All their descriptions contain step-by-step instructions just as detailed as the one at hand. Simply, open the *Presets* tab in Facepager, find the "Bibliometrics" category, and get going.
+- Under the "Bibliometrics" category you will also find presets for [Open Library](https://openlibrary.org/) and the [OpenCitations Index](https://opencitations.net/index).
 - If you want to dive deeper into the vast realm of computational methods more generally and German does not scare you off, make sure to check out Jünger and Gärtner's (2023) comprehensive introduction to [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2). It is open-access too!
 - Figured OpenAlex and Facepager is not the right combination for you? Do not hesitate to have a look into our diverse [Getting Started series](https://github.com/strohne/Facepager/wiki/Getting-Started). Learn, for example, [how to prepare a basic network analysis](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata) by using Facepager to retrieve data from Wikidata.
