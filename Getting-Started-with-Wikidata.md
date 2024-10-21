@@ -6,6 +6,8 @@ This tutorial introduces you to the steps necessary to construct a basic network
 
 Starting of, you will learn how to obtain all data needed using Facepager. After successfully exporting the data, in the second part of this tutorial, you will find a R script that will allow you to prepare a node and an edge list ready to be imported into Gephi. Finally, we provide a short overview how to visualise the network using Gephi.
 
+Always ensure to comply to [Wikidata's User-Agent policy](https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy) and be mindful of their [query limits](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual#Query_limits).
+
 To follow along, you will need to install the following software:   
 - [Facepager](https://github.com/strohne/Facepager/releases)  
 - [R](https://www.r-project.org/) and [RStudio Desktop](https://posit.co/download/rstudio-desktop/)  
@@ -13,7 +15,7 @@ To follow along, you will need to install the following software:
   
 Depending on your previous experience, it will take some time to familiarise yourself with these applications. However, getting to know them step-by-step will eventually enable you to create the kind of networks you are interested in. 
 
-At the heart of our inquiry lies [SPARQL](https://en.wikipedia.org/wiki/SPARQL), a semantic query language used to access and retrieve data stored in RDF (Resource Description Framework) databases such as Wikidata. Making an effort to learn the basics of its functionality or even dive deep into its syntax, will not only allow you to literally read any SPARQL triplet query but equip you with the skills necessary to transfer your knowledge to many useful applications. There are many free resources online to get going. If you plan on working with Wikidata more often in the future, you might want to have a look at [Wikidata's own introduction to SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial). Always ensure to comply to [Wikidata's User-Agent policy](https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy) and be mindful of [query limits](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual#Query_limits).
+At the heart of our inquiry lies [SPARQL](https://en.wikipedia.org/wiki/SPARQL), a semantic query language used to access and retrieve data stored in RDF (Resource Description Framework) databases such as Wikidata. If you want to learn more about SPARQL, check out our grounds-up introduction over at [Getting Started with Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph). Making an effort to learn the basics of its functionality or to dive deeper into its syntax, will not only allow you to literally read any SPARQL triplet query but equip you with the skills necessary to transfer your knowledge to many useful applications. If you plan on working with Wikidata more often in the future, you might want to have a look at [Wikidata's own introduction to SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial). 
 # Part 1: Facepager  
 
 A network consists of nodes and edges. The latter represent the relations between individual nodes. Always think about how you want your network to look in the end before collecting any data. Here, for example, nodes are supposed to display the names of writers, places, and literary movements all coloured distinctively. Let's start by extracting the data we are interested in from Wikidata and exporting it using Facepager:
@@ -21,7 +23,7 @@ A network consists of nodes and edges. The latter represent the relations betwee
 1. **Create a database:** Click *New Database* in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) of Facepager to create a blank database and save it into the directory of your choice.
 2. **Setup the Generic module:** From the *Presets* tab, again to be found in the Menu Bar, choose and apply the Wikidata preset "Writers Network". This will fill in the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) automatically. The present contains the URL of the [Wikidata Query Service](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service), dictates the output format, and, most notably, includes a SPARQL query. The query determines what information Facepager will fetch from Wikidata. Although it might look daunting at first, understanding its syntax (SPARQL) is necessary if you plan on customising the preset. Fortunately, Wikidata provides a great [introduction to SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) and its query service. Further, Wikidata's own [query builder](https://query.wikidata.org/querybuilder/?uselang=en) serves as a beginner-friendly starting point should you want to build your own basic query from scratch. Also, minding [Wikidata's access best practices](https://www.wikidata.org/wiki/Wikidata:Data_access#Access_best_practices), please, keep the preset headers. 
 
-![[images/wikidata/query_setup.png]]
+[[images/wikidata/query_setup.png]]
 
 3. **Add nodes:** Now you are ready to add one or more literary movements as a node. You can do so by selecting *Add Nodes* in the Menu Bar. You can find the identifier of a literary movement by [searching](https://www.wikidata.org/wiki/Special:Search "Special:Search") for it on Wikidata. Simply copy the Q-number of the result into the open dialogue box in Facepager.
 
@@ -108,4 +110,5 @@ There is a wealth of resources available online to get a more profound idea of t
 
 **What's next?**  
 - Learn about the [basic concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts) of Facepager.  
-- Look at similar a tutorial showing how to prepare a [network analysis of related YouTube videos](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks).
+- In Facepager itself you will find further presets that allow you to call up various freely accessible Knowledge Graph databases using SPARQL. Simply, check out our Preset category "Knowledge Graph". 
+- Look at similar a tutorial showing how to prepare a [network analysis of related YouTube videos](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks) oder lerne mithilfe des [Getting Started with Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph) wie du SPARQL nutzen kannst um weitere graph databases mit Facepager abzurufen.
