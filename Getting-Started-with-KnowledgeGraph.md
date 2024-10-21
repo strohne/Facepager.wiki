@@ -23,7 +23,7 @@ The User-Policy and guidelines of the Culture Knowledge Graph are being worked o
 # Part 1: Understanding SPARQL
 
 You have already learned how to pronounce SPARQL. Great! Yet, simply looking at a SPARQL query can be daunting. The whole structure and vocabulary, everything seems cryptic at first, not to mention the headache of writing a query from the ground up. No surprise, the syntax behind how data is stored was meant to to provide data with meaning in a machine-readable form. While SPARQL allows us to query all kinds of databases, it still follows a syntax that was tailored to machines not humans. In the following sections, we will break down the logic behind SPARQL step-by-step so you will eventually be able to read its syntax just as easily as you read this way too long introduction.
-##### Getting the hang of RDF Triples and SPARQL
+### Getting the hang of RDF Triples and SPARQL
 
 What then are RDF Triples, did you not want to teach me about SPARQL, you ask. Well, yes, but to do so, let's first take one step back: Imagine you had an appointment with the authorities but not only is every door labelled in a different language which makes it hard for you to find the correct room, you also have to speak different languages when applying for a passport versus registering a new place of residence. That would not be particularly efficient, would it? The same applies to huge databases where lots of different information are stored. To prevent users from having to learn a new language every time they wanted to retrieve or store data a common standard for communicating with database was needed.
 Now, the *Resource Description Framework*, or [RDF](https://www.w3.org/RDF/) for short, is just that: a standard model for data interchange on the web. It has a simple syntax that is based on triples consisting of a subject, a predicate, and an object (e.g. "Susan has age 42"). Several such triples can be formalised as networks or knowledge graphs.
@@ -37,10 +37,10 @@ Susan has age 42 .
 
 The RDF was developed to bring various different data models down to the lowest common denominator, and yet it does not define the format in which data is stored. Formats range from JSON-LD, XML/RDF to text formats such as Turtle. Often several formats are available to choose from, as RDF makes them interchangeable.
 For a detailed introduction to RDF see, Jünger and Gärtner (2023) [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2) (Chapter 3.7).
-##### SPARQL Endpoints
+### SPARQL Endpoints
 
 Many free online databases let users execute queries via so-called SPARQL endpoints that are implemented in RDF databases. These endpoints act as an interface between the user and the underlying RDF data, enabling queries to be submitted over the web. Well-known SPARQL endpoints are provided by [DBpedia](https://dbpedia.org/sparql) or [Wikidata](https://query.wikidata.org/). The NFDI4Culture also provides a [public SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html#). You will get to use them soon!
-##### SPARQL Queries
+### SPARQL Queries
 
 Let's now turn to the heart of it all. Consider the following SPARQL query:
 
@@ -95,7 +95,7 @@ WHERE {
 
 Far better! Using SPARQL, we used the first triple to tell that our variable `?entity` (subject) is `a` (predicate) `foaf:Person`(object). that means an entity that is defined as a person through the *FOAF* (Friend of a Friend) namespace, which provides terms for describing people. Note, how we had to define the prefix first! Using `;` we then added another triple referring to the same subject `?entity`. This time, however, we got the predicate (`foaf:name`) from FOAF which points to the entity's name. Lastly, we store the resulting object in another variable (`?name`). As we only selected `?name`to be returned, that is all we see. Try to select `?person`as well and see what happens.
 Literally, the query can be read aloud as follows: `?entity`is a person (as defined by FOAF) and has the name `?name`. 
-##### Prefixes, Namespaces, and Vocabularies
+### Prefixes, Namespaces, and Vocabularies
 
 Now that you know the basic syntax, let's talk about prefixes, namespaces, and vocabularies. You already encountered a common namespace, namely *[Friends of a Friend](http://xmlns.com/foaf/0.1/#term_Person)*. A namespace defines the vocabulary used to clearly label the elements of a triple. Vocabularies contain defined expressions for certain categories such as names or birthdays and all kinds of other information. FOAF, for example, stores predicates such as names, addresses or acquaintances in a standardised manner. Other common vocabularies come from schema.org or DBPedia itself. Within a SPARQL query, we call this vocabularies by setting a Prefix. Prefixes are abbreviations of their namespaces' full URIs:
 
@@ -107,7 +107,7 @@ PREFIX dbp: <http://dbpedia.org/property/>
 ```
 
 A collection of related terms, for example that people have a name or a date of birth, or that a book has a title and a publishing year is called an ontology. Ontologies are formalised with languages such as the [Web Ontology Language (OWL)](https://www.w3.org/OWL/).
-##### The letters of Ferdinand Gregorovius
+### The letters of Ferdinand Gregorovius
 
 Now that you have learned about the fundamental basics of SPARQL, you are ready to take a look at the query that allows us to experience Ferdinand Gregorovius' connections to his scientific peers in 19th century Europe. The information we are looking for are stored in the Culture Knowledge Graph provided by NFDI4Culture. You can run the following query yourself at the NFDI4Culture's dedicated [public SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html#).
 
@@ -152,7 +152,7 @@ BIND(REPLACE(STR(?gnd_url), ".*://.*/(.*?)", "$1") AS ?gnd_id)
 
 You might, at least, want to read through Part 2 of this Getting-Started to better understand the goal of this query.
 
-##### SPARQL and Facepager
+### SPARQL and Facepager
 
 Facepager supports querying graph databases using SPARQL via the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) at the moment. We are currently working on a dedicated SPARQL module that will allow users to build and test queries more practically without having to leave the software. However, there is one central peculiarity that always needs to be taken into account when issuing a SPARQL query using Facepager. Facepager marks seed node placeholders such as the object ID with arrow heads: `<Object ID>`. As you may have noticed, usually, the namespaces in SPARQL queries are also labelled with arrow heads. In order for Facepager to resolve a SPARQL query correctly, every arrow head must be escaped `\<LINK TO ONTOLOGY\>`, except of course the ones marking the `<Object ID>`. For an illustration, see the same SPARQL query as before, optimised for Facepager.
 
@@ -179,7 +179,7 @@ BIND(REPLACE(STR(?gnd_url), ".*://.*/(.*?)", "$1") AS ?gnd_id)
 }
 ```
 
-##### Closing remarks
+### Closing remarks
 
 Making an effort to learn the basics of SPARQL and its syntax will allow you to literally understand any graph database query and, more crucially, will let you write your own queries to fetch data from all kinds of public knowledge graphs. A great resources to learn more about SPARQL and some of its advanced syntax quirks is [Wikidata's introduction to SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial).
 # Part 2: Get GND IDs of Ferdinand Gregorovius' addressees by years
