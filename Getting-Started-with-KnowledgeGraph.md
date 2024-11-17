@@ -44,7 +44,7 @@ n4c:E5378 schema:dataFeedElement/schema:item ?letter .
 		# ..its creation date..
 		cto:creationDate ?date ;
 		# ..and the URLs pointing to the GND entry of all persons mentioned within.
-		cto:gnd ?gnd_url .
+		cto:relatedPerson ?gnd_url .
 
 # Only return letters written in 1851. 
 # In the Facepager version of this query "1851" will be replaced
@@ -81,7 +81,7 @@ n4c:E5378 schema:dataFeedElement/schema:item ?letter .
 
 ?letter rdfs:label ?letterLabel ;
 		cto:creationDate ?date ;
-		cto:gnd ?gnd_url .
+		cto:relatedPerson ?gnd_url .
 
 # Note how the year 1951 was replaced by the standard placeholder <Object ID>.
 # It will be later replaced again by the seed nodes definied in Facepager 
