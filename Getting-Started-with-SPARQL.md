@@ -94,7 +94,7 @@ A collection of related terms, for example that people have a name or a date of 
 
 ### Adjusting SPARQL to Facepager
 
-Facepager supports querying graph databases using SPARQL via the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) at the moment. We are currently working on a dedicated SPARQL module that will allow users to build and test queries more practically without having to leave the software. However, there is one central peculiarity that always needs to be taken into account when issuing a SPARQL query using Facepager. Facepager marks seed node placeholders such as the object ID with arrow heads: `<Object ID>`. As you may have noticed, usually, the namespaces in SPARQL queries are also embraced by arrow heads. In order for Facepager to resolve a SPARQL query correctly, every arrow head must be escaped `\<LINK TO ONTOLOGY\>`, except of course the ones marking the `<Object ID>` (or any other intentional placeholders for that matter). For an illustration, see the same SPARQL query as before, optimised for Facepager.
+Facepager supports querying graph databases using SPARQL via the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) and a dedicated SPARQL module that allows users to build and test queries in a more streamlined and practically manner. However, there is one central peculiarity that always needs to be taken into account when issuing a SPARQL query using Facepager. Facepager marks seed node placeholders such as the object ID with arrow heads: `<Object ID>`. As you may have noticed, usually, the namespaces in SPARQL queries are also embraced by arrow heads. In order for Facepager to resolve a SPARQL query correctly, every arrow head must be escaped `\<LINK TO ONTOLOGY\>`, except of course the ones marking the `<Object ID>` (or any other intentional placeholders for that matter). For an illustration, see the same SPARQL query as before, optimised for Facepager.
 
 ``` SPARQL
 PREFIX foaf: \<http://xmlns.com/foaf/0.1/\> 
@@ -113,7 +113,9 @@ Now the query will work in Facepager too. Further, creating a seed node `name` w
 
 ### Finding your way around Facepager's SPARQL module
 
-[description of SPARQL module once implemented]
+*description of SPARQL module wip* 
+
+![[images/sparql/sparql_module_overview.png]]
 
 # What's next?
 
