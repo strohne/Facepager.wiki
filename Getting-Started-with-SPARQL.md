@@ -69,7 +69,7 @@ SELECT ?name
 WHERE { 
 
 ?entity a foaf:Person ;
-        foaf:name ?name . 
+            foaf:name ?name . 
 
 } LIMIT 10
 ```
@@ -105,7 +105,7 @@ SELECT ?name
 WHERE { 
 
 ?entity a foaf:Person ;
-        foaf:<Object ID> ?name . 
+            foaf:<Object ID> ?name . 
 
 } LIMIT 10
 
