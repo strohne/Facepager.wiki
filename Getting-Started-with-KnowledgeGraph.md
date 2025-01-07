@@ -1,3 +1,5 @@
+*Reading time: 15 minutes*
+
 [*This file is currently work in progress*]
 
 This Getting Started demonstrates how to fetch data from the Culture Knowledge Graph, how to collect meta-data from the German National Library, and how to combine and visualise the data in a basic network graph. 
@@ -41,10 +43,10 @@ n4c:E5378 schema:dataFeedElement/schema:item ?letter .
 
 # For each letter retrieve its label..
 ?letter rdfs:label ?letterLabel ;
-		# ..its creation date..
-		cto:creationDate ?date ;
-		# ..and the URLs pointing to the GND entry of all persons mentioned within.
-		cto:relatedPerson ?gnd_url .
+        # ..its creation date..
+        cto:creationDate ?date ;
+        # ..and the URLs pointing to the GND entry of all persons mentioned within.
+        cto:relatedPerson ?gnd_url .
 
 # Only return letters written in 1851. 
 # In the Facepager version of this query "1851" will be replaced
@@ -80,8 +82,8 @@ WHERE {
 n4c:E5378 schema:dataFeedElement/schema:item ?letter .
 
 ?letter rdfs:label ?letterLabel ;
-		cto:creationDate ?date ;
-		cto:relatedPerson ?gnd_url .
+        cto:creationDate ?date ;
+        cto:relatedPerson ?gnd_url .
 
 # Note how the year 1951 was replaced by the standard placeholder <Object ID>.
 # It will be later replaced again by the seed nodes definied in Facepager 
