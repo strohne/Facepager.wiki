@@ -1,3 +1,5 @@
+*Reading time: XX minutes*
+
 [*This file is currently work in progress*]
 
 This Getting Started contains a universally transferable, beginner-friendly introduction to [SPARQL](https://en.wikipedia.org/wiki/SPARQL) (pronounced "sparkle"), a semantic query language used to access and retrieve data stored in graph-like RDF (Resource Description Framework) databases such as the [Culture Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph). Making an effort to learn the basics of SPARQL and its syntax will allow you to literally understand any [graph database](https://en.wikipedia.org/wiki/Graph_database) query and, more crucially, will let you write your own queries to fetch data from all kinds of public knowledge graphs. 
@@ -40,7 +42,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 SELECT ?sub ?pred ?obj 
 WHERE {
-  ?sub ?pred ?obj .
+    ?sub ?pred ?obj .
 } LIMIT 10
 ```
 
@@ -67,7 +69,7 @@ SELECT ?name
 WHERE { 
 
 ?entity a foaf:Person ;
-		  foaf:name ?name . 
+        foaf:name ?name . 
 
 } LIMIT 10
 ```
@@ -103,7 +105,7 @@ SELECT ?name
 WHERE { 
 
 ?entity a foaf:Person ;
-		  foaf:<Object ID> ?name . 
+        foaf:<Object ID> ?name . 
 
 } LIMIT 10
 
@@ -115,7 +117,7 @@ Now the query will work in Facepager too. Further, creating a seed node `name` w
 
 *description of SPARQL module wip* 
 
-![[images/sparql/sparql_module_overview.png]]
+[[images/sparql/sparql_module_overview.png]]
 
 # What's next?
 
