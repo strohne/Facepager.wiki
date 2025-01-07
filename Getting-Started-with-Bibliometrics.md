@@ -1,4 +1,4 @@
-[*This file is currently work in progress*]
+*Reading time: 5 minutes*
 
 Facepager provides a number of presets that allow you to quickly start with the statistical analysis of scholarly publications, better known as **Bibliometrics**. In this exemplary Getting Started, we teach you the first steps on the basis of OpenAlex.
 
