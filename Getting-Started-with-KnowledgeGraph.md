@@ -1,7 +1,5 @@
 *Reading time: 15 minutes*
 
-[*This file is currently work in progress*]
-
 This Getting Started demonstrates how to fetch data from the Culture Knowledge Graph, how to collect meta-data from the German National Library, and how to combine and visualise the data in a basic network graph. 
 
 [[images/nfdi4culture/gregorovius/addressees_network.png]]
@@ -99,15 +97,11 @@ BIND(REPLACE(STR(?gnd_url), ".*://.*/(.*?)", "$1") AS ?gnd_id)
 Let's now (finally) turn to Facepager. We begin by fetching detailed information about the letters of Ferdinand Gregorovius from a specific year(s) stored in the Culture Knowledge Graph. The benefit of using Facepager to issue the query instead of the online SPARQL endpoint will reveal itself once we want to complement our initial fetch with data from other databases. Let's dive in:
 
 1. **Create a database:** Click *New Database* in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) of Facepager to create a blank database. Save it in a directory of your choice.
-2. **Setup the Generic module:** From the *Presets* tab in the Menu Bar select and *Apply* the *Knowledge Graph* preset "NFDI4Culture: 1 Get GND IDs of Ferdinand Gregorovius's letter addressees". The [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh instantly. Notice that the base and resource paths are now set to call the [SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) of NFDI4Culture. Additionally, two *Headers* have been placed. *Accept* specifies the data format returned by our query. We want the results to be returned in JSON-format. *Content-Type* prepares the query by requesting an unencoded SPARQL query string. As we will query via POST directly, it is crucial to set the *Method* to *POST*. For a more detailed explanation of all adjustments, check the [SPARQL chapter from the Triply API documentation](https://docs.triply.cc/triply-api/#sparql). At the heart of our data collection lies the SPARQL query that we have developed in part 1 of this tutorial. When the presets gets applied, the prepared query loads directly into the *Payload* box. Again note, that is has been optimised for Facepager by escaping all common arrow heads. 
-
-[[images/nfdi4culture/gregorovius/1_querysetup_ckg.png]]
-
-2. ***wip alternative* Setup the SPARQL module:** A more streamlined alternative to setting up the generic module would be to utilise the SPARQL module. From the *Presets* tab select and *Apply* the *Knowledge Graph* preset "(SPARQL module) NFDI4Culture: 1 Get GND IDs of Ferdinand Gregorovius' letter addressees". The SPARQL module in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh instantly. Notice that the Endpoint URL now calls the [SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) of NFDI4Culture. At the heart of our data collection lies the SPARQL query that we have developed in part 1 of this tutorial. When the presets gets applied, the prepared query loads directly into the *Payload* box. Again note, that is has been optimised for Facepager by escaping all common arrow heads.
+2. **Setup the SPARQL module:** From the *Presets* tab select and *Apply* the *Knowledge Graph* preset "NFDI4Culture: 1 Get GND IDs of Ferdinand Gregorovius' letter addressees". The SPARQL module in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh instantly. Notice that the Endpoint URL now calls the [SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) of NFDI4Culture. At the heart of our data collection lies the SPARQL query that we have developed in part 1 of this tutorial. When the presets gets applied, the prepared query loads directly into the *Query* box. Remember, the SPARQL query has been optimised for Facepager by escaping all arrow heads except for our node placeholder.
 
 [[images/nfdi4culture/gregorovius/1_sparql_querysetup_ckg.png]]
 
-3. **Add nodes:** Before fetching data, you will need to provide one or more seed nodes which will fill in the placeholder mentioned above during the actual request. To do so, select *Add Nodes* in the Menu Bar. In the open dialogue box enter one or more years (e.g. 1851, 1853, etc.). If you have a closer look at the SPARQL query (see part 1), you will find that your seed nodes will fill in a placeholder (`<Object ID>`) within a filter restricting the results to the years specified. Include as many nodes (years) as are of interest to you.
+3. **Add nodes:** Before fetching data, you will need to provide one or more seed nodes which will fill in the placeholder mentioned above during the actual request. To do so, select *Add Nodes* in the Menu Bar. In the open dialogue box enter one or more years between 1851 and 1891. If you take a closer look at the SPARQL query (see part 1), you will find that your seed nodes will fill in a placeholder (`<Object ID>`) within a filter restricting the results to the years specified. Include as many nodes (years) as are of interest to you.
 
 [[images/nfdi4culture/gregorovius/1_add_nodes.png]]
 
@@ -117,7 +111,7 @@ Let's now (finally) turn to Facepager. We begin by fetching detailed information
 
 Because we are interested in the addressees of Ferdinand Gregorovius, what we want to be displayed is the date of any given letter from the specified year, the letter's label, and the names of all persons addressed or mentioned by Gregorovius. However, these names are glaringly missing. They simply are not contained within the data we fetched. Instead, what we do find are GND IDs of Gregorovius' relations. GND IDs refer to the "Gemeinsame Normdatei" (Integrated Authority File) ID. It is used primarily for the unique distinction of entities library catalogs and allows to manage and link bibliographic records in Germany. Fortunately for us, the German National Library provides Entity-Fact sheets which we can use to quickly translate the GND IDs stored in the Culture Knowledge Graph by applying a second preset. This is where Facepager's strong suit comes into play.  
 
-5. **Apply second preset:** To do so, from the *Presets* tab in the Menu Bar select and *Apply* the *Knowledge Graph* preset "2 Translate GND ID to a person's name". The [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh instantly. Now, the base and resource paths are set to call the [Entity Facts API](https://www.dnb.de/EN/Professionell/Metadatendienste/Datenbezug/Entity-Facts/entityFacts_node.html#doc250704bodyText8) of the German National Library (DNB). Further, a new placeholder is introduced as a parameter. The *key* parameter specifies what information will be returned. The preset at hand only asks for the *preferredName* associated with a GND ID. See this [overview](https://wiki.dnb.de/pages/viewpage.action?pageId=134055670) to get an idea of the data provided by the Entity Facts API. Please, mind the German National Library's [Terms of Use](<a href="https://www.dnb.de/EN/Professionell/Metadatendienste/Datenbezug/geschaeftsmodell.html">https://www.dnb.de/EN/Professionell/Metadatendienste/Datenbezug/geschaeftsmodell.html</a>).
+5. **Apply second preset:** To do so, from the *Presets* tab in the Menu Bar select and *Apply* the *Knowledge Graph* preset "2 Translate GND ID to a person's name". The [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh instantly. Now, the base and resource paths are set to call the [Entity Facts API](https://www.dnb.de/EN/Professionell/Metadatendienste/Datenbezug/Entity-Facts/entityFacts_node.html#doc250704bodyText8) of the German National Library (DNB). Further, a new placeholder is introduced as a parameter. The *key* parameter specifies what information will be returned. The preset at hand only asks for the *preferredName* associated with a GND ID. See this [overview](https://wiki.dnb.de/pages/viewpage.action?pageId=134055670) to get an idea of the data provided by the Entity Facts API. Please, mind the German National Library's [Terms of Use](https://www.dnb.de/EN/Professionell/Metadatendienste/Datenbezug/geschaeftsmodell.html).
 
 [[images/nfdi4culture/gregorovius/2_querysetup_dnb.png]]
 
@@ -125,7 +119,7 @@ Because we are interested in the addressees of Ferdinand Gregorovius, what we wa
 
 [[images/nfdi4culture/gregorovius/2_add_nodes_dnb.png]]
 
-7. **Fetch data (again):** Therefore, simply select all child nodes instead and *Fetch Data* again. Facepager will fetch data based on your setup once more. Once finished, you can inspect the data by expanding your child node or clicking *Expand nodes* in the Menu Bar. For more detail, select one of the new child nodes and review the raw data displayed in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right. Again, the information here can be overwhelming. For now, we are only interested in the preferred name of a person. The preset has already adjusted the [Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup) accordingly. You have now successfully translated the GND IDs into more meaningful names. Our dataset is complete.
+7. **Fetch data (again):** Therefore, simply set the *Node level* to 2 in the [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings) and check *Select all nodes*. Then *Fetch Data* again. Facepager will retrieve data based on your setup once more. Once finished, you can inspect the data by expanding your child node or clicking *Expand nodes* in the Menu Bar. For more detail, select one of the new child nodes and review the raw data displayed in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right. Again, the information here can be overwhelming. For now, we are only interested in the preferred name of a person. The preset has already adjusted the [Column Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup) accordingly. You have now successfully translated the GND IDs into more meaningful names. Our dataset is complete.
 8. **Export data:** Expand all nodes and select the ones you want to export. Hit [*Export Data*](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV-file. Notice the options provided by the export dialogue. You can open CSV files with Excel or any statistics software you like.   
 
 If you want to prepare and clean the data to eventually visualise them in a network graph, continue to follow the last two sections of this Getting-Started.
@@ -135,7 +129,7 @@ If you wish to continue by visualising the data you just collected, the next ste
   
 1. Begin by creating a new RStudio project.  
 2. Move the CSV file (ckg_gregorovius.csv) into the project directory.   
-3. Create a new R script, paste the following code, then run the script to produce two new CSV files containing nodes and edges. They will be saved in your project directory. Make sure to set the working directory to the source file location via the *Session* tab in the menu bar.
+3. Create a new R script, paste the following code, then run the script to produce two new CSV files containing nodes and edges. Both will be saved in your project directory. Once again, make sure to set up an RStudio project beforehand to ensure everything works properly.
   
 ``` r
 # load packages and data
@@ -144,28 +138,27 @@ library(tidyverse)
 data <- read_csv2("ckg_gregorovius.csv")
 
 # prepare data
-# - convert parent_id from string to numeric to enable left_join (as.numeric)
-data$parent_id <- as.numeric(data$parent_id)
-
 # - filter out irrelevant rows  (filter)
+# - convert parent_id from string to numeric to enable left_join (as.numeric)
 # - merge rows where id and parent_id match across rows (left_join)
 # - combine values, rename & select relevant columns (mutate & select)
-# - remove redundant rows by dropping NAs (drop_na) 
+# - remove redundant rows by dropping NAs (drop_na)
 data <- data %>%
   filter(object_type == "data") %>%
+  mutate(parent_id = as.numeric(parent_id)) %>%
   left_join(data, by = c("id" = "parent_id"), suffix = c("", ".y")) %>%
   mutate(
     year = year(date.value),
     addressee = coalesce(preferredName, preferredName.y)
-    ) %>%
+  ) %>%
   select(
     id,
     parent_id,
-    gnd=object_id,
+    gnd = object_id,
     year,
     addressee,
-    letter=letterLabel.value
-    ) %>% 
+    letter = letterLabel.value
+  ) %>%
   drop_na()
 
 # edges
@@ -173,9 +166,9 @@ data <- data %>%
 # - select and rename columns  (select)
 # - remove duplicates  (distinct)
 edges <- data %>%
-  left_join(data,by="letter") %>% 
-  filter(gnd.x != gnd.y) %>% 
-  select(source=gnd.x,target=gnd.y) %>%
+  left_join(data, by = "letter") %>%
+  filter(gnd.x != gnd.y) %>%
+  select(source = gnd.x, target = gnd.y) %>%
   distinct() %>%
   na.omit()
 
@@ -183,12 +176,12 @@ edges <- data %>%
 # - select and rename columns (select)
 # - remove duplicates (distinct), omit if frequency is of relevance
 nodes <- data %>%
-  select(ID=gnd,Label=addressee, year) %>% 
+  select(ID = gnd, Label = addressee, year) %>%
   distinct()
 
 # save nodes and edges for Gephi
-write_csv2(edges,"gregorovius_edges.csv",na = "")
-write_csv2(nodes,"gregorovius_nodes.csv",na = "")
+write_csv2(edges, "gregorovius_edges.csv", na = "")
+write_csv2(nodes, "gregorovius_nodes.csv", na = "")
 ```
 # Part 4: Gephi
 
@@ -203,6 +196,6 @@ You are now ready to visualise the data in Gephi and get an intuitive idea of Fe
 There is a wealth of resources available online to get a more profound idea of the available features in Gephi. Start by looking up [tutorials on YouTube](https://www.youtube.com/playlist?list=PLk_jmmkw5S2BqnYBqF2VNPcszY93-ze49) about network visualisations as well as analyses and check out [briatte's Awesome Network Analysis resource list on GitHub](https://github.com/briatte/awesome-network-analysis). Or, if German does not scare you off, have a look at Jünger and Gärtner's (2023) open-access introduction to [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2) (Chapter 3 focusses on data formats, Chapter 10 on network analyses).
 # What's next?
 
-- If network graphs intrigue you, look into our [Getting Started with YouTube Networks](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks) or [Getting Started with Wikidata](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata#part-2-r-script) to gain more inspiration of the analyses possible with Facepager. 
-- In Facepager itself you will find further presets that allow you to call up various freely accessible graph databases using SPARQL. Simply, check out our Preset category "Knowledge Graph" to quickly get started.
+- If this workflow caught your interest, look into our [Getting Started with Wikidata](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata#part-2-r-script) guide for inspiration on the network analyses you can perform with Facepager. 
+- In Facepager you will find further presets that allow you to call up various freely accessible graph databases using SPARQL. Simply, check out our Preset category "Knowledge Graph" to quickly get started.
 - For an overview of what other data can be fetched using Facepager, browse through our diverse [Getting Started series](https://github.com/strohne/Facepager/wiki/Getting-Started). Learn, for example, [how to obtain detailed information about scholarly works](https://github.com/strohne/Facepager/wiki/Getting-Started-with-OpenAlex) stored in OpenAlex' free and open online repository of the world's research system.
