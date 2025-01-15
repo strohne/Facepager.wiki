@@ -110,4 +110,4 @@ There is a wealth of resources available online to get a more profound idea of t
 
 **What's next?**  
 - Learn about the [basic concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts) of Facepager.  
-- In Facepager itself you will find further presets that allow you to call up various freely accessible Knowledge Graph databases using SPARQL. Simply, check out our Preset category "Knowledge Graph". For further inspiration on how to tap into graph databases using SPARQL check out our [Getting Started with Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph).
+- In Facepager you will find further presets that allow you to call up various freely accessible Knowledge Graph databases using SPARQL. Simply, check out our Preset category "Knowledge Graph". For further inspiration on how to tap into graph databases check out our [Getting Started with Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph).
