@@ -37,7 +37,7 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 }
   ```
    
-   It includes the standard `<Object ID>` seed node placeholder and features detailed comments (marked by `#`) explaining each of its sections. Head to our [Getting Started with SPARQL](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL) to fully understand the syntax used. In short, the query first attempts to match any seed node with a Wikidata entity and checks if the entity represents a human. Based on the result, it either directly returns the entity's gender or verifies if the entity is a musical group. In the latter case, it retrieves all associated band members and returns their respective genders.
+   It includes the standard `<Object ID>` seed node placeholder and features detailed comments (marked by `#`) explaining each of its sections. Head to our [Getting Started with SPARQL](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL) to fully understand the syntax used. In short, the query first attempts to match any seed node with a Wikidata entity and checks if the entity represents a human. Based on the result, it either directly returns the entity's 'sex or gender' (P21) or verifies if the entity is a musical group. In the latter case, it retrieves all associated band members and returns their respective genders.
 
 [[images/wikidata/artists_gender/query_setup.png]]
 
@@ -49,9 +49,6 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 5. **Export data:** Expand all nodes and select the ones you want to export. Hit [*Export Data*](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV-file. Notice the options provided by the export dialogue. You can open CSV files with Excel or any statistics software you like.   
 # What's next?
 
-- If you want to turn your Facepager and Wikidata journey up a notch. Check our advanced [Getting-Started-with-Wikidata (writers network)](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata-(writers-network)) 
-
-- to give you some advanced ideas about how to combine OpenAlex and Facepager, we have prepared a total of six presets for you to try and mess around with. All their descriptions contain step-by-step instructions just as detailed as the one at hand. Simply, open the *Presets* tab in Facepager, find the "Bibliometrics" category, and get going.
-- Under the "Bibliometrics" category you will also find presets for [Open Library](https://openlibrary.org/) and the [OpenCitations Index](https://opencitations.net/index).
-- If you want to dive deeper into the vast realm of computational methods more generally and German does not scare you off, make sure to check out Jünger and Gärtner's (2023) comprehensive introduction to [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2). It is open-access too!
-- Figured OpenAlex and Facepager is not the right combination for you? Do not hesitate to have a look into our diverse [Getting Started series](https://github.com/strohne/Facepager/wiki/Getting-Started). Learn, for example, [how to prepare a basic network analysis](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata) by using Facepager to retrieve data from Wikidata.
+- If you want to take your Facepager and Wikidata journey to the next level. Check out our advanced [Getting-Started-with-Wikidata (writers network)](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata-(writers-network)) 
+- Should you be interested in exploring the broader field of computational methods and are comfortable with German, do not miss Jünger and Gärtner's (2023) extensive, open access introduction to [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2).
+- Or simply return to our [Getting Started landing page](https://github.com/strohne/Facepager/wiki/Getting-Started) and browse through all the content we have prepared for you. For example, find out about [how to systematically retrieve scholarly Bibliometrics from OpenAlex](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Bibliometrics) using Facepager.
