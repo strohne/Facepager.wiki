@@ -2,11 +2,11 @@
 
 This tutorial introduces you to the steps necessary to construct a basic network linking German writers of several literary movements through places relevant to their lives and work using freely available data from Wikidata. The emerging spatial cluster potentially tells us about mutual influences of writers and possibly even movements. Does the emergence of new literary movements, for example, coincide with geographical shifts mirroring the beginning of a new zeitgeist? Ideally, keeping this aim in mind will not only help you comprehend the following undertaking more easily but make you think of your own (advanced) questions. 
 
-[[images/wikidata/writers_network.png]]
+[[images/wikidata/writers_network/writers_network.png]]
 
 Starting of, you will learn how to obtain all data needed using Facepager. After successfully exporting the data, in the second part of this tutorial, you will find a R script that will allow you to prepare a node and an edge list ready to be imported into Gephi. Finally, we provide a short overview how to visualise the network using Gephi.
 
-Always ensure to comply to [Wikidata's User-Agent policy](https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy) and be mindful of their [query limits](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual#Query_limits).
+Always ensure that you comply with [Wikidata's User-Agent policy](https://foundation.wikimedia.org/wiki/Policy:User-Agent_policy) and be mindful of their [query limits](https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual#Query_limits).
 
 To follow along, you will need to install the following software:   
 - [Facepager](https://github.com/strohne/Facepager/releases)  
@@ -23,12 +23,12 @@ A network consists of nodes and edges. The latter represent the relations betwee
 1. **Create a database:** Click *New Database* in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) of Facepager to create a blank database and save it into the directory of your choice.
 2. **Setup the SPARQL module:** From the *Presets* tab, to be found in the Menu Bar, choose and *Apply* the Knowledge Graph preset "Wikidata: Writers Network". This will fill in the SPARQL module in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) automatically. The present contains the URL of the [Wikidata Query Service](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service) and, most notably, includes a SPARQL query. The query determines what information Facepager will fetch from Wikidata. Although it might look daunting at first, understanding its syntax is necessary if you plan on customising the preset. See, our [Getting Started with SPARQL](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL) for a brief introduction. Further, Wikidata provides a great [introduction to SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) and their own [query builder](https://query.wikidata.org/querybuilder/?uselang=en) serves as a beginner-friendly starting point should you want to build your own basic query from scratch. Additionally please, keep the preset headers in in recognition of [Wikidata's access best practices](https://www.wikidata.org/wiki/Wikidata:Data_access#Access_best_practices). 
 
-[[images/wikidata/sparql_query_setup.png]]
+[[images/wikidata/writers_network/sparql_query_setup.png]]
 
 3. **Add nodes:** Now you are ready to add one or more literary movements as a node. You can do so by selecting *Add Nodes* in the Menu Bar. You can find the identifier of a literary movement by [searching](https://www.wikidata.org/wiki/Special:Search "Special:Search") for it on Wikidata. Simply copy the Q-number of the result into the open dialogue box in Facepager.
 
-[[images/wikidata/q_number.png]]
-[[images/wikidata/add_nodes.png]]
+[[images/wikidata/writers_network/q_number.png]]
+[[images/wikidata/writers_network/add_nodes.png]]
 
 4. **Fetch data:** Fetch the data by selecting one or more seed nodes and hitting *Fetch Data* afterwards. You can inspect the data by expanding your node or clicking *Expand nodes* in the Menu Bar. For more detail, select a child node and review the raw data displayed in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right. On hitting *Fetch Data* Facepager will run the preset SPARQL query against Wikidata's database. If you take a close look, you will find that the query first collects all subjects which are part of the specified movement and which are occupied as writers and wrote in German. We then ask for all places relevant to the remaining subjects including their place of birth and death as well as where they were educated and employed.
 5. **Export data:** Expand the nodes and select all the nodes you want to export. Hit [*Export Data*](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV file. Notice the options provided by the export dialogue. You can open CSV files with Excel or any statistics software you like.   
@@ -104,7 +104,7 @@ If you made it this far, you should now be ready to start visualising the data i
 2. **Organise network:** Head back to the *Overview* tab to see your nodes distributed randomly. Choose the layout algorithm *Force Atlas 2* to start off your network visualisation. Don't forget to *Run* the selected simulation. In this layout, connected nodes are positioned closer to each other. Take some time to play around with the settings. You can pull nodes apart by using a higher scaling or avoid overlapping nodes by checking *Prevent Overlap*. Further exploration of the network might require you to calculate network measures in the *Statistics* section to the right or alter the colour or size of nodes in the *Appearance* section.
 3. **Export network graph:** Select the *Preview* tab to export your network graph either as SVG, PDF, or PNG. Here, you will also find some additional options to finalise the appearance of your graph.
 
-[[images/wikidata/gephi_layout.png]]
+[[images/wikidata/writers_network/gephi_layout.png]]
 
 There is a wealth of resources available online to get a more profound idea of the available features in Gephi. Start by looking up [tutorials on YouTube](https://www.youtube.com/playlist?list=PLk_jmmkw5S2BqnYBqF2VNPcszY93-ze49) about network visualisations as well as analyses and check out [briatte's Awesome Network Analysis resource list on GitHub](https://github.com/briatte/awesome-network-analysis). Or, if German does not scare you off, plunge straight into Jünger and Gärtner's (2023) thorough open-access introduction to [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2) (Chapter 3 focusses on data formats, Chapter 10 on network analyses).
 
