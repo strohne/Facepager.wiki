@@ -1,6 +1,4 @@
-*Reading time: XX minutes*
-
-[*This file is currently work in progress*]
+*Reading time: 9 minutes*
 
 This Getting Started contains a universally transferable, beginner-friendly introduction to [SPARQL](https://en.wikipedia.org/wiki/SPARQL) (pronounced "sparkle"), a semantic query language used to access and retrieve data stored in graph-like RDF (Resource Description Framework) databases such as the [Culture Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph). Making an effort to learn the basics of SPARQL and its syntax will allow you to literally understand any [graph database](https://en.wikipedia.org/wiki/Graph_database) query and, more crucially, will let you write your own queries to fetch data from all kinds of public knowledge graphs. 
 

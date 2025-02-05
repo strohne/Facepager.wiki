@@ -12,7 +12,7 @@ Before you start, please, make sure to install the latest release of [Facepager]
 The step-by-step guide below will briefly take you through the beginner-friendly process of fetching a solo artist's or band member's gender as stored in Wikidata. Naturally, you could search for the same information on Wikidata, however, Facepager allows you retrieve the information of several artists in one go, ready for exporting and further processing. Let's dive right in:
 
 1. **Create a database:** Click *New Database* in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) of Facepager to create a blank database. Save it in a directory of your choice.
-2. **Setup the Generic module:** From the *Presets* tab in the Menu Bar select and *Apply* the *Knowledge Graph* preset "Wikidata: gender of solo artist/band members". The [SPARQL module](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL#finding-your-way-around-facepagers-sparql-module) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh automatically. Notice that the base path is now set to call Wikidata's SPARQL endpoint. Further the following SPARQL query will be installed within the *Query box*.
+2. **Setup the SPARQL module:** From the *Presets* tab in the Menu Bar select and *Apply* the *Knowledge Graph* preset "Wikidata: gender of solo artist/band members". The [SPARQL module](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL#finding-your-way-around-facepagers-sparql-module) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh automatically. Notice that the base path is now set to call Wikidata's SPARQL endpoint. Further the following SPARQL query will be installed within the *Query box*.
 
 ```SPARQL
 SELECT distinct ?entityLabel ?genderLabel WHERE {
@@ -47,6 +47,7 @@ SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
 
 4. **Fetch data:** Select one or more seed nodes, then hit *Fetch Data* at the bottom of the Query Setup. Facepager will now fetch data based on your setup. Once finished, you can inspect the data by expanding your seed node or clicking *Expand nodes* in the Menu Bar. For more detail, select a child node and review the raw data displayed in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right. If you want to fetch other information about a musician or band such as, for example, their birth name, find the respective P number on Wikidata and adjust the *Query* accordingly.
 5. **Export data:** Expand all nodes and select the ones you want to export. Hit [*Export Data*](https://github.com/strohne/Facepager/wiki/Export-Data) to get a CSV-file. Notice the options provided by the export dialogue. You can open CSV files with Excel or any statistics software you like.   
+
 # What's next?
 
 - If you want to take your Facepager and Wikidata journey to the next level. Check out our advanced [Getting-Started-with-Wikidata (writers network)](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata-(writers-network)) 
