@@ -2,8 +2,8 @@
 
 Data collection often involves multiple steps. 
 For example, on platforms such as YouTube, you may first collect channel information, then the videos and finally the comments.
-Some APIs even follow a standard as [Hydra](https://www.hydra-cg.com/)) and explicitly implement multi-stage collection processes.
-In Hydra, collections contain URLs to be followed to get detail data. 
+Some APIs even follow standards such as [Hydra](https://www.hydra-cg.com/) and explicitly implement multi-stage collection processes.
+In Hydra, you first fetch collections that contain URLs, the you follow the URLs to get the detail data. 
 
 The pipeline feature of Facepager support multi-stage data collection by grouping together multiple presets that run one after another.
 
