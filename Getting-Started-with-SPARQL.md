@@ -1,4 +1,4 @@
-*Reading time: 9 minutes*
+*Reading time: 11 minutes*
 
 This Getting Started contains a universally transferable, beginner-friendly introduction to [SPARQL](https://en.wikipedia.org/wiki/SPARQL) (pronounced "sparkle"), a semantic query language used to access and retrieve data stored in graph-like RDF (Resource Description Framework) databases such as the [Culture Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph). Making an effort to learn the basics of SPARQL and its syntax will allow you to literally understand any [graph database](https://en.wikipedia.org/wiki/Graph_database) query and, more crucially, will let you write your own queries to fetch data from all kinds of public knowledge graphs. 
 
@@ -58,7 +58,7 @@ WHERE {
 } LIMIT 10
 ```
 
-That worked! But notice how the returned names do not seem to belong to humans but to all kinds of entities? That's because `?person`is a variable with no meaning. To fetch the names of actual persons, we have to incorporate a triple statement that tells the database that we are only looking for entries with the attribute person. Notice, how by using a `;` we separated multiple predicates that refer to the same subject:
+That worked! But notice how the returned names do not seem to belong to humans but to all kinds of entities? That's because `?person`is a variable with no meaning. To fetch the names of actual persons, we have to incorporate a triple statement that tells the database that we are only looking for entries with the attribute person. Notice, how by using `;` we can separate multiple predicates that refer to the same subject:
 
 ``` SPARQL
 PREFIX foaf: <http://xmlns.com/foaf/0.1/> 
@@ -94,7 +94,7 @@ A collection of related terms, for example that people have a name or a date of 
 
 ### Adjusting SPARQL to Facepager
 
-Facepager supports querying graph databases using SPARQL via the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) and a dedicated SPARQL module that allows users to build and test queries in a more streamlined and practically manner. However, there is one central peculiarity that always needs to be taken into account when issuing a SPARQL query using Facepager. Facepager marks seed node placeholders such as the object ID with arrow heads: `<Object ID>`. As you may have noticed, usually, the namespaces in SPARQL queries are also embraced by arrow heads. In order for Facepager to resolve a SPARQL query correctly, every arrow head must be escaped `\<LINK TO ONTOLOGY\>`, except of course the ones marking the `<Object ID>` (or any other intentional placeholders for that matter). For an illustration, see the same SPARQL query as before, optimised for Facepager.
+Facepager supports querying graph databases using SPARQL via the [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) and a dedicated SPARQL module that allows users to build and test queries in a more streamlined and practical manner. However, there is one central peculiarity that always needs to be taken into account when issuing a SPARQL query using Facepager. Facepager marks seed node placeholders such as the Object ID with arrow heads: `<Object ID>`. As you may have noticed, usually, the namespaces in SPARQL queries are also embraced by arrow heads. In order for Facepager to resolve a SPARQL query correctly, every arrow head must be escaped `\<LINK TO ONTOLOGY\>`, except of course the ones marking the `<Object ID>` (or any other intentional placeholders for that matter). For an illustration, see the same SPARQL query as before, optimised for Facepager.
 
 ``` SPARQL
 PREFIX foaf: \<http://xmlns.com/foaf/0.1/\> 
@@ -103,19 +103,52 @@ SELECT ?name
 WHERE { 
 
 ?entity a foaf:Person ;
-          foaf:<Object ID> ?name . 
+          foaf:name ?name . 
 
 } LIMIT 10
-
 ```
-
-Now the query will work in Facepager too. Further, creating a seed node `name` will replace the `<Object ID>` and restore our original query. However, you can also create other seed nodes, for example `surname`, `age`, `birthday`, and so on (check the whole FOAF vocabulary [here](http://xmlns.com/foaf/spec/)). Each will return different data. While a fairly simple example, it goes to show, how placeholders work in Facepager. Another use case could be to filter for other parameters. There are no limits to your creativity (apart from the availability of data ;) ). 
 
 ### Finding your way around Facepager's SPARQL module
 
-*description of SPARQL module wip* 
+Now that you know how to use SPARQL and how to adjust it for Facepager, let's explore the reason behind going through the hassle of querying from within Facepager. The main appeal stems from Facepager's powerful placeholder function. Consider the following already optimised SPARQL query.
+
+``` SPARQL
+PREFIX dbo: \<http://dbpedia.org/ontology/\>  
+PREFIX rdfs: \<http://www.w3.org/2000/01/rdf-schema#\>  
+
+SELECT ?entity ?birthDate  
+WHERE {  
+  ?entity rdfs:label "<Object ID>"@en ;
+          dbo:birthDate ?birthDate .  
+}
+```
+
+Calling on the *[DBpedia ontology (DBO)](https://www.dbpedia.org/resources/ontology/)* allows quick access to the most used information of any entry on DBpedia (such as `dbo:birthDate`) while the foundational [*RDF Schema (RDFS)*](https://www.w3.org/TR/rdf-schema/) provides a way to identify an entity based on its human-readable label (instead of an abstract ID) by using `rdfs:label`. What this allows us in combination with Facepager is to automate querying with the help of the application's standard placeholder `<Object ID>`. 
 
 [[images/sparql/sparql_module_overview.png]]
+
+Facepager successively replaces the `<Object ID>` with selected nodes upon fetching data. Follow the steps below to walk through a typical workflow.
+
+1. **Set up the query using Facepager's SPARQL module**. Start by specifying DBpedia's SPARQL Endpoint (https://dbpedia.org/sparql) in the designated *Endpoint* field. Then copy the query above into the *Query* field. Also make sure to set *Response* to *JSON* and to enter `results.bindings` as the *Key to extract*.
+
+[[images/sparql/sparqlmodulesetup.png]]
+
+2. **Create a list of seed nodes** containing the names of influential academics (e.g., Kimberlé Crenshaw, Judith Butler, etc.) or any natural person that interests you.
+
+[[images/sparql/seednodes.png]]
+
+3. **Select all seed nodes** and **fetch data**.
+
+[[images/sparql/selectallnodes.png]]
+
+4. **Find the birth dates for every node** in the *data view* and add the key to your column setup to have it shown in the *node view* as well.
+
+[[images/sparql/columnsetup.png]]
+
+[[images/sparql/finalnodeview.png]]
+
+Voilà! Instead of having to manually query for each person's birth date and noting it down in your own Excel file, Facepager allows you to automatically iterate through nodes and store query results however you choose.
+While this example is fairly simple, it demonstrates how placeholders work in Facepager in conjunction with SPARQL queries. And now that you're familiar with the basics, the only limit—apart from your own creativity—is the availability of data.
 
 # What's next?
 
