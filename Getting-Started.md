@@ -34,6 +34,7 @@ Follow the tutorials below to quickly learn how to fetch data from various socia
 ### Functions
 - [Using the Facebook API with a preset](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Presets)
 - [Assembling pipelines](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Pipelines)
+- [Utilise the Facepager's triple parsing feature](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Tripleparsing)
  
 Instructions across the examples may look similar. Notice, however, that you are working with different APIs and Websites.
 If you want to download files or work with other APIs see the sections about the [Files Module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files) and the [Generic Module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic). 
