@@ -1,4 +1,4 @@
-*Reading time: 5 minutes*
+*Reading time: 3 minutes*
 
 In this Getting Started you will learn how to utilise the new RDF triple parsing feature in Facepager. As a showcase we will collect turtle triples from the [Getty Thesaurus of Geographic Names Online (TGN)](https://www.getty.edu/research/tools/vocabularies/tgn/).
 
@@ -12,7 +12,7 @@ The triple parsing feature was introduced in [Facepager version 4.6.0](https://g
 In this brief example, we will fetch all information the TGN holds about the city of Milan. Naturally, you can (and must) look for this information using the TGN's web interface. As usual, however, Facepager's central placeholder-feature allows you to conveniently fetch data for several places at once and export them as you deem fit. Let's start:
 
 1. **Create a database:** Click *New Database* in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar) of Facepager to create a blank database. Save it in a directory of your choice.
-2. **Setup the Generic module:** From the *Presets* tab in the Menu Bar select and *Apply* the *Tripleparsing* preset "TGN: Fetch triples of geographical names". The [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh automatically. Notice that the base path is now set to call the TGN's vocabulary and a seed node placeholder has been installed. At this point no further parameters are required.
+2. **Setup the Generic module:** From the *Presets* tab in the Menu Bar select and *Apply* the *Tripleparsing* preset "TGN: Fetch triples of geographical names". The [Generic module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) will refresh automatically. Notice that the base path is now set to call the TGN's vocabulary and a seed node placeholder has been installed. At this point no further parameters are required. Importantly, however, depending on what triple format you want to fetch, ensure to select the respective format in the *Response* drop-down menu. As we are fetching turtle triples (note the *Ressource path* ends in ".ttl"), the *ttl*-format is preselected.
 
 [[images/getty/query_setup.png]]
 
