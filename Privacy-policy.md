@@ -26,10 +26,7 @@ For API credentials stored within the application, users can delete their access
 
 Facepager does not store any personal data on its own servers. The user ID stored in the user list is fully anonymized, no personal data can be derived from this data. That means, by definition, this is no personal data falling under data deletion requests. If you have any questions regarding data deletion or need assistance, you can contact us at: 
 
-Jun. Prof. Dr. Jakob Jünger 
-Institut für Kommunikationswissenschaft 
-Bispinghof 9-14 
-48143 Münster 
+Jun. Prof. Dr. Jakob Jünger, Institute of Communication Science, Bispinghof 9-14, 48143 Münster, Germany, 
 [jakob.juenger@uni-muenster.de](mailto:jakob.juenger@uni-muenster.de)
 
 
