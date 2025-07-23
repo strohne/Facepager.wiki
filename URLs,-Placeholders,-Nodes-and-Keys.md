@@ -104,10 +104,46 @@ This works the same way for other fields, e.g. `comments.data.*.created_time`.
 
 Remember, that only columns defined in the Column Setup are exported by Facepager. So keys relate to columns in the resulting Excel sheet, while values are the row-values in a single column.
 
-## Files
-A special kind of placeholders is used for working with file contents: `<Object ID|file>`. By using the pipe operator | in conjunction with the file modifier the value of the placeholder is interpreted as a file name. You can use other keys instead of `Object ID`. The placeholder is then replaced by the contents of the file. The filename is relative to the folder specified in the input field below the payload field (only visible in the Generic and Files Modules, set method to POST).
+Values in double quotes are handled as literal values. This may be useful to assemble complex payloads without saving them into a preset (e.g. `"rules.json"`, see the examples below). 
 
-To upload the file you insert the placeholder into the payload field. If you need to upload files with base64-encoding feed the contents to the base64-modifier using another pipe: `<Object ID|file|base64>`.
+## Modifiers
+
+In placeholders and for the column setup, using keys, you extract specific values from the detail data of a node.
+Sometimes those values need some kind of post proecessing. For example, you can extract a part of the value using regular expressions.
+In Facepager, post-processing steps are added  after the key as modifiers with the pipe symbol `|`. 
+Multiple modifiers can be chained by using a pipe `|`.
+
+Mosts modifiers consist of a name followed by a colon and options after the colon.
+Some modifiers don't have options and the colon is omitted, see below. 
+
+You can escape special characters such as the pipe with a backslash.
+
+
+|modifier| options                                                                                                                                                                                                                                                                                                                                                               |examples|
+|---|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---|
+|css| Add css selectors to extract elements from HTML or XML                                                                                                                                                                                                                                                                                                                |`css:a` <br> `css:div.article` |
+|xpath| Add xpath selectors to extract elements from HTML or XML.                                                                                                                                                                                                                                                                                                             |`xpath://a/@href` <br> `xpath://a/text()` <br> `css:div.article\|xpath:string()` |
+|re| Use regular expressions to find and extract text. The first matching group (first parentheses) is returned. Special characters are escaped by a backslash.                                                                                                                                                                                                            |`re:[0-9]+` <br> `re:hashtag/(\\w+)` |
+|js| Parse Javascript and get the content of variables or objects by their name. This is helpful if your HTML contains script tags.                                                                                                                                                                                                                                        |`js:captions` <br> `xpath://script/text()\|js:display_comments` |
+|json| Parse JSON and get components by key. This is helpful if your HTML contains JSON inside of tags or JavaScript. Without a key after the colon, the value is converted to a json string. This is useful for reading text files and escaping the content so that it can be used in the payload.                                                                          |`json:messagetext` <br> `xpath://script/text()\|js:commentslist\|json:comment` |
+|not| Return false if any of the values contains the given value, otherwise true. This is helpful for stopping pagination if specific data is not present                                                                                                                                                                                                                   |`not:hasNextPage` <br> `summary\|not:hasNextPage` |
+|is| Return true if any of the values contains the given value, otherwise false. This is helpful for stopping pagination if specific data is present                                                                                                                                                                                                                       |`is:lastPage` <br> `summary\|is:lastPage` |
+|utc| Convert a Unix timestamp to a formatted UTC date. *Note: before Facepager 4.5 this modifier was called timestamp.*                                                                                                                                                                                                                                                    |`utc` |
+|timestamp| Convert a formatted ISO date (e.g. 2021-10-01 13:10:00) to a Unix timestamp. *Note: before Facepager 4.5 the utc modifier was called timestamp.*                                                                                                                                                                                                                      |`timestamp` |
+|timestamp| Convert a formatted date to a Unix timestamp. Provide the format after the colon, you will find the syntax in the reference of strptime, see https://docs.python.org/3/library/datetime.html. *Note: before Facepager 4.5 the utc modifier was called timestamp.*                                                                                                     |`timestamp:%Y-%m-%d %H:%M:%S` |
+|shortdate| Convert shortdates (e.g. on Twitter) to a formatted UTC date. The parsed pattern is `%a %b %d %H:%M:%S %z %Y`                                                                                                                                                                                                                                                         |`shortdate`|
+|encode| Change encoding of the text.                                                                                                                                                                                                                                                                                                                                          |`encode:utf-8` <br> `css:div.article\|encode:utf-8` |
+|base64| Base64 encode the value. This is helpful for uploading base64 encoded data                                                                                                                                                                                                                                                                                            |`base64` |
+|length| Get the number of values.                                                                                                                                                                                                                                                                                                                                             |`length` <br> `css:div.article\|length` |
+|file| The previous value is interpreted as filename and loaded from your upload folder.  By default, files are loaded in binary mode. Set the txt option to load the content in text mode. For fixed file names you can use a literatal value instead of a key (e.g. `<"rules.json":txt>`). You can add filenames from a folder with the `Add Nodes` -> `Add files` button. |`Object ID\|file` <br> `filename\|file` |
+
+
+## Files
+A special kind of placeholders is used for working with file contents: `<Object ID|file>`. By using the pipe operator | in conjunction with the file modifier the value of the placeholder is interpreted as a file name. You can use other keys instead of `Object ID`. The placeholder is then replaced by the contents of the file. The filename is relative to the folder specified in the input field below the payload field (only visible in the Generic and Files Modules, set method to POST). 
+
+You can refer to fixed filenames (instead of keys to extract data) by quoting. For example, the placeholder `<"rules.json"|file:txt>` can be used to insert the content of a text file named "rules.json" into the payload field. The file must be placed in the upload folder as specified in the respective input field of the settings.
+
+To upload a file, you insert the placeholder into the payload field. If you need to upload files with base64-encoding feed the contents to the base64-modifier using another pipe: `<Object ID|file|base64>`.
 
 See the presets coming with Facepager for an example or read the [Getting Started with Google Cloud Platform](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Google-Cloud-Platform).
 
