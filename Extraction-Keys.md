@@ -102,20 +102,3 @@ You can escape special characters such as the pipe with a backslash.
 | file      | The previous value is interpreted as filename and loaded from your upload folder.  By default, files are loaded in binary mode. Set the txt option to load the content in text mode. For fixed file names you can use a literatal value in double quotes instead of a key. You can add filenames from a folder with the `Add Nodes` -> `Add files` button. | `Object ID\|file` <br> `filename\|file` <br>  `"rules.json"|file:txt`                                    |
 
 
-## Files
-A special kind of placeholders is used for working with file contents: `<Object ID|file>`. 
-By using the pipe operator | in conjunction with the file modifier the value of the placeholder is interpreted as a file name. 
-You can use other keys instead of `Object ID`. The placeholder is then replaced by the contents of the file. 
-The filename is relative to the folder specified in the input field below the payload field 
-(only visible in the Generic and Files Modules, set method to POST). 
-
-You can refer to fixed filenames (instead of keys to extract data) by quoting. 
-For example, the placeholder `<"rules.json"|file:txt>` can be used to insert the content 
-of a text file named "rules.json" into the payload field. 
-The file must be placed in the upload folder as specified in the respective input field of the settings.
-
-To upload a file, you insert the placeholder into the payload field.
-If you need to upload files with base64-encoding feed the contents to the base64-modifier using another pipe: `<Object ID|file|base64>`.
-
-See the presets coming with Facepager for an example or read the [Getting Started with Google Cloud Platform](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Google-Cloud-Platform).
-

@@ -1,14 +1,14 @@
 Facepager helps you to extract data from the web – by interacting with
 [APIs](https://github.com/strohne/Facepager/wiki/APIs), 
 [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping) 
-or downloading (and uploading) media [files](https://github.com/strohne/Facepager/wiki/Query-Setup.-Files). 
+or downloading and [uploading files](https://github.com/strohne/Facepager/wiki/Files). 
 In all three cases, URLs are used to access the data. 
 
 The underlying principle for data extraction in Facepager, detailed below, is as follows:
 - A resource on the web containing the data is addressed by an [URL](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders#urls). Facepager assists in assembling the URL. 
 - Parts of the URL can be replaced with [placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders#placeholders). This simplifies assembling URLs for a large number of resources.
 - The placeholders are filled in Facepager with data from the query setup and the [nodes](https://github.com/strohne/Facepager/wiki/Nodes) using [extraction keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).
-- For uploading files – instead of extracting data –, a special kind of placeholder is used to access the content of a [file](https://github.com/strohne/Facepager/wiki/Extraction-Keys#files).   
+- For uploading files – instead of extracting data –, a special kind of placeholder is used to access the content of a [file](https://github.com/strohne/Facepager/wiki/Files).   
 
 
 ## URLs 

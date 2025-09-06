@@ -1,6 +1,6 @@
-*Note: This page is under construction. Please excuse errors.*
+**CrowdTangle ceased to exist**
 
-CrowdTangle is a service from Facebook to analyze public social media data from Facebook and Instagram. For data collection, the service provides the CrowdTangle API, which can be accessed via the Generic Module in Facepager. The kind of data provided by CrowdTangle includes:
+CrowdTangle ~~is~~ was a service from Facebook to analyze public social media data from Facebook and Instagram. For data collection, the service provides the CrowdTangle API, which can be accessed via the Generic Module in Facepager. The kind of data provided by CrowdTangle includes:
 -	the content of posts,
 -	metadata about the post itself, e.g. the author, the date or the type of post,
 -	interaction data, e.g. how many likes, comments, shares or views a post received.

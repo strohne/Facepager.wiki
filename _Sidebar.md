@@ -2,9 +2,10 @@
 - [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started)
 - [APIs](https://github.com/strohne/Facepager/wiki/APIs)
 - [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping)
+- [Files](https://github.com/strohne/Facepager/wiki/Files)
 
 # [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts)
-- [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
+- [The Main Window](https://github.com/strohne/Facepager/wiki/Layout)
 - [Nodes](https://github.com/strohne/Facepager/wiki/Nodes)
 - [URLs and Placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders)
 - [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys)
@@ -17,7 +18,6 @@
 - [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook)
 - [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube)
 - [Twitter](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming)
-- [CrowdTangle](https://github.com/strohne/Facepager/wiki/Query-Setup.-CrowdTangle)
 - [SPARQL](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL)
 - [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic)
 

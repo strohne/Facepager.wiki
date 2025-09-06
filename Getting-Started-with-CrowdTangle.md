@@ -1,3 +1,5 @@
+**CrowdTangle ceased to exist**
+
 This Getting Started provides an introduction for fetching data from CrowdTangle with Facepager. It describes, how to fetch posts from a list of pages of *German National Media*. Therefore, you have to go to CrowdTangle first and prepare the data you want to fetch. Afterwards you can collect the respective data with Facepager.  
 
 Note: Access to the CrowdTangle API is restricted. To collect data from CrowdTangle, you have to apply to [CrowdTangle](https://help.crowdtangle.com/en/articles/4302208-crowdtangle-for-academics-and-researchers) at first.
