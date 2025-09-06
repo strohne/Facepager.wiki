@@ -10,6 +10,6 @@
 
 **What is next?**
 - Learn about the [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts).
-- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get tweets by hashtag or a list of followers of a Twitter feed.
+- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines) by clicking the `Presets`button. Here you find examples about how to get tweets by hashtag or a list of followers of a Twitter feed.
 - Get familiar with the Twitter API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and the [documentation on Twitter](https://developer.twitter.com/en/docs).
 

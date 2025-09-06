@@ -11,8 +11,10 @@ The pipeline feature of Facepager support multi-stage data collection by groupin
 2.	**Add nodes**: Add a year as seed node by clicking `Add Nodes` in the Menu Bar, for example "1851". Select the node. 
 3.	**Setup query**: Open the presets and in the category "Knowledge Graph" click on the pipeline "Culture Knowledge Graph". 
     This is a pipeline, because it groups two presets together. 
-4.	**Fetch data**: To run multiple presets one after another, you start fetching data directly from the preset window. Click the "Run pipeline" button.
-5.	**Inspect data**: Expand your node or click `Expand nodes` in the Menu Bar to open all nodes. Select one of the new child nodes. The raw data is shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right.
+4.	**Fetch data**: To run multiple presets one after another, you start fetching data directly from the preset window. 
+    Click the "Run pipeline" button.
+5.	**Inspect data**: Expand your node or click `Expand nodes` in the Menu Bar to open all nodes. Select one of the new child nodes. 
+    The raw data is shown in the [Data View](https://github.com/strohne/Facepager/wiki/Layout#data-view) to the right.
     Note how the results are nested: your seed node on the first level, results from the first preset on the second level and 
     the data collected using the second preset on the last level.
  

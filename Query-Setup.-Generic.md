@@ -1,4 +1,4 @@
-While the other modules are tailor-made for specific [APIs](https://github.com/strohne/Facepager/wiki/APIs) (e.g. YouTube, Twitter), the Generic Module can be used to fetch data from other APIs *and* you can upload and download files as well as scrape HTML data. Within the Generic Module you can use [Presets](https://github.com/strohne/Facepager/wiki/Presets) (e.g. for subreddit posts or [Crowdtangle](https://github.com/strohne/Facepager/wiki/Query-Setup.-CrowdTangle)). The presets that ship with Facepager provide a starting point, you can edit and create presets yourself.
+While the other modules are tailor-made for specific [APIs](https://github.com/strohne/Facepager/wiki/APIs) (e.g. YouTube, Twitter), the Generic Module can be used to fetch data from other APIs *and* you can upload and download files as well as scrape HTML data. Within the Generic Module you can use [Presets](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines) (e.g. for subreddit posts or [Crowdtangle](https://github.com/strohne/Facepager/wiki/Query-Setup.-CrowdTangle)). The presets that ship with Facepager provide a starting point, you can edit and create presets yourself.
 
 ## Layout of the Generic Modul
 Requesting data on the web – whether for downloading  and uploading media files, web scraping or interacting with APIs – typically consist of four different parts:
@@ -14,7 +14,13 @@ The Generic Module allows you to assemble these different parts, send them to a 
 
 ## Building the URL
 
-The **base path** is used to define the URL of the requested data (e.g. the URL to an API or URL to a website). The **resource value** simply is appended to the base path. Splitting up the URL into these two fields is not necessary - in Facepager usually the fixed parts of an API or website URL are put into the base path field and the path components that vary from request to request are defined in the resource field. You can also use placeholders to refer to node data. For an overview see the help section about [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys).
+The **base path** is used to define the URL of the requested data (e.g. the URL to an API or URL to a website). 
+The **resource value** simply is appended to the base path. 
+Splitting up the URL into these two fields is not necessary - in Facepager usually the fixed parts
+of an API or website URL are put into the base path field and the path components that vary 
+from request to request are defined in the resource field. 
+You can also use placeholders to refer to node data. 
+For an overview see the help section about [URLs, Placeholders, Nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes) and [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).
 
  By using **parameters** you define the name-value pairs in the query string. For example, the query string of the URL https://gdata.youtube.com/feeds/api/videos?q=Facepager&alt=json&v=2 is `?q=Facepager&alt=json&v=2`. You don’t need to use the parameter fields, the full URL may be entered into the URL path field as well. The parameter field is just a convenient way to assemble query strings and to define custom placeholders. 
  

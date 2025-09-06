@@ -17,7 +17,7 @@ Once you compiled the data you want to fetch in CrowdTangle, you can switch to F
 
 [[/images/crowdtangle_list_id.png|CrowdTangle List ID]]
 
-3.	**Setup query**: To fetch the posts from your node(s), you can make all the necessary adaptions in Facepager’s [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup). For a quick start, you can also load a [preset](https://github.com/strohne/Facepager/wiki/Presets) with the predefined settings. Therefore, click on `Presets` in the menu bar. To get the posts from a list, load the CrowdTangle-Preset “3. Get posts from list” by clicking on `Apply`. Once the preset is applied, your settings should look like this:
+3.	**Setup query**: To fetch the posts from your node(s), you can make all the necessary adaptions in Facepager’s [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup). For a quick start, you can also load a [preset](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines) with the predefined settings. Therefore, click on `Presets` in the menu bar. To get the posts from a list, load the CrowdTangle-Preset “3. Get posts from list” by clicking on `Apply`. Once the preset is applied, your settings should look like this:
 
 [[/images/crowdtagle_posts_query_setup.PNG|Query Setup CrowdTangle]]<br><br> 
 Note: See the [documentation for this endpoint](https://github.com/CrowdTangle/API/wiki/Posts) for further details about possible parameters.
@@ -32,12 +32,12 @@ Note: See the [documentation for this endpoint](https://github.com/CrowdTangle/A
 
 7.	**Setup columns**: The columns you can see in the Nodes View are defined by the preset you applied. You can change these columns in the [Columns Setup](https://github.com/strohne/Facepager/wiki/Layout#column-setup). Click `Clear Column Setup` below the "Custom Table Columns" area. Change the columns according to your needs by adding keys found in the raw data into the "Custom Table Columns" area. You can use `Add Column` after you clicked on the specific key or just use `Add All Columns` for all keys. Don't forget to click `Apply Column Setup` to add your defined columns in the Nodes View. If the columns don't show up, make sure to scroll right or to resize the columns (click between the headers).
 
-8.	**If needed, fetch subordinate objects** (otherwise continue with the next step): With the collected posts, you can now continue to fetch further data, e. g. detailed information about the posts. Therefore, you can use another preset, “4. Get detail data about posts”. You can [fetch subordinate objects](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys#Nodes) very fast and simple: You only have to adapt the `Node level`. Using fetched data from earlier queries requires a higher `Node level`, make sure to put the Node level one level higher. Then, the query will be applied to all the nodes on this level.
+8.	**If needed, fetch subordinate objects** (otherwise continue with the next step): With the collected posts, you can now continue to fetch further data, e. g. detailed information about the posts. Therefore, you can use another preset, “4. Get detail data about posts”. You can [fetch subordinate objects](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#Nodes) very fast and simple: You only have to adapt the `Node level`. Using fetched data from earlier queries requires a higher `Node level`, make sure to put the Node level one level higher. Then, the query will be applied to all the nodes on this level.
 
 9. **Export data**: Click [`Export Data`](https://github.com/strohne/Facepager/wiki/Export-Data ) to get a CSV file. Notice the options in the export mode field of the export dialog. You can open CSV files with Excel or any statistics software you like.
 
 
 **What is next?**
 - Learn about [Facepager’s Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts ) and get familiar with the [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings ).
-- Try out other [default presets](https://github.com/strohne/Facepager/wiki/Presets ). There you find examples about how to get list IDs from your CrowdTangle Dashboard or how to get posts containing a special keyword or link.
+- Try out other [default presets](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines ). There you find examples about how to get list IDs from your CrowdTangle Dashboard or how to get posts containing a special keyword or link.
 - Get familiar with the CrowdTangle API by reading the section in this [wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-CrowdTangle ) and the [Wiki of CrowdTangle](https://github.com/CrowdTangle/API/wiki ).

@@ -12,6 +12,6 @@ See https://developers.google.com/youtube/v3/docs/channels for other possibiliti
 
 **What is next?**
 - Learn about the [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts).
-- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets) by clicking the `Presets`button. Here you find examples about how to get the results of a YouTube video search.
+- Try out the [default presets](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines) by clicking the `Presets`button. Here you find examples about how to get the results of a YouTube video search.
 - Get familiar with the YouTube API by reading the [section in this wiki](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube) and the [reference on Google](https://developers.google.com/youtube/v3/docs/).
 

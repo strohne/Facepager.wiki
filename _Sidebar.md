@@ -4,11 +4,12 @@
 - [Webscraping](https://github.com/strohne/Facepager/wiki/Webscraping)
 
 # [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts)
-- [URLs, Placeholders, Nodes and Keys](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders,-Nodes-and-Keys)
 - [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
-- [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens)
+- [URLs, Placeholders and Nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes)
+- [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys)
+- [Presets and Pipelines](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines)
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)
-- [Presets](https://github.com/strohne/Facepager/wiki/Presets)
+- [Login and Access Tokens](https://github.com/strohne/Facepager/wiki/Login-and-Access-Tokens)
 - [Data Analysis](https://github.com/strohne/Facepager/wiki/Data-Analysis)
 
 # [Modules](https://github.com/strohne/Facepager/wiki/Modules)

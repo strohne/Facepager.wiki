@@ -11,7 +11,7 @@ A secret API key is generated, which can be used in all API requests as an acces
 
 1. **Create database:** Click `New Database` in the [Menu Bar](https://github.com/strohne/Facepager/wiki/Layout#menu-bar).
 
-2. **Setup query:** Open the [Generic Module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic). Depending on your task, you will need a  different query setup. Facepager provides [Presets](https://github.com/strohne/Facepager/wiki/Presets) for text completion and classification, which should be helpful at the beginning. Choose and apply one of those presets by clicking `Presets`  in the Menu Bar. 
+2. **Setup query:** Open the [Generic Module](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic). Depending on your task, you will need a  different query setup. Facepager provides [Presets](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines) for text completion and classification, which should be helpful at the beginning. Choose and apply one of those presets by clicking `Presets`  in the Menu Bar. 
 
 3. **Authorize with your access token:** Getting data from OpenAI API requires an access token. You will find your access token in the account settings on the OpenAI page. With Facepager, the access token will be sent as a header. Make sure that `header` is selected at the `Authorization` drop-down menu and that `Authorization` is entered as `Name`. After pasting your secret API key into the `Access token` field, Facepager is ready to fetch data, you don’t have to click any other login buttons.  
 
