@@ -20,6 +20,10 @@ In Facepager, there are four different kinds of nodes. You can see the node type
 For example, if you want to collect the list of Twitter followers from the accounts "TheAcademy", "HBO" and "goldenglobes",
 these accounts are your nodes. You can add starting nodes (also called seed nodes) by clicking `Add Nodes` in the Menu Bar. 
 
+In case you need seed nodes with additional keys, load a CSV file in the `Add Nodes`-feature. Each column in the CSV file
+becomes a key in the node's detail data. *Note:* In the node view (the main table) Facepager only shows date configured in the column setup.
+Thus, to see all data from a CSV file, click one node and then `Add all columns`.
+
 [[/images/seed_nodes.png|Seed Nodes]]
 
 Objects may contain other objects (they may be nested). For example, a Twitter account such as TheAcademy has followers. 
