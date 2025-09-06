@@ -5,7 +5,8 @@
 
 # [Basic Concepts](https://github.com/strohne/Facepager/wiki/Basic-Concepts)
 - [Layout of the Main Window](https://github.com/strohne/Facepager/wiki/Layout)
-- [URLs, Placeholders and Nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes)
+- [Nodes](https://github.com/strohne/Facepager/wiki/Nodes)
+- [URLs and Placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders)
 - [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys)
 - [Presets and Pipelines](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines)
 - [General Settings](https://github.com/strohne/Facepager/wiki/General-Settings)

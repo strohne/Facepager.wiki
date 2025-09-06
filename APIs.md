@@ -3,7 +3,7 @@ One option to extract data from the web is by means of Application Programming I
 **Note:** The basic principle underlying the data collection via APIs is assembling URLs with the help of placeholders. 
 With the assembled URLs, the required data is requested. 
 To understand the structure of URLs and how Facepager works with placeholders, 
-learn more about [URLs, Placeholders and Nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes) and [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).  
+learn more about [URLs and Placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders) and [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).  
 
 ## API Modules
 To work with the APIs from [Facebook](https://github.com/strohne/Facepager/wiki/Query-Setup.-Facebook), [YouTube](https://github.com/strohne/Facepager/wiki/Query-Setup.-YouTube), [Twitter](https://github.com/strohne/Facepager/wiki/Query-Setup.-Twitter-and-Twitter-Streaming) and [Amazon](https://github.com/strohne/Facepager/wiki/Query-Setup.-Amazon), Facepager has respective modules in the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup). To fetch data from other APIs, the [Generic](https://github.com/strohne/Facepager/wiki/Query-Setup.-Generic) Module  can be used. For example, using the Generic Module you can interact with Google+ or Wikipedia. To get familiar with the different APIs, see the [Presets](https://github.com/strohne/Facepager/wiki/Presets-and-Pipelines) page and the [Getting Started](https://github.com/strohne/Facepager/wiki/Getting-Started) tutorials.

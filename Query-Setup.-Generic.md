@@ -20,7 +20,7 @@ Splitting up the URL into these two fields is not necessary - in Facepager usual
 of an API or website URL are put into the base path field and the path components that vary 
 from request to request are defined in the resource field. 
 You can also use placeholders to refer to node data. 
-For an overview see the help section about [URLs, Placeholders, Nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes) and [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).
+For an overview see the help section about [URLs and Placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders) and [Extraction Keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).
 
  By using **parameters** you define the name-value pairs in the query string. For example, the query string of the URL https://gdata.youtube.com/feeds/api/videos?q=Facepager&alt=json&v=2 is `?q=Facepager&alt=json&v=2`. You don’t need to use the parameter fields, the full URL may be entered into the URL path field as well. The parameter field is just a convenient way to assemble query strings and to define custom placeholders. 
  

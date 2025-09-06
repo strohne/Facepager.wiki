@@ -5,9 +5,9 @@ or downloading (and uploading) media [files](https://github.com/strohne/Facepage
 In all three cases, URLs are used to access the data. 
 
 The underlying principle for data extraction in Facepager, detailed below, is as follows:
-- A resource on the web containing the data is addressed by an [URL](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#urls). Facepager assists in assembling the URL. 
-- Parts of the URL can be replaced with [placeholders](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#placeholders). This simplifies assembling URLs for a large number of resources.
-- The placeholders are filled in Facepager with data from the query setup and [nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#nodes) using [extraction keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).
+- A resource on the web containing the data is addressed by an [URL](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders#urls). Facepager assists in assembling the URL. 
+- Parts of the URL can be replaced with [placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders#placeholders). This simplifies assembling URLs for a large number of resources.
+- The placeholders are filled in Facepager with data from the query setup and the [nodes](https://github.com/strohne/Facepager/wiki/Nodes) using [extraction keys](https://github.com/strohne/Facepager/wiki/Extraction-Keys).
 - For uploading files – instead of extracting data –, a special kind of placeholder is used to access the content of a [file](https://github.com/strohne/Facepager/wiki/Extraction-Keys#files).   
 
 
@@ -36,7 +36,7 @@ The structure of URLs is (more or less) uniform, so the individual components ca
 ## Placeholders
 
 Instead of using the full URLs the whole time, placeholders are used. 
-These are very helpful, because they allow you to use data of your [nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#nodes). 
+These are very helpful, because they allow you to use data of your [nodes](https://github.com/strohne/Facepager/wiki/Nodes). 
 Thus, you don’t need to manually formulate URLs for every single node. 
 In the [Query Setup](https://github.com/strohne/Facepager/wiki/Layout#query-setup) every text in angle brackets (like `<Object ID>`) is handled as a placeholder. 
 You may use these placeholders in the Base path field, in the Resource field and in the parameter values. 
@@ -45,7 +45,7 @@ For example, the URL `https://twitter.com/TheAcademy/following` links to all the
 Similarly, the URL `https://twitter.com/HBO/following` links to all the accounts followed by HBO. 
 To get the list of followers for several accounts, the "path"-part of the URL referring to the Twitter account
 can be replaced by a placeholder: `https.//twitter.com/<Object-ID>/following`. 
-When adding TheAcademy and HBO as seed [nodes](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#nodes), Facepager automatically assembles the URLs for both accounts, 
+When adding TheAcademy and HBO as seed [nodes](https://github.com/strohne/Facepager/wiki/Nodes), Facepager automatically assembles the URLs for both accounts, 
 as if you would type them in manually. The placeholder `<Object ID>` always refers to the first column in the data view.
 
 There are three types of placeholders:

@@ -34,7 +34,7 @@ Once, the desired content is tracked by CrowdTangle, there are three ways to col
 2.	If you have defined lists or searches in the dashboard, the list content can be retrieved.
 3.	You can search CrowdTangle using keywords or URLs.
 
-So, there are different objects you can query in CrowdTangle: posts, dashboards (via your access token), lists, URLs or search terms. To get the respective data, you have to add the search terms or identifiers of these objects in Facepager as seed nodes (`Add Nodes`). These seed nodes are shown in the column "Object ID" in the main window. Facepager then assembles the API query for each of these Object-IDs with the help of [placeholders](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes) in the query setup:
+So, there are different objects you can query in CrowdTangle: posts, dashboards (via your access token), lists, URLs or search terms. To get the respective data, you have to add the search terms or identifiers of these objects in Facepager as seed nodes (`Add Nodes`). These seed nodes are shown in the column "Object ID" in the main window. Facepager then assembles the API query for each of these Object-IDs with the help of [placeholders](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders) in the query setup:
 
 [[/images/crowdtangle_objectID_querysetup.png|CrowdTangle ObjectID]]
 

@@ -7,7 +7,7 @@
 **1. Update Facepager:** Do you have the latest Facepager version installed on your device?
 Facepager is constantly updated since the APIs also change. Therefore, check first if you are using the latest version. The latest versions can be found at https://github.com/strohne/Facepager/releases. Open the arrow next to "Assets" and you will see the newest versions for your operating system.
 
-**2. Check the nodes:** Did you insert a correct node? Please check whether the node is written correctly and whether there is any data available that can be fetched. Be aware that many platforms have numerical IDs as well as alphabetic names for pages and accounts. Particularly with regard to Twitter: check whether you need an ID (number) or a screen name (name) and whether you have chosen the correct parameter name. See also the wiki page on [how to extract a suitable object ID from the URL](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes).
+**2. Check the nodes:** Did you insert a correct node? Please check whether the node is written correctly and whether there is any data available that can be fetched. Be aware that many platforms have numerical IDs as well as alphabetic names for pages and accounts. Particularly with regard to Twitter: check whether you need an ID (number) or a screen name (name) and whether you have chosen the correct parameter name. See also the wiki page on [how to extract a suitable object ID from the URL](https://github.com/strohne/Facepager/wiki/URLs-and-Placeholders).
 
 **3. Check the limits:** Sometimes no data can be collected even though there is some. This is mostly related to the limitationss of the particular API:
 

@@ -22,4 +22,4 @@ The pipe & modifier syntax can be used inside of keys at different places:
 3. You can use the same keys in placeholders.
 4. The function `Extract data` right above the Detail View lets you extract data after downloading. This function follows the same logic like in the downloading step. New child nodes are created from the extracted data.
 
-See the [the list of supported modifiers](https://github.com/strohne/Facepager/wiki/URLs,-Placeholders-and-Nodes#placeholders#modifiers) for further post processing options.
+See the [the list of supported modifiers](https://github.com/strohne/Facepager/wiki/Extraction-Keys#modifiers) for further post processing options.
