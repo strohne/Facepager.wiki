@@ -8,14 +8,24 @@
  - Column Setup: Each column in the nodes view is defined by an extraction key. 
  - Extract Data Feature: You can slice your data using keys in the data view.
   
-Each extraction key follows the pattern `name=path|modifiers`:
+Each extraction key follows the pattern `name[conditions]=path|modifiers`:
 
-- Name (optional):
+- **Name (optional)**:
   Specifies the name of the column in the output table. 
   If omitted, the column name defaults to the path key. 
   The column name and the path key are separated by an equals sign =.
   Example: `firstcomment=comments.data.0.message` defines a column named `firstcomment`.
-- Path (required):
+- **Conditions (optional)**:
+  You can collapse values from different paths into a single column by using conditions.
+  This is particularly useful when combining data from different levels. 
+  If you add a level comparison expression to a column name, the extraction key is only applied if the condition is met.
+  Thus, add the same column with appropriate conditions and paths for every level. 
+  The following column setup example will generate one column named "label" with different data depending on the node level (counting starts at 0):  
+  ```
+  label[$level=1]=entity.name
+  label[$level=2]=mydata.description
+  ```   
+- **Path (required)**:
   A dot-separated path that navigates through the nested data to extract the desired value. 
   The path key may include wildcard symbols.
   `*` matches any single element at that level in the path.
@@ -25,7 +35,7 @@ Each extraction key follows the pattern `name=path|modifiers`:
   This way you can add fixed values to the columns or specify filenames such as `"rules.json"` to be passed to the file modifier.
   Moreover, there are some reserved extraction keys to access the fixed data of a node: 
   $level, $object_id, $object_type, $object_key, $query_status, $query_time, $query_type.
-- Modifiers (optional):
+- **Modifiers (optional)**:
   Postprocessing operations applied to the extracted value. Multiple modifiers can be chained and are separated by the pipe symbol `|`.
   Modifiers may have options, which follow a colon `:` and are separated by commas.
   Example: `filepath|thumb:100` extracts the value at filepath and then applies the thumb modifier with the option 100.
