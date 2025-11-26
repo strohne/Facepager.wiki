@@ -1,4 +1,3 @@
-# Step by step through the Culture Knowledge Graph: Create a tidy plot
 
 This first part of the tutorial introduces you to the data 
 and guides you to creating plots with freely available online tools.
