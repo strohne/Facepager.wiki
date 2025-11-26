@@ -10,6 +10,7 @@ The data world is changing quickly. Be prepared to adapt the tutorials to the cu
 - [Getting Started with Wikidata: Construct a writers network](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata-(writers-network))
 - [Getting Started with SPARQL: Learn the basics and how to use it with Facepager](https://github.com/strohne/Facepager/wiki/Getting-Started-with-SPARQL)
 - [Getting Started with the Culture Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph) 
+- [Getting Started with Inscription Analysis within the Culture Knowledge Graph - Part 1](Getting-Started-with-CKG-Part-1)
 - [Getting Started with OpenAlex: Conduct bibliometric analyses](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Bibliometrics)
 
 ### Web scraping
