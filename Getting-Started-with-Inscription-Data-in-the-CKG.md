@@ -62,21 +62,15 @@ So which data does the CKG store for inscriptions from the DIO project? Let's lo
 
 Content data, such as the text of the inscription and its translation are not included in the CKG. They can be retrieved by following the IRIs in the triples.
 
-To query the CKG one needs vocabulary from some ontologies, including:
-
-* [NFDI4Culture Ontology ](https://nfdi.fiz-karlsruhe.de/4culture/ontology/)(cto)
-* [NFDIcore Ontology](https://ise-fizkarlsruhe.github.io/nfdicore/) (nfdicore)
-* [NFDI4Culture Metadata API](https://nfdi4culture.de/id/) (n4c)
-
+To query the CKG one needs vocabulary from NFDI4Culture ontologies.
 The queries for the first part of this tutorial will use the following vocabulary from those ontologies:
 
-
-| Predicates and objects  |  Meaning | Comment |
-|---|---|---|
-| [cto:CTO_0001005](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001005) | source item  |  all inscription articles of the DIO project are labeled as source items
-| [cto:CTO_0001006](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001006) | is referenced in  | refers to the project, e.g. DIO project|
-| [cto:CTO_0001073](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001073) | has creation period  |  time span, during which the inscription was created
-| [n4c:E6569](https://nfdi4culture.de/id/E6569) |  Inscriptions metadata from Deutsche Inschriften Online/Epigraf | NFDI4Culture identifier for the DIO project
+| Predicates and objects  |  Meaning | Comment                                                                                                                                                   |
+|---|---|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [cto:CTO_0001005](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001005) | source item  | All inscription articles of the DIO project are labeled as source items in the [NFDI4Culture Ontology](https://nfdi.fiz-karlsruhe.de/4culture/ontology/). |
+| [cto:CTO_0001006](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001006) | is referenced in  | refers to the project, e.g. DIO project                                                                                                                   |
+| [cto:CTO_0001073](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001073) | has creation period  | time span, during which the inscription was created                                                                                                       |
+| [n4c:E6569](https://nfdi4culture.de/id/E6569) |  Inscriptions metadata from Deutsche Inschriften Online/Epigraf | NFDI4Culture identifier for the DIO project in the [NFDI4Culture Metadata API](https://nfdi4culture.de/id/). |                                              
 
 
 ## How old are the inscriptions?
@@ -85,9 +79,6 @@ Run the following query on the [CKG SPARQL endpoint](https://nfdi4culture.de/res
 
 ```sparql
 prefix cto: <https://nfdi4culture.de/ontology/> 
-prefix schema: <http://schema.org/> 
-prefix nfdicore: <https://nfdi.fiz-karlsruhe.de/ontology/> 
-prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
 prefix n4c: <https://nfdi4culture.de/id/>
 
 SELECT ?sub ?creationPeriod WHERE {
@@ -107,12 +98,8 @@ In the next step, we query all the objects and group them by 25-year-slices to o
 
 ```sparql
 PREFIX cto: <https://nfdi4culture.de/ontology/> 
-PREFIX schema: <http://schema.org/> 
-PREFIX nfdicore: <https://nfdi.fiz-karlsruhe.de/ontology/> 
-PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#> 
 PREFIX n4c: <https://nfdi4culture.de/id/>
-PREFIX wd: <http://www.wikidata.org/entity/>
 
 SELECT ?beginDate25 (COUNT(?object) AS ?numberOfObjects) WHERE {
 
