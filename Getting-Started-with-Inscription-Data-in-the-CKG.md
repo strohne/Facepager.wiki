@@ -19,12 +19,12 @@ Have a look at the [Getting Started with SPARQL Tutorial from Facepager](https:/
 You can read up until the part where Facepager comes into play. You won't need it for now. 
 We will come to Facepager in the second part of this tutorial.
 
-Already familiar with SPARQL? Then let's head over to the [SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) and start exploring the CKG. All of the following queries are to be pasted into the textfield. Queries are run by clicking the play symbol in the upper right corner of the textfield and results can be downloaded with the download button (second symbol from the right, below the textfield).
+Already familiar with SPARQL? Then let's head over to the [CKG SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) and start exploring the CKG. All of the following queries are to be pasted into the textfield. Queries are run by clicking the play symbol in the upper right corner of the textfield and results can be downloaded with the download button (second symbol from the right, below the textfield).
 
 ## Which projects are represented in the CKG?
 
 Let's start our CKG journey with finding out from which projects we can find data in the CKG. 
-Just replace the example query on [SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) with the following query and run it. 
+Just replace the example query on the [CKG SPARQL endpoint](https://nfdi4culture.de/resources/knowledge-graph.html) with the following query and run it. 
 
 ```sparql
 prefix schema: <http://schema.org/>
@@ -64,7 +64,7 @@ Content data, such as the text of the inscription and its translation are not in
 To query the CKG one needs vocabulary from NFDI4Culture ontologies.
 The queries for the first part of this tutorial will use the following vocabulary from those ontologies:
 
-| Predicates and objects  |  Meaning | Comment                                                                                                                                                   |
+| Predicate/Object  |  Meaning | Comment                                                                                                                                                   |
 |---|---|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [cto:CTO_0001005](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001005) | source item  | All inscription articles of the DIO project are labeled as source items in the [NFDI4Culture Ontology](https://nfdi.fiz-karlsruhe.de/4culture/ontology/). |
 | [cto:CTO_0001006](https://nfdi.fiz-karlsruhe.de/4culture/ontology/#CTO_0001006) | is referenced in  | refers to the project, e.g. DIO project                                                                                                                   |
@@ -119,7 +119,7 @@ Compared to the first query the following changes were made:
 * The begin dates of the creation periods are extracted. End dates are not considered in this query. 
 * The begin dates are rounded to 25-year bins. This leads to fewer result rows which can be visualized in a cleaner way.
 * The numbers of articles per 25-year period are counted in the SELECT clause of the query in combination with the GROUP BY clause. 
-* The result is ordered by begin dates after casting the bins to numbers within the WHERE clause of the query.
+* The result is ordered by begin dates after converting the bins to numbers within the WHERE clause of the query.
 
 The resulting table shows how many articles fall within a 25-year period derived from the starting point of its creation period.
 
