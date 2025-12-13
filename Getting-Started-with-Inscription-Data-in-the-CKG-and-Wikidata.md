@@ -2,7 +2,7 @@ The [first part of the tutorial](Getting-Started-with-Inscription-Data-in-the-CK
 We dived into the domain of inscriptions, working with data from the project "Die Deutschen Inschriften" (DIO),
 and created a plot with freely available online tools.
 In this second part, we show how to work with authority data using a Facepager tool chain.
-We will get labels from Wikidata to compare inscriptions from different regions - look at the following plot,
+We will get labels from Wikidata to [compare inscriptions from different regions](images/ckg/inscriptiond_by_region_three_all.svg) - look at the following plot,
 can you spot where to find the oldest objects? 
 
 ![Inscriptions by date and region, three examples](./images/ckg/inscriptiond_by_region_three.png)
@@ -20,7 +20,7 @@ Both link to external identifiers represented by (https://nfdi.fiz-karlsruhe.de/
 
 In the following examples, we will follow the predicates to the external identifiers, query the locations and finally get labels for a visualisation from Wikidata.
 
-## How old are the inscriptions in different urban municipalities covered by the DIO project?
+## How old are the inscriptions in different urban municipalities?
 
 The distribution of creation periods of all inscriptions in the DIO project was determined in the first part of this tutorial. 
 In a next step we will break that down further by differentiating between the urban municipalities covered by the project.
@@ -101,6 +101,7 @@ querying the Wikidata SPARQL endpoint with Facepager.
 
 Load the first Wikidata preset ("Get gender of solo artist/band members") from the *Knowledge Graph* presets.
 Replace the query in the Nodes View by the following query: 
+
 ```
 prefix rdfs: \<http://www.w3.org/2000/01/rdf-schema#\>
 
@@ -131,6 +132,7 @@ Wikidata returns the labels and additional information, e.g. the type of values 
 
 To see just the values in the Nodes view, adjust the column settings.
 Here is a suggestion:
+
 ```
 beginDate25=beginDate25.value
 numberOfObjects=numberOfObjects.value
@@ -142,7 +144,7 @@ This will change which data from the Wikidata results will be displayed in the N
 You can now see the labels for the Wikidata identifiers relating to urban municipalities.
 Next we will visualise the result.
 
-### Side notes: Why Facepager?
+### Side note: Why Facepager?
 
 Instead of using Facepager, we could have run the queries on the endpoints directly. 
 If a SPARQL endpoint supports federated queries, you can directly retrieve data from external knowledge graphs
