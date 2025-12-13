@@ -2,7 +2,7 @@ The [first part of the tutorial](Getting-Started-with-Inscription-Data-in-the-CK
 We dived into the domain of inscriptions, working with data from the project "Die Deutschen Inschriften" (DIO),
 and created a plot with freely available online tools.
 In this second part, we show how to work with authority data using a Facepager tool chain.
-We will get labels from Wikidata to [compare inscriptions from different regions](images/ckg/inscriptiond_by_region_three_all.svg) - look at the following plot,
+We will get labels from Wikidata to [compare inscriptions from different regions](./images/ckg/inscriptiond_by_region_all.svg) - look at the following plot,
 can you spot where to find the oldest objects? 
 
 ![Inscriptions by date and region, three examples](./images/ckg/inscriptiond_by_region_three.png)
