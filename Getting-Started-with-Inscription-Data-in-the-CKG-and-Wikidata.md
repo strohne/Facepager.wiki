@@ -1,5 +1,3 @@
-# Getting Started with Inscription Data in the CKG: Dive into Wikidata
-
 The [first part of the tutorial](Getting-Started-with-Inscription-Data-in-the-CKG) introduced you to the data provided by the Culture Knowledge Graph. 
 We dived into the domain of inscriptions, working with data from the project "Die Deutschen Inschriften" (DIO),
 and created a plot with freely available online tools.
