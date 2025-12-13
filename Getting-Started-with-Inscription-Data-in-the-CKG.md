@@ -1,7 +1,7 @@
 
 This first part of the tutorial introduces you to the data 
 and guides you to creating plots with freely available online tools.
-In the second part (coming soon), we show how to get additional data from Wikidata using Facepager.
+In the [second part](Getting-Started-with-Inscription-Data-in-the-CKG-and-Wikidata), we show how to get additional data from Wikidata using Facepager.
 
 
 ![Inscription timeline](./images/ckg/inscriptions.svg)
