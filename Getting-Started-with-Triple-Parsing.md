@@ -27,3 +27,7 @@ In this brief example, we will fetch all information the TGN holds about the cit
 - If German does not scare you off, Jünger and Gärtner's (2023) open access introduction to [Computational Methods for the Social Sciences and Humanities](https://doi.org/10.1007/978-3-658-37747-2) provides an even more detailed account of the RDF and its underlying triple structure. 
 - Or check out an application orientated tutorial where you will learn [how to conduct bibliometrics using Facepager on the basis of OpenAlex](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Bibliometrics). 
 - Find more inspiration on our [Getting Started landing page](https://github.com/strohne/Facepager/wiki/Getting-Started) and browse through all the content we provide.
+
+**Funded by the German Research Foundation (DFG) - 441958017.**
+
+![Logo of the German Research Foundation](./images/ckg/dfg_small.png)

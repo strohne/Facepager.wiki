@@ -206,3 +206,7 @@ b) in a nested structure, with the predicate [cto:CTO_0001012](https://nfdi.fiz-
 
 We suggest you first focus on one of them. 
 Later you can combine them with a FILTER expression as laid out in the above tutorial or, alternatively, with a UNION query. 
+
+**Funded by the German Research Foundation (DFG) - 441958017.**
+
+![Logo of the German Research Foundation](./images/ckg/dfg_small.png)

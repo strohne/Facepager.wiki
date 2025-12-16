@@ -154,3 +154,7 @@ While this example is fairly simple, it demonstrates how placeholders work in Fa
 
 - A great resources to learn more about SPARQL and some of its advanced syntax quirks is [Wikidata's introduction to SPARQL](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial).
 - Check out our [Getting Started with Knowledge Graph](https://github.com/strohne/Facepager/wiki/Getting-Started-with-KnowledgeGraph) to behold the combined might of SPARQL and Facepager in an hands-on tutorial.
+
+**Funded by the German Research Foundation (DFG) - 441958017.**
+
+![Logo of the German Research Foundation](./images/ckg/dfg_small.png)

@@ -143,3 +143,7 @@ The resulting figure gives an overview about the creation periods of inscription
 ## What's next?
 
 Group the data by locations or object types: Fetch the data using Facepager and get labels from Wikidata in the second tutorial (coming soon).
+
+**Funded by the German Research Foundation (DFG) - 441958017.**
+
+![Logo of the German Research Foundation](./images/ckg/dfg_small.png)

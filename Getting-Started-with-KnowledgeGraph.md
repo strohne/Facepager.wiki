@@ -201,3 +201,8 @@ There is a wealth of resources available online to get a more profound idea of t
 - If this workflow caught your interest, look into our [Getting Started with Wikidata](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata#part-2-r-script) guide for inspiration on the network analyses you can perform with Facepager. 
 - In Facepager you will find further presets that allow you to call up various freely accessible graph databases using SPARQL. Simply, check out our Preset category "Knowledge Graph" to quickly get started.
 - For an overview of what other data can be fetched using Facepager, browse through our diverse [Getting Started series](https://github.com/strohne/Facepager/wiki/Getting-Started). Learn, for example, [how to obtain detailed information about scholarly works](https://github.com/strohne/Facepager/wiki/Getting-Started-with-OpenAlex) stored in OpenAlex' free and open online repository of the world's research system.
+
+
+**Funded by the German Research Foundation (DFG) - 441958017.**
+
+![Logo of the German Research Foundation](./images/ckg/dfg_small.png)
