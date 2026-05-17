@@ -23,10 +23,10 @@ The data world is changing quickly. Be prepared to adapt the tutorials to the cu
 
 ### Social Media
 Follow the tutorials below to quickly learn how to fetch data from various social media platforms.
-- [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook)
-- [Twitter](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter)
+- [Facebook](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Facebook) (you need to register your own API access, pre-registered access is discontinued)
+- [Twitter](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Twitter) (you need to register your own API access, pre-registered access is discontinued)
 - [Wikidata](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Wikidata-(artists-gender))
-- [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube)
+- [YouTube](https://github.com/strohne/Facepager/wiki/Getting-Started-with-Youtube) (you need to register your own API access, pre-registered access is discontinued)
 - [Collecting a YouTube Related Videos Network](https://github.com/strohne/Facepager/wiki/Getting-Started-with-YouTube-Networks) 
   YouTube changed their API, so the tutorial does not work anymore.
   That said, it still offers valuable insights into Facepager's capabilities. Don't sleep on them.
